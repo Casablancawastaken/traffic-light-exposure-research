@@ -3,7 +3,7 @@ import json
 import math
 from pathlib import Path
 
-from statistical_contract import above, below, classify_intervals, finite_number, paired_cluster_bootstrap, classify_mode, test_specs
+from statistical_contract import truth_delta_bounds, above, below, classify_intervals, finite_number, paired_cluster_bootstrap, classify_mode, test_specs
 
 ROOT = Path(__file__).resolve().parent
 
@@ -12,23 +12,25 @@ def safe_ratio(numerator, denominator):
     return numerator / denominator if denominator > 0 else None
 
 
-def empirical_upper_residual(observed, predicted, quantile=0.95, min_support=30):
-    if len(observed) != len(predicted) or len(observed) < min_support:
-        return None
-    if not finite_number(quantile) or not 0 < quantile < 1:
-        return None
-    if any(not finite_number(a) or not finite_number(b) for a, b in zip(observed, predicted)):
-        return None
-    residuals = sorted(a - b for a, b in zip(observed, predicted))
-    rank = min(len(residuals) - 1, max(0, math.ceil(quantile * len(residuals)) - 1))
-    return max(0.0, residuals[rank])
-
-
 def calibration_adjustment(observed, predicted, config):
-    min_support = config['calibration']['minimum_valid_scenes_per_mode_and_metric']
-    value = empirical_upper_residual(observed, predicted, min_support=min_support)
-    return {'estimate': value, 'valid_scenes': len(observed),
-            'status': 'ESTIMATED_ZERO' if value == 0.0 else ('ESTIMATED_POSITIVE' if value is not None else 'UNDEFINED')}
+    minimum = config['calibration']['minimum_valid_scenes_per_mode_and_metric']
+    q = config['calibration']['positive_residual_quantile']
+    if len(observed) != len(predicted):
+        raise ValueError('Mismatched calibration arrays')
+    residuals = sorted(a - b for a, b in zip(observed, predicted)
+                       if finite_number(a) and finite_number(b) and finite_number(a-b))
+    n = len(residuals)
+    value = max(0.0, residuals[math.ceil(q*n)-1]) if n >= minimum else None
+    return {'estimate': value, 'valid_scenes': n, 'excluded_undefined': len(observed)-n,
+            'status': 'ESTIMATED_ZERO' if value == 0 else ('ESTIMATED_POSITIVE' if value is not None else 'UNDEFINED')}
+
+
+def empirical_upper_residual(observed, predicted, quantile=0.95, min_support=30):
+    if not finite_number(quantile) or not 0 < quantile < 1 or len(observed) != len(predicted):
+        return None
+    return calibration_adjustment(observed, predicted, {'calibration': {
+        'minimum_valid_scenes_per_mode_and_metric': min_support,
+        'positive_residual_quantile': quantile}})['estimate']
 
 
 def calibrate_by_mode_scene_records(records, config):
@@ -39,16 +41,15 @@ def calibrate_by_mode_scene_records(records, config):
         mode, metric, scene_id = (record.get(k) for k in ('mode', 'metric', 'scene_id'))
         if mode is None or metric is None or scene_id is None:
             raise ValueError('Missing mode, metric or scene_id')
-        key = (str(mode), str(metric))
-        buckets.setdefault(key, []).append(record)
+        buckets.setdefault((str(mode), str(metric)), []).append(record)
     result = {}
     for (mode, metric), rows in buckets.items():
         unique = {str(row['scene_id']) for row in rows}
-        if len(unique) != len(rows) or any(not finite_number(row.get('observed')) or not finite_number(row.get('predicted')) for row in rows):
-            value = {'estimate': None, 'valid_scenes': 0, 'status': 'UNDEFINED'}
+        if len(unique) != len(rows):
+            value = {'estimate': None, 'valid_scenes': 0, 'status': 'UNDEFINED', 'reason': 'duplicate_scene_id'}
         else:
-            value = calibration_adjustment([row['observed'] for row in rows],
-                                           [row['predicted'] for row in rows], config)
+            value = calibration_adjustment([row.get('observed') for row in rows],
+                                           [row.get('predicted') for row in rows], config)
         result.setdefault(mode, {})[metric] = value
     return result
 
@@ -65,12 +66,7 @@ def explicit_zero_adjustments(scenes):
 
 
 def aggregate_forecasts(scenes, adjustment, calibration_required=True):
-    def unknown():
-        return {'traffic_light': {'gt': None, 'miss_rate': None, 'recall': None, 'precision': None,
-                                  'color_error_given_found': None}, 'size_groups': {}, 'calibration_status': 'U'}
-
-    if not isinstance(adjustment, dict):
-        return unknown()
+    adjustment = adjustment if isinstance(adjustment, dict) else {}
 
     def correction(name):
         if name not in adjustment:
@@ -80,58 +76,60 @@ def aggregate_forecasts(scenes, adjustment, calibration_required=True):
             value = value.get('estimate') if value.get('status') in ('ESTIMATED_ZERO', 'ESTIMATED_POSITIVE') else None
         return value if finite_number(value) and value >= 0 else None
 
-    missed = found = wrong_color = fp_light = 0.0
-    total_gt_light = 0
-    grouped = {}
+    def probability(value, name):
+        adj = correction(name)
+        if not finite_number(value) or not 0 <= value <= 1 or adj is None:
+            return None
+        return min(1.0, max(0.0, value + adj))
+
+    def count(value, name):
+        adj = correction(name)
+        return value + adj if finite_number(value) and value >= 0 and adj is not None and finite_number(value+adj) else None
+
+    def add(a, b):
+        return a+b if finite_number(a) and finite_number(b) else None
+
+    def ratio(a, b):
+        return safe_ratio(a, b) if finite_number(a) and finite_number(b) else None
+
+    def product(a, b):
+        if a == 0 or b == 0:
+            return 0.0
+        return a*b if finite_number(a) and finite_number(b) else None
+
+    gt = missed = found = wrong = fp_light = 0.0
+    names = sorted({f'{cls}_{size}' for scene in scenes for cls, groups in scene.get('objects', {}).items() for size in groups})
+    grouped = {name: {'tp': 0.0, 'fn': 0.0, 'fp': 0.0} for name in names}
     for scene in scenes:
-        n_light = scene.get('n_light')
-        if not finite_number(n_light) or n_light < 0:
-            return unknown()
-        a0 = scene.get('p_light_miss')
-        c0 = scene.get('p_color_error_given_found')
-        f0 = scene.get('fp_light_expected', 0.0)
-        am = correction('light_miss_prob')
-        ac = correction('color_given_found_prob')
-        af = correction('light_fp_count')
-        if any(not finite_number(x) for x in (a0, c0, f0, am, ac, af)):
-            return unknown()
-        a = min(1.0, max(0.0, a0 + am))
-        c = min(1.0, max(0.0, c0 + ac))
-        total_gt_light += n_light
-        missed += n_light * a
-        found += n_light * (1 - a)
-        wrong_color += n_light * (1 - a) * c
-        fp_light += max(0.0, f0 + af)
-        for cls, sizegroups in scene.get('objects', {}).items():
-            for size, cell in sizegroups.items():
-                name = f'{cls}_{size}'
-                n, p0, fp = cell.get('n_gt'), cell.get('p_miss'), cell.get('fp_expected')
-                adj_p = correction(f'{name}_miss_prob')
-                adj_f = correction(f'{name}_fp_count')
-                if any(not finite_number(x) for x in (n, p0, fp, adj_p, adj_f)):
-                    return unknown()
-                if min(n, fp, adj_p, adj_f) < 0 or not 0 <= p0 <= 1:
-                    return unknown()
-                if name not in grouped:
-                    grouped[name] = {'tp': 0.0, 'fn': 0.0, 'fp': 0.0}
-                prob = min(1.0, max(0.0, p0 + adj_p))
-                lam = max(0.0, fp + adj_f)
-                grouped[name]['tp'] += n * (1 - prob)
-                grouped[name]['fn'] += n * prob
-                grouped[name]['fp'] += lam
-    out = {'traffic_light': {'gt': total_gt_light, 'expected_missed': missed,
-                             'expected_found': found, 'expected_color_errors_among_found': wrong_color,
-                             'expected_false_positives': fp_light,
-                             'miss_rate': safe_ratio(missed, total_gt_light),
-                             'recall': safe_ratio(found, total_gt_light),
-                             'precision': safe_ratio(found, found + fp_light),
-                             'color_error_given_found': safe_ratio(wrong_color, found)},
-           'size_groups': {}, 'calibration_status': 'DEFINED'}
-    for name, cnt in grouped.items():
-        out['size_groups'][name] = {**cnt,
-            'precision': safe_ratio(cnt['tp'], cnt['tp'] + cnt['fp']),
-            'recall': safe_ratio(cnt['tp'], cnt['tp'] + cnt['fn'])}
-    return out
+        n = scene.get('n_light')
+        n = n if finite_number(n) and n >= 0 else None
+        a = probability(scene.get('p_light_miss'), 'light_miss_prob')
+        c = probability(scene.get('p_color_error_given_found'), 'color_given_found_prob')
+        t = product(n, 1-a if a is not None else None)
+        gt = add(gt, n)
+        missed = add(missed, product(n, a))
+        found = add(found, t)
+        wrong = add(wrong, product(t, c))
+        fp_light = add(fp_light, count(scene.get('fp_light_expected', 0.0), 'light_fp_count'))
+        for name in names:
+            cls, size = name.rsplit('_', 1)
+            cell = scene.get('objects', {}).get(cls, {}).get(size, {})
+            n = cell.get('n_gt')
+            n = n if finite_number(n) and n >= 0 else None
+            prob = probability(cell.get('p_miss'), f'{name}_miss_prob')
+            cnt = grouped[name]
+            cnt['tp'] = add(cnt['tp'], product(n, 1-prob if prob is not None else None))
+            cnt['fn'] = add(cnt['fn'], product(n, prob))
+            cnt['fp'] = add(cnt['fp'], count(cell.get('fp_expected'), f'{name}_fp_count'))
+    light = {'gt': gt, 'expected_missed': missed, 'expected_found': found,
+             'expected_color_errors_among_found': wrong, 'expected_false_positives': fp_light,
+             'miss_rate': ratio(missed, gt), 'recall': ratio(found, gt),
+             'precision': ratio(found, add(found, fp_light)), 'color_error_given_found': ratio(wrong, found)}
+    for cnt in grouped.values():
+        cnt['precision'] = ratio(cnt['tp'], add(cnt['tp'], cnt['fp']))
+        cnt['recall'] = ratio(cnt['tp'], add(cnt['tp'], cnt['fn']))
+    complete = all(v is not None for v in light.values()) and all(v is not None for cnt in grouped.values() for v in cnt.values())
+    return {'traffic_light': light, 'size_groups': grouped, 'calibration_status': 'DEFINED' if complete else 'U'}
 
 
 def decide_exposure(affected, clean, p0, blur_pixels, config):
@@ -155,8 +153,6 @@ def decide_exposure(affected, clean, p0, blur_pixels, config):
 
     check_max(p0, limits['p0_max'])
     check_max(blur_pixels, limits['blur_max_pixels'])
-    if affected.get('calibration_status') != 'DEFINED' or clean.get('calibration_status') != 'DEFINED':
-        unknown = True
     a_light = affected.get('traffic_light', {})
     c_light = clean.get('traffic_light', {})
     check_max(a_light.get('miss_rate'), limits['traffic_light_miss_max'])
@@ -189,13 +185,15 @@ def decide_exposure(affected, clean, p0, blur_pixels, config):
             complete = True
             for size in ('small', 'medium', 'large'):
                 record = c_groups.get(f'{klass}_{size}', {})
-                values = [record.get(k) for k in ('tp', 'fp', 'fn')]
+                values = [record.get('tp'), record.get('fp' if metric == 'precision' else 'fn')]
                 if any(not finite_number(x) or x < 0 for x in values):
                     complete = False
                     break
                 tp += values[0]
-                fp += values[1]
-                fn += values[2]
+                if metric == 'precision':
+                    fp += values[1]
+                else:
+                    fn += values[1]
             result = safe_ratio(tp, tp + (fp if metric == 'precision' else fn)) if complete else None
             check_min(result, limits['clean_person_car_precision_recall_min'])
 
@@ -260,7 +258,9 @@ def decision_report(rows):
         'mean_loss_analytic': sum(losses(r['analytic'],r['truth']) for r in all_records) / n,
         'mean_loss_proposed': sum(losses(r['proposed'],r['truth']) for r in all_records) / n,
         'loss_rule': 'U is a loss on known S/F; Q is charged equally to both rules on the full N',
-        'conditional_determined_coverage': safe_ratio(len(s)+len(f), n)
+        'conditional_determined_coverage': safe_ratio(len(s)+len(f), n),
+        'true_delta_identification_bounds': truth_delta_bounds({str(i):r['truth'] for i,r in enumerate(all_records)}, {str(i):r for i,r in enumerate(all_records)}),
+        'true_admissible_coverage_lower': safe_ratio(true_allow, len(s) + sum(r['proposed'] != 'A' for r in q)) if s else None
     }
 
 
@@ -363,6 +363,40 @@ def statistical_example(config):
             'paired_delta': bootstrap, 'not_independent_empirical_claim': True}
 
 
+def confirmatory_summary(report, config, clean_control_passed):
+    lower = report['true_delta_identification_bounds'][0]
+    upper = report['false_allow_conservative_upper']
+    coverage = report['true_admissible_coverage_lower']
+    rules = config['comparison']
+    checks = {'true_delta_lower': lower >= rules['delta_target_lower_one_sided'],
+              'false_allow_upper': upper is not None and upper <= rules['false_allow_conservative_upper_target'],
+              'true_admissible_coverage_lower': coverage is not None and coverage >= rules['minimum_admissible_coverage'],
+              'clean_control': clean_control_passed is True}
+    return {'checks':checks, 'all_conditions_met':all(checks.values()),
+            'main_experiment_ready':config['analysis_policy']['main_experiment_ready'],
+            'hypothesis_confirmed':all(checks.values()) and config['analysis_policy']['main_experiment_ready']}
+
+
+def regression_examples(config):
+    groups = {s:{'n_gt':1,'p_miss':.01,'fp_expected':.01} for s in ('small','medium','large')}
+    scene = {'n_light':1,'p_light_miss':.20,'p_color_error_given_found':.01,'fp_light_expected':.01,'objects':{'person':groups,'car':groups}}
+    clean_scene = {**scene,'p_light_miss':.01}
+    adj = explicit_zero_adjustments([scene])
+    clean = aggregate_forecasts([clean_scene],adj)
+    complete = aggregate_forecasts([scene],adj)
+    partial = aggregate_forecasts([scene],{k:v for k,v in adj.items() if k!='car_large_fp_count'})
+    rows = [{'mode':'r','metric':'color_given_found_prob','scene_id':i,'observed':0,'predicted':0} for i in range(30)]
+    rows.append({'mode':'r','metric':'color_given_found_prob','scene_id':30,'observed':None,'predicted':.1})
+    statuses = {'a':'Q','b':'F','c':'Q'}
+    decisions = [{'truth':z,'analytic':'A','proposed':'R'} for z in statuses.values()]
+    return {'partial_adjustment':{'complete_decision':decide_exposure(complete,clean,0,1,config),
+        'partial_decision':decide_exposure(partial,clean,0,1,config),'retained_light_miss':partial['traffic_light']['miss_rate'],
+        'car_large_precision':partial['size_groups']['car_large']['precision'],'car_large_recall':partial['size_groups']['car_large']['recall']},
+        'conditional_color_calibration':{'30_valid_plus_1_undefined':calibrate_by_mode_scene_records(rows,config)['r']['color_given_found_prob'],
+        '29_valid_plus_1_undefined':calibrate_by_mode_scene_records(rows[1:],config)['r']['color_given_found_prob']},
+        'Q_F_Q_counterexample':decision_report(decisions)}
+
+
 def selftest(report, config):
     u = report['decision_example']
     assert u['n_regimes_all_including_Q'] == 10
@@ -396,6 +430,8 @@ def main():
     config=json.loads(Path(args.config).read_text(encoding='utf-8'))
     result=example(config)
     result['statistical_example'] = statistical_example(config)
+    result['regression_examples'] = regression_examples(config)
+    result['confirmation_example'] = confirmatory_summary(result['decision_example'],config,False)
     result['selftest_pass']=selftest(result,config)
     Path(args.out).write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps({'selftest_pass':result['selftest_pass'],'decision_example':result['decision_example'],'zero_errors_upper_95':result['zero_errors_binomial_example_independent_trials_only']['upper']},ensure_ascii=False,indent=2))

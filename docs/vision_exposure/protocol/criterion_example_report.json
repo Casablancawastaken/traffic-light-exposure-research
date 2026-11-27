@@ -36,7 +36,12 @@
     "mean_loss_analytic": 0.7,
     "mean_loss_proposed": 0.7,
     "loss_rule": "U is a loss on known S/F; Q is charged equally to both rules on the full N",
-    "conditional_determined_coverage": 0.8
+    "conditional_determined_coverage": 0.8,
+    "true_delta_identification_bounds": [
+      -0.2,
+      0.1
+    ],
+    "true_admissible_coverage_lower": 0.25
   },
   "empty_allowed_example": {
     "n_regimes_all_including_Q": 20,
@@ -65,7 +70,12 @@
     "mean_loss_analytic": 0.0,
     "mean_loss_proposed": 0.0,
     "loss_rule": "U is a loss on known S/F; Q is charged equally to both rules on the full N",
-    "conditional_determined_coverage": 1.0
+    "conditional_determined_coverage": 1.0,
+    "true_delta_identification_bounds": [
+      0.0,
+      0.0
+    ],
+    "true_admissible_coverage_lower": null
   },
   "zero_errors_binomial_example_independent_trials_only": {
     "errors": 0,
@@ -86,6 +96,7 @@
       "traffic_light_miss": {
         "estimate": 0.0,
         "valid_scenes": 30,
+        "excluded_undefined": 0,
         "status": "ESTIMATED_ZERO"
       }
     },
@@ -93,13 +104,14 @@
       "traffic_light_miss": {
         "estimate": null,
         "valid_scenes": 29,
+        "excluded_undefined": 0,
         "status": "UNDEFINED"
       }
     }
   },
   "forecast_example": {
     "traffic_light": {
-      "gt": 2,
+      "gt": 2.0,
       "expected_missed": 0.7,
       "expected_found": 1.3,
       "expected_color_errors_among_found": 0.5000000000000001,
@@ -110,19 +122,19 @@
       "color_error_given_found": 0.3846153846153847
     },
     "size_groups": {
-      "person_small": {
-        "tp": 2.0,
-        "fn": 1.0,
-        "fp": 1.0,
-        "precision": 0.6666666666666666,
-        "recall": 0.6666666666666666
-      },
       "car_small": {
         "tp": 2.2,
         "fn": 0.8,
         "fp": 0.35,
         "precision": 0.8627450980392156,
         "recall": 0.7333333333333334
+      },
+      "person_small": {
+        "tp": 2.0,
+        "fn": 1.0,
+        "fp": 1.0,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666
       }
     },
     "calibration_status": "DEFINED"
@@ -143,52 +155,52 @@
             "upper": 0.4272941153581746
           },
           "person_small_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "person_small_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "person_medium_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "person_medium_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "person_large_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "person_large_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "car_small_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "car_small_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "car_medium_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "car_medium_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "car_large_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "car_large_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "clean_person_precision_abs": {
             "lower": 0.3088048738563456,
@@ -229,52 +241,52 @@
           },
           "traffic_light_color_error_given_detected": null,
           "person_small_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "person_small_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "person_medium_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "person_medium_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "person_large_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "person_large_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "car_small_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "car_small_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "car_medium_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "car_medium_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "car_large_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "car_large_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "clean_person_precision_abs": {
             "lower": 0.3088048738563456,
@@ -315,52 +327,52 @@
           },
           "traffic_light_color_error_given_detected": null,
           "person_small_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "person_small_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "person_medium_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "person_medium_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "person_large_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "person_large_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "car_small_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "car_small_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "car_medium_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "car_medium_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "car_large_recall_drop": {
-            "lower": -0.44359794018383436,
-            "upper": 0.44359794018383436
+            "lower": -0.4594376267649358,
+            "upper": 0.4594376267649358
           },
           "car_large_precision_drop": {
-            "lower": -0.7051699478552454,
-            "upper": 0.7051699478552454
+            "lower": -0.7182920712325247,
+            "upper": 0.7182920712325247
           },
           "clean_person_precision_abs": {
             "lower": 0.3088048738563456,
@@ -403,10 +415,87 @@
         "unsafe": "F",
         "undefined": "Q"
       },
+      "true_delta_identification_bounds": [
+        0.0,
+        0.3333333333333333
+      ],
+      "bootstrap_worst_case_lower_diagnostic": 0.0,
+      "status_changed_replicates": 0,
+      "status_patterns": {
+        "Q/F/Q": 60
+      },
       "status_recomputed_in_each_bootstrap": true,
-      "interpretation": "Percentile cluster bootstrap is an approximate interval; coverage requires validation, especially with discrete S/F/Q transitions."
+      "interpretation": "Bootstrap diagnostic only. Confirmatory true-delta bound is the worst completion of Q on the original simultaneous status coverage event."
     },
     "not_independent_empirical_claim": true
+  },
+  "regression_examples": {
+    "partial_adjustment": {
+      "complete_decision": "R",
+      "partial_decision": "R",
+      "retained_light_miss": 0.2,
+      "car_large_precision": null,
+      "car_large_recall": 0.99
+    },
+    "conditional_color_calibration": {
+      "30_valid_plus_1_undefined": {
+        "estimate": 0.0,
+        "valid_scenes": 30,
+        "excluded_undefined": 1,
+        "status": "ESTIMATED_ZERO"
+      },
+      "29_valid_plus_1_undefined": {
+        "estimate": null,
+        "valid_scenes": 29,
+        "excluded_undefined": 1,
+        "status": "UNDEFINED"
+      }
+    },
+    "Q_F_Q_counterexample": {
+      "n_regimes_all_including_Q": 3,
+      "truth": {
+        "S": 0,
+        "F": 1,
+        "Q": 2
+      },
+      "proposed_decisions": {
+        "A": 0,
+        "R": 3,
+        "U": 0
+      },
+      "correct_allow": 0,
+      "false_allow_confirmed": 0,
+      "false_reject_confirmed": 0,
+      "uncertain_decisions": 0,
+      "uncertain_decision_on_S": 0,
+      "allowed_with_uncertain_truth_Q": 0,
+      "false_allow_conservative_upper": null,
+      "false_allow_confirmed_F_over_A": null,
+      "false_allow_among_confirmed_F": 0.0,
+      "admissible_coverage_with_U_in_denominator": null,
+      "improvement_analytic_minus_proposed_with_U_penalty": 0.3333333333333333,
+      "improvement_reject_all_minus_proposed_with_U_penalty": 0.0,
+      "mean_loss_analytic": 1.0,
+      "mean_loss_proposed": 0.6666666666666666,
+      "loss_rule": "U is a loss on known S/F; Q is charged equally to both rules on the full N",
+      "conditional_determined_coverage": 0.3333333333333333,
+      "true_delta_identification_bounds": [
+        -0.3333333333333333,
+        1.0
+      ],
+      "true_admissible_coverage_lower": null
+    }
+  },
+  "confirmation_example": {
+    "checks": {
+      "true_delta_lower": false,
+      "false_allow_upper": false,
+      "true_admissible_coverage_lower": false,
+      "clean_control": false
+    },
+    "all_conditions_met": false,
+    "main_experiment_ready": false,
+    "hypothesis_confirmed": false
   },
   "selftest_pass": true
 }

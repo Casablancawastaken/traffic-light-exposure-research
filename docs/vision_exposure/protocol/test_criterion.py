@@ -53,6 +53,8 @@ class CriterionTests(unittest.TestCase):
         self.assertEqual(calibration_adjustment([0] * 29, [0] * 29, self.config)['status'], 'UNDEFINED')
         invalid = copy.deepcopy(self.good)
         invalid['calibration_status'] = 'U'
+        self.assertEqual(decide_exposure(invalid, self.good, 0, 1, self.config), 'A')
+        invalid['traffic_light']['miss_rate'] = None
         self.assertEqual(decide_exposure(invalid, self.good, 0, 1, self.config), 'U')
 
     def test_invalid_calibration_adjustment(self):
@@ -74,6 +76,60 @@ class CriterionTests(unittest.TestCase):
         self.assertEqual(out['r2']['miss']['status'], 'UNDEFINED')
         out2 = calibrate_by_mode_scene_records(entries[:30] + [entries[0]], self.config)
         self.assertEqual(out2['r1']['miss']['status'], 'UNDEFINED')
+
+    def test_end_to_end_partial_adjustments(self):
+        group = {size: {'n_gt': 1, 'p_miss': .01, 'fp_expected': .01} for size in ('small','medium','large')}
+        scene = {'n_light': 1, 'p_light_miss': .20, 'p_color_error_given_found': .01,
+                 'fp_light_expected': .01, 'objects': {'person': group, 'car': group}}
+        adjustments = explicit_zero_adjustments([scene])
+        full = aggregate_forecasts([scene], adjustments)
+        self.assertEqual(decide_exposure(full, self.good, 0, 1, self.config), 'R')
+        del adjustments['car_large_fp_count']
+        partial = aggregate_forecasts([scene], adjustments)
+        self.assertAlmostEqual(partial['traffic_light']['miss_rate'], .2)
+        self.assertIsNone(partial['size_groups']['car_large']['precision'])
+        self.assertAlmostEqual(partial['size_groups']['car_large']['recall'], .99)
+        self.assertEqual(decide_exposure(partial, self.good, 0, 1, self.config), 'R')
+        scene['p_light_miss'] = .01
+        self.assertEqual(decide_exposure(aggregate_forecasts([scene],adjustments), self.good,0,1,self.config), 'U')
+        del adjustments['light_fp_count']
+        adjustments['car_large_fp_count'] = 0
+        result = aggregate_forecasts([scene],adjustments)
+        self.assertIsNone(result['traffic_light']['precision'])
+        self.assertEqual(decide_exposure(result, self.good,0,1,self.config),'A')
+
+    def test_color_undefined_scene_does_not_erase_support(self):
+        rows = [{'mode':'r','metric':'color_given_found_prob','scene_id':i,'observed':0,'predicted':0} for i in range(30)]
+        rows += [{'mode':'r','metric':'color_given_found_prob','scene_id':30,'observed':None,'predicted':.1}]
+        result = calibrate_by_mode_scene_records(rows,self.config)['r']['color_given_found_prob']
+        self.assertEqual(result['estimate'],0)
+        self.assertEqual(result['valid_scenes'],30)
+        self.assertEqual(result['excluded_undefined'],1)
+        self.assertEqual(result['status'],'ESTIMATED_ZERO')
+        result = calibrate_by_mode_scene_records(rows[1:],self.config)['r']['color_given_found_prob']
+        self.assertIsNone(result['estimate'])
+        self.assertEqual(result['valid_scenes'],29)
+        self.assertEqual(result['status'],'UNDEFINED')
+
+    def test_true_delta_worst_case(self):
+        from statistical_contract import truth_delta_bounds, delta_from_statuses
+        z = {'a':'Q','b':'F','c':'Q'}
+        d = {m:{'analytic':'A','proposed':'R'} for m in z}
+        self.assertAlmostEqual(delta_from_statuses(z,d),1/3)
+        self.assertEqual(truth_delta_bounds(z,d),[-1/3,1.0])
+
+    def test_perfect_control_discriminability(self):
+        from validate_protocol import perfect_controls
+        results = perfect_controls(self.config)
+        self.assertEqual([r['status'] for r in results],['Q','Q','Q','S'])
+        self.assertGreater(results[0]['small_person_precision_drop_upper'],.05)
+        self.assertLess(results[-1]['small_person_precision_drop_upper'],.05)
+
+    def test_status_changes_on_paired_resampling(self):
+        from validate_protocol import changing_status_example
+        result = changing_status_example(self.config)['result']
+        self.assertGreater(result['status_changed_replicates'],0)
+        self.assertGreater(len(result['status_patterns']),1)
 
     def test_nan_interval_and_priority_and_field_order(self):
         specs = {'unknown': {'direction': 'max', 'threshold': 0.05},

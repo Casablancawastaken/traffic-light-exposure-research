@@ -1,5 +1,5 @@
 {
-  "protocol_version": "2026-11-20.2",
+  "protocol_version": "2026-11-27.1",
   "decision_scope": "fixed_reference_distribution_not_per_new_scene",
   "reference_train_scenes": 150,
   "reference_calibration_scenes": 50,
@@ -11,7 +11,8 @@
     "paired_improvement_budget": 0.025,
     "status_tail_budget_each": 6.200396825396825e-06,
     "formula": "status_budget / (max_regimes * 2 * len(status_tests))",
-    "status_registry_note": "21 tests: 2 light risks, 12 size-group drops, 4 clean class-wide person/car minima, 3 clean light minima"
+    "status_registry_note": "21 tests: 2 light risks, 12 size-group drops, 4 clean class-wide person/car minima, 3 clean light minima",
+    "paired_improvement_budget_note": "0.025 retained as reserve; bootstrap is diagnostic only; true-delta bound follows from simultaneous status coverage"
   },
   "max_regimes": 96,
   "comparison": {
@@ -25,7 +26,10 @@
     "loss_for_undefined_decision": 1,
     "loss_for_undefined_truth_both_methods": 1,
     "claim_status_on_Q": "indeterminate",
-    "zero_allowed_false_allow_upper": null
+    "zero_allowed_false_allow_upper": null,
+    "confirmatory_delta": "min over S/F completions of all Q on original simultaneous status coverage event",
+    "diagnostic_delta": "loss charging Q equally; bootstrap lower is diagnostic and not a bound on true admissibility improvement",
+    "minimum_admissible_coverage_definition": "conservative lower |A intersection S|/(|S|+|Q minus A|), require nonempty confirmed S"
   },
   "status_tests": [
     "traffic_light_miss",
@@ -75,8 +79,9 @@
     "warning": "heuristic_not_95_percent_confidence_bound",
     "minimum_valid_scenes_per_mode_and_metric": 30,
     "pooling": "fixed_mode_r=(V,t,f,d)_only; 50_calibration_scenes; all_phases_clustered_within_scene; no_pooling_between_modes",
-    "undefined_residual": "UNDEFINED => U; never replace by a zero adjustment",
-    "estimated_zero": "ESTIMATED_ZERO is distinct from UNDEFINED"
+    "undefined_residual": "exclude nonfinite/missing observed or predicted residual within same mode and metric; count valid unique scenes; never impute zero; reject duplicate scene IDs",
+    "estimated_zero": "ESTIMATED_ZERO is distinct from UNDEFINED",
+    "partial_adjustment": "undefined propagates only to dependent counters/ratios; check all required metrics; definite violation wins over unknown"
   },
   "analysis_policy": {
     "extra_exposure_points": "at_most_one_per_each_of_16_V_f_d_groups_on_training_calibration_only",
@@ -84,7 +89,9 @@
     "independent_evaluation_passes": 1,
     "adaptive_test_scene_extension": false,
     "empty_admissible_set": "valid_output_not_success",
-    "unknown_denominators": "undefined_not_zero"
+    "unknown_denominators": "undefined_not_zero",
+    "independent_sample_size_status": "400 is previous candidate, not approved; simulation includes 4000; choose and freeze a feasible design before observing any independent image outcomes",
+    "main_experiment_ready": false
   },
   "required_size_groups": [
     "person_small",
@@ -98,7 +105,7 @@
     "status_test_count": 21,
     "absolute_clean_person_car": "per_class_aggregated_TP_FP_FN_across_three_size_groups",
     "degradation_tests": "per_size_group_precision_and_recall_paired_clean_vs_affected",
-    "confidence_method": "bounded_independent_scene_count_means_Hoeffding; exact_Clopper_Pearson_for_zero_or_cap_events; ratio_bounds_by_component_intervals",
+    "confidence_method": "bounded independent scene means: two-sided Chernoff binary-KL inversion, exact zero/cap endpoints; ratio of means by component bounds",
     "phase_cluster": "all_phases_of_a_scene_kept_together; one_independent_unit_is_one_scene",
     "counter_if_over_cap": "UNDEFINED_Q; never silently truncate or discard",
     "max_scene_counts": {
@@ -115,7 +122,25 @@
     "tolerance_absolute": 1e-12,
     "bootstrap_repetitions": 10000,
     "bootstrap_seed": 20261120,
-    "bootstrap_delta": "resample_entire_scene_with_all_phases_all_regimes; recompute_counter_intervals_and_S_F_Q_on_every_resample; use_fixed_prediction_decisions; compute_full_grid_paired_loss_and_one_sided_lower_percentile",
-    "bootstrap_inference_limit": "percentile_cluster_bootstrap_is_approximate_not_finite_sample_guaranteed; verify_coverage_before_final_claim"
+    "bootstrap_delta": "resample complete scenes across all modes and phases, recompute statuses, report proxy loss delta and worst-Q diagnostic, no confirmatory bootstrap claim",
+    "bootstrap_inference_limit": "diagnostic only; near-threshold synthetic validation in protocol_validation_report.json; confirmatory lower bound from original simultaneous statuses",
+    "paired_drop_method": "intersect marginal clean/affected difference (half metric alpha) and paired error-ratio identity using signed differences and denominator bounds (remaining half); unused alpha is conservative",
+    "pretest_simulation": {
+      "perfect_scene_sizes": [
+        400,
+        1200,
+        2400,
+        4000
+      ],
+      "coverage_sizes": [
+        400,
+        4000
+      ],
+      "coverage_replicates": 120,
+      "bootstrap_datasets_per_size": 30,
+      "bootstrap_repetitions_per_dataset": 80,
+      "status_change_example_repetitions": 200,
+      "main_experiment_ready": false
+    }
   }
 }
