@@ -29,3 +29,5 @@ outputs/
 outputs_bdd_control/
 runs/
 __pypackages__/
+
+outputs_controlled_*/

@@ -1,0 +1,577 @@
+imgsz,source,conf,pipeline,class,size,tp,fp,fn,correct_color,color_errors,precision,recall,color_error_denominator,color_error_rate
+960,full,0.05,top3_per_class,person,small,11,13,4,0,0,0.4583333333333333,0.7333333333333333,0,
+960,full,0.05,top3_per_class,person,medium,10,3,5,0,0,0.7692307692307693,0.6666666666666666,0,
+960,full,0.05,top3_per_class,person,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+960,full,0.05,top3_per_class,person,all,29,17,16,0,0,0.6304347826086957,0.6444444444444445,0,
+960,full,0.05,top3_per_class,car,small,13,26,2,0,0,0.3333333333333333,0.8666666666666667,0,
+960,full,0.05,top3_per_class,car,medium,14,17,1,0,0,0.45161290322580644,0.9333333333333333,0,
+960,full,0.05,top3_per_class,car,large,10,3,5,0,0,0.7692307692307693,0.6666666666666666,0,
+960,full,0.05,top3_per_class,car,all,37,46,8,0,0,0.4457831325301205,0.8222222222222222,0,
+960,full,0.05,top3_per_class,traffic light,small,15,27,0,15,0,0.35714285714285715,1.0,15,0.0
+960,full,0.05,top3_per_class,traffic light,medium,15,12,0,15,0,0.5555555555555556,1.0,15,0.0
+960,full,0.05,top3_per_class,traffic light,large,15,4,0,15,0,0.7894736842105263,1.0,15,0.0
+960,full,0.05,top3_per_class,traffic light,all,45,43,0,45,0,0.5113636363636364,1.0,45,0.0
+960,full,0.1,top3_per_class,person,small,11,9,4,0,0,0.55,0.7333333333333333,0,
+960,full,0.1,top3_per_class,person,medium,10,2,5,0,0,0.8333333333333334,0.6666666666666666,0,
+960,full,0.1,top3_per_class,person,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+960,full,0.1,top3_per_class,person,all,29,12,16,0,0,0.7073170731707317,0.6444444444444445,0,
+960,full,0.1,top3_per_class,car,small,13,13,2,0,0,0.5,0.8666666666666667,0,
+960,full,0.1,top3_per_class,car,medium,14,10,1,0,0,0.5833333333333334,0.9333333333333333,0,
+960,full,0.1,top3_per_class,car,large,10,2,5,0,0,0.8333333333333334,0.6666666666666666,0,
+960,full,0.1,top3_per_class,car,all,37,25,8,0,0,0.5967741935483871,0.8222222222222222,0,
+960,full,0.1,top3_per_class,traffic light,small,15,18,0,15,0,0.45454545454545453,1.0,15,0.0
+960,full,0.1,top3_per_class,traffic light,medium,15,11,0,15,0,0.5769230769230769,1.0,15,0.0
+960,full,0.1,top3_per_class,traffic light,large,15,3,0,15,0,0.8333333333333334,1.0,15,0.0
+960,full,0.1,top3_per_class,traffic light,all,45,32,0,45,0,0.5844155844155844,1.0,45,0.0
+960,full,0.15,top3_per_class,person,small,11,5,4,0,0,0.6875,0.7333333333333333,0,
+960,full,0.15,top3_per_class,person,medium,10,2,5,0,0,0.8333333333333334,0.6666666666666666,0,
+960,full,0.15,top3_per_class,person,large,8,0,7,0,0,1.0,0.5333333333333333,0,
+960,full,0.15,top3_per_class,person,all,29,7,16,0,0,0.8055555555555556,0.6444444444444445,0,
+960,full,0.15,top3_per_class,car,small,12,10,3,0,0,0.5454545454545454,0.8,0,
+960,full,0.15,top3_per_class,car,medium,14,5,1,0,0,0.7368421052631579,0.9333333333333333,0,
+960,full,0.15,top3_per_class,car,large,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,full,0.15,top3_per_class,car,all,36,16,9,0,0,0.6923076923076923,0.8,0,
+960,full,0.15,top3_per_class,traffic light,small,15,13,0,15,0,0.5357142857142857,1.0,15,0.0
+960,full,0.15,top3_per_class,traffic light,medium,15,10,0,15,0,0.6,1.0,15,0.0
+960,full,0.15,top3_per_class,traffic light,large,15,2,0,15,0,0.8823529411764706,1.0,15,0.0
+960,full,0.15,top3_per_class,traffic light,all,45,25,0,45,0,0.6428571428571429,1.0,45,0.0
+960,full,0.2,top3_per_class,person,small,11,3,4,0,0,0.7857142857142857,0.7333333333333333,0,
+960,full,0.2,top3_per_class,person,medium,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,full,0.2,top3_per_class,person,large,8,0,7,0,0,1.0,0.5333333333333333,0,
+960,full,0.2,top3_per_class,person,all,29,4,16,0,0,0.8787878787878788,0.6444444444444445,0,
+960,full,0.2,top3_per_class,car,small,12,7,3,0,0,0.631578947368421,0.8,0,
+960,full,0.2,top3_per_class,car,medium,14,4,1,0,0,0.7777777777777778,0.9333333333333333,0,
+960,full,0.2,top3_per_class,car,large,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,full,0.2,top3_per_class,car,all,36,12,9,0,0,0.75,0.8,0,
+960,full,0.2,top3_per_class,traffic light,small,15,11,0,15,0,0.5769230769230769,1.0,15,0.0
+960,full,0.2,top3_per_class,traffic light,medium,15,10,0,15,0,0.6,1.0,15,0.0
+960,full,0.2,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+960,full,0.2,top3_per_class,traffic light,all,45,22,0,45,0,0.6716417910447762,1.0,45,0.0
+960,full,0.25,top3_per_class,person,small,11,2,4,0,0,0.8461538461538461,0.7333333333333333,0,
+960,full,0.25,top3_per_class,person,medium,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,full,0.25,top3_per_class,person,large,8,0,7,0,0,1.0,0.5333333333333333,0,
+960,full,0.25,top3_per_class,person,all,29,3,16,0,0,0.90625,0.6444444444444445,0,
+960,full,0.25,top3_per_class,car,small,12,5,3,0,0,0.7058823529411765,0.8,0,
+960,full,0.25,top3_per_class,car,medium,14,4,1,0,0,0.7777777777777778,0.9333333333333333,0,
+960,full,0.25,top3_per_class,car,large,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,full,0.25,top3_per_class,car,all,36,10,9,0,0,0.782608695652174,0.8,0,
+960,full,0.25,top3_per_class,traffic light,small,15,9,0,15,0,0.625,1.0,15,0.0
+960,full,0.25,top3_per_class,traffic light,medium,15,7,0,15,0,0.6818181818181818,1.0,15,0.0
+960,full,0.25,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+960,full,0.25,top3_per_class,traffic light,all,45,17,0,45,0,0.7258064516129032,1.0,45,0.0
+960,full,0.3,top3_per_class,person,small,11,1,4,0,0,0.9166666666666666,0.7333333333333333,0,
+960,full,0.3,top3_per_class,person,medium,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,full,0.3,top3_per_class,person,large,8,0,7,0,0,1.0,0.5333333333333333,0,
+960,full,0.3,top3_per_class,person,all,29,2,16,0,0,0.9354838709677419,0.6444444444444445,0,
+960,full,0.3,top3_per_class,car,small,12,4,3,0,0,0.75,0.8,0,
+960,full,0.3,top3_per_class,car,medium,13,3,2,0,0,0.8125,0.8666666666666667,0,
+960,full,0.3,top3_per_class,car,large,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,full,0.3,top3_per_class,car,all,35,8,10,0,0,0.813953488372093,0.7777777777777778,0,
+960,full,0.3,top3_per_class,traffic light,small,15,7,0,15,0,0.6818181818181818,1.0,15,0.0
+960,full,0.3,top3_per_class,traffic light,medium,15,7,0,15,0,0.6818181818181818,1.0,15,0.0
+960,full,0.3,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+960,full,0.3,top3_per_class,traffic light,all,45,15,0,45,0,0.75,1.0,45,0.0
+960,full,0.4,top3_per_class,person,small,9,1,6,0,0,0.9,0.6,0,
+960,full,0.4,top3_per_class,person,medium,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,full,0.4,top3_per_class,person,large,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,full,0.4,top3_per_class,person,all,26,2,19,0,0,0.9285714285714286,0.5777777777777777,0,
+960,full,0.4,top3_per_class,car,small,12,1,3,0,0,0.9230769230769231,0.8,0,
+960,full,0.4,top3_per_class,car,medium,12,1,3,0,0,0.9230769230769231,0.8,0,
+960,full,0.4,top3_per_class,car,large,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,full,0.4,top3_per_class,car,all,34,3,11,0,0,0.918918918918919,0.7555555555555555,0,
+960,full,0.4,top3_per_class,traffic light,small,15,5,0,15,0,0.75,1.0,15,0.0
+960,full,0.4,top3_per_class,traffic light,medium,15,5,0,15,0,0.75,1.0,15,0.0
+960,full,0.4,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+960,full,0.4,top3_per_class,traffic light,all,45,11,0,45,0,0.8035714285714286,1.0,45,0.0
+960,full,0.5,top3_per_class,person,small,9,0,6,0,0,1.0,0.6,0,
+960,full,0.5,top3_per_class,person,medium,10,0,5,0,0,1.0,0.6666666666666666,0,
+960,full,0.5,top3_per_class,person,large,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,full,0.5,top3_per_class,person,all,26,0,19,0,0,1.0,0.5777777777777777,0,
+960,full,0.5,top3_per_class,car,small,10,0,5,0,0,1.0,0.6666666666666666,0,
+960,full,0.5,top3_per_class,car,medium,12,1,3,0,0,0.9230769230769231,0.8,0,
+960,full,0.5,top3_per_class,car,large,10,0,5,0,0,1.0,0.6666666666666666,0,
+960,full,0.5,top3_per_class,car,all,32,1,13,0,0,0.9696969696969697,0.7111111111111111,0,
+960,full,0.5,top3_per_class,traffic light,small,14,2,1,14,0,0.875,0.9333333333333333,14,0.0
+960,full,0.5,top3_per_class,traffic light,medium,15,3,0,15,0,0.8333333333333334,1.0,15,0.0
+960,full,0.5,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+960,full,0.5,top3_per_class,traffic light,all,44,6,1,44,0,0.88,0.9777777777777777,44,0.0
+960,tiles,0.05,top3_per_class,person,small,8,18,7,0,0,0.3076923076923077,0.5333333333333333,0,
+960,tiles,0.05,top3_per_class,person,medium,5,5,10,0,0,0.5,0.3333333333333333,0,
+960,tiles,0.05,top3_per_class,person,large,5,3,10,0,0,0.625,0.3333333333333333,0,
+960,tiles,0.05,top3_per_class,person,all,18,26,27,0,0,0.4090909090909091,0.4,0,
+960,tiles,0.05,top3_per_class,car,small,14,26,1,0,0,0.35,0.9333333333333333,0,
+960,tiles,0.05,top3_per_class,car,medium,9,7,6,0,0,0.5625,0.6,0,
+960,tiles,0.05,top3_per_class,car,large,7,2,8,0,0,0.7777777777777778,0.4666666666666667,0,
+960,tiles,0.05,top3_per_class,car,all,30,35,15,0,0,0.46153846153846156,0.6666666666666666,0,
+960,tiles,0.05,top3_per_class,traffic light,small,15,39,0,15,0,0.2777777777777778,1.0,15,0.0
+960,tiles,0.05,top3_per_class,traffic light,medium,15,12,0,15,0,0.5555555555555556,1.0,15,0.0
+960,tiles,0.05,top3_per_class,traffic light,large,14,0,1,14,0,1.0,0.9333333333333333,14,0.0
+960,tiles,0.05,top3_per_class,traffic light,all,44,51,1,44,0,0.4631578947368421,0.9777777777777777,44,0.0
+960,tiles,0.1,top3_per_class,person,small,8,11,7,0,0,0.42105263157894735,0.5333333333333333,0,
+960,tiles,0.1,top3_per_class,person,medium,4,3,11,0,0,0.5714285714285714,0.26666666666666666,0,
+960,tiles,0.1,top3_per_class,person,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+960,tiles,0.1,top3_per_class,person,all,17,15,28,0,0,0.53125,0.37777777777777777,0,
+960,tiles,0.1,top3_per_class,car,small,14,14,1,0,0,0.5,0.9333333333333333,0,
+960,tiles,0.1,top3_per_class,car,medium,8,4,7,0,0,0.6666666666666666,0.5333333333333333,0,
+960,tiles,0.1,top3_per_class,car,large,7,2,8,0,0,0.7777777777777778,0.4666666666666667,0,
+960,tiles,0.1,top3_per_class,car,all,29,20,16,0,0,0.5918367346938775,0.6444444444444445,0,
+960,tiles,0.1,top3_per_class,traffic light,small,15,22,0,15,0,0.40540540540540543,1.0,15,0.0
+960,tiles,0.1,top3_per_class,traffic light,medium,15,6,0,15,0,0.7142857142857143,1.0,15,0.0
+960,tiles,0.1,top3_per_class,traffic light,large,14,0,1,14,0,1.0,0.9333333333333333,14,0.0
+960,tiles,0.1,top3_per_class,traffic light,all,44,28,1,44,0,0.6111111111111112,0.9777777777777777,44,0.0
+960,tiles,0.15,top3_per_class,person,small,8,7,7,0,0,0.5333333333333333,0.5333333333333333,0,
+960,tiles,0.15,top3_per_class,person,medium,4,3,11,0,0,0.5714285714285714,0.26666666666666666,0,
+960,tiles,0.15,top3_per_class,person,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+960,tiles,0.15,top3_per_class,person,all,17,11,28,0,0,0.6071428571428571,0.37777777777777777,0,
+960,tiles,0.15,top3_per_class,car,small,14,10,1,0,0,0.5833333333333334,0.9333333333333333,0,
+960,tiles,0.15,top3_per_class,car,medium,8,2,7,0,0,0.8,0.5333333333333333,0,
+960,tiles,0.15,top3_per_class,car,large,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,tiles,0.15,top3_per_class,car,all,29,12,16,0,0,0.7073170731707317,0.6444444444444445,0,
+960,tiles,0.15,top3_per_class,traffic light,small,15,15,0,15,0,0.5,1.0,15,0.0
+960,tiles,0.15,top3_per_class,traffic light,medium,15,4,0,15,0,0.7894736842105263,1.0,15,0.0
+960,tiles,0.15,top3_per_class,traffic light,large,13,0,2,13,0,1.0,0.8666666666666667,13,0.0
+960,tiles,0.15,top3_per_class,traffic light,all,43,19,2,43,0,0.6935483870967742,0.9555555555555556,43,0.0
+960,tiles,0.2,top3_per_class,person,small,8,5,7,0,0,0.6153846153846154,0.5333333333333333,0,
+960,tiles,0.2,top3_per_class,person,medium,4,2,11,0,0,0.6666666666666666,0.26666666666666666,0,
+960,tiles,0.2,top3_per_class,person,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+960,tiles,0.2,top3_per_class,person,all,17,8,28,0,0,0.68,0.37777777777777777,0,
+960,tiles,0.2,top3_per_class,car,small,14,8,1,0,0,0.6363636363636364,0.9333333333333333,0,
+960,tiles,0.2,top3_per_class,car,medium,8,0,7,0,0,1.0,0.5333333333333333,0,
+960,tiles,0.2,top3_per_class,car,large,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,tiles,0.2,top3_per_class,car,all,29,8,16,0,0,0.7837837837837838,0.6444444444444445,0,
+960,tiles,0.2,top3_per_class,traffic light,small,15,11,0,15,0,0.5769230769230769,1.0,15,0.0
+960,tiles,0.2,top3_per_class,traffic light,medium,15,3,0,15,0,0.8333333333333334,1.0,15,0.0
+960,tiles,0.2,top3_per_class,traffic light,large,13,0,2,13,0,1.0,0.8666666666666667,13,0.0
+960,tiles,0.2,top3_per_class,traffic light,all,43,14,2,43,0,0.7543859649122807,0.9555555555555556,43,0.0
+960,tiles,0.25,top3_per_class,person,small,7,5,8,0,0,0.5833333333333334,0.4666666666666667,0,
+960,tiles,0.25,top3_per_class,person,medium,4,2,11,0,0,0.6666666666666666,0.26666666666666666,0,
+960,tiles,0.25,top3_per_class,person,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+960,tiles,0.25,top3_per_class,person,all,16,8,29,0,0,0.6666666666666666,0.35555555555555557,0,
+960,tiles,0.25,top3_per_class,car,small,12,5,3,0,0,0.7058823529411765,0.8,0,
+960,tiles,0.25,top3_per_class,car,medium,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,tiles,0.25,top3_per_class,car,large,5,0,10,0,0,1.0,0.3333333333333333,0,
+960,tiles,0.25,top3_per_class,car,all,24,5,21,0,0,0.8275862068965517,0.5333333333333333,0,
+960,tiles,0.25,top3_per_class,traffic light,small,15,9,0,15,0,0.625,1.0,15,0.0
+960,tiles,0.25,top3_per_class,traffic light,medium,15,2,0,15,0,0.8823529411764706,1.0,15,0.0
+960,tiles,0.25,top3_per_class,traffic light,large,12,0,3,12,0,1.0,0.8,12,0.0
+960,tiles,0.25,top3_per_class,traffic light,all,42,11,3,42,0,0.7924528301886793,0.9333333333333333,42,0.0
+960,tiles,0.3,top3_per_class,person,small,7,4,8,0,0,0.6363636363636364,0.4666666666666667,0,
+960,tiles,0.3,top3_per_class,person,medium,4,2,11,0,0,0.6666666666666666,0.26666666666666666,0,
+960,tiles,0.3,top3_per_class,person,large,5,0,10,0,0,1.0,0.3333333333333333,0,
+960,tiles,0.3,top3_per_class,person,all,16,6,29,0,0,0.7272727272727273,0.35555555555555557,0,
+960,tiles,0.3,top3_per_class,car,small,12,4,3,0,0,0.75,0.8,0,
+960,tiles,0.3,top3_per_class,car,medium,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,tiles,0.3,top3_per_class,car,large,5,0,10,0,0,1.0,0.3333333333333333,0,
+960,tiles,0.3,top3_per_class,car,all,24,4,21,0,0,0.8571428571428571,0.5333333333333333,0,
+960,tiles,0.3,top3_per_class,traffic light,small,15,8,0,15,0,0.6521739130434783,1.0,15,0.0
+960,tiles,0.3,top3_per_class,traffic light,medium,15,2,0,15,0,0.8823529411764706,1.0,15,0.0
+960,tiles,0.3,top3_per_class,traffic light,large,11,0,4,11,0,1.0,0.7333333333333333,11,0.0
+960,tiles,0.3,top3_per_class,traffic light,all,41,10,4,41,0,0.803921568627451,0.9111111111111111,41,0.0
+960,tiles,0.4,top3_per_class,person,small,7,2,8,0,0,0.7777777777777778,0.4666666666666667,0,
+960,tiles,0.4,top3_per_class,person,medium,4,2,11,0,0,0.6666666666666666,0.26666666666666666,0,
+960,tiles,0.4,top3_per_class,person,large,5,0,10,0,0,1.0,0.3333333333333333,0,
+960,tiles,0.4,top3_per_class,person,all,16,4,29,0,0,0.8,0.35555555555555557,0,
+960,tiles,0.4,top3_per_class,car,small,11,1,4,0,0,0.9166666666666666,0.7333333333333333,0,
+960,tiles,0.4,top3_per_class,car,medium,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,tiles,0.4,top3_per_class,car,large,3,0,12,0,0,1.0,0.2,0,
+960,tiles,0.4,top3_per_class,car,all,21,1,24,0,0,0.9545454545454546,0.4666666666666667,0,
+960,tiles,0.4,top3_per_class,traffic light,small,15,5,0,15,0,0.75,1.0,15,0.0
+960,tiles,0.4,top3_per_class,traffic light,medium,15,1,0,15,0,0.9375,1.0,15,0.0
+960,tiles,0.4,top3_per_class,traffic light,large,8,0,7,8,0,1.0,0.5333333333333333,8,0.0
+960,tiles,0.4,top3_per_class,traffic light,all,38,6,7,38,0,0.8636363636363636,0.8444444444444444,38,0.0
+960,tiles,0.5,top3_per_class,person,small,5,0,10,0,0,1.0,0.3333333333333333,0,
+960,tiles,0.5,top3_per_class,person,medium,4,1,11,0,0,0.8,0.26666666666666666,0,
+960,tiles,0.5,top3_per_class,person,large,5,0,10,0,0,1.0,0.3333333333333333,0,
+960,tiles,0.5,top3_per_class,person,all,14,1,31,0,0,0.9333333333333333,0.3111111111111111,0,
+960,tiles,0.5,top3_per_class,car,small,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,tiles,0.5,top3_per_class,car,medium,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,tiles,0.5,top3_per_class,car,large,3,0,12,0,0,1.0,0.2,0,
+960,tiles,0.5,top3_per_class,car,all,17,0,28,0,0,1.0,0.37777777777777777,0,
+960,tiles,0.5,top3_per_class,traffic light,small,15,3,0,15,0,0.8333333333333334,1.0,15,0.0
+960,tiles,0.5,top3_per_class,traffic light,medium,15,1,0,15,0,0.9375,1.0,15,0.0
+960,tiles,0.5,top3_per_class,traffic light,large,6,0,9,6,0,1.0,0.4,6,0.0
+960,tiles,0.5,top3_per_class,traffic light,all,36,4,9,36,0,0.9,0.8,36,0.0
+960,merged,0.05,top3_per_class,person,small,12,23,3,0,0,0.34285714285714286,0.8,0,
+960,merged,0.05,top3_per_class,person,medium,10,6,5,0,0,0.625,0.6666666666666666,0,
+960,merged,0.05,top3_per_class,person,large,8,3,7,0,0,0.7272727272727273,0.5333333333333333,0,
+960,merged,0.05,top3_per_class,person,all,30,32,15,0,0,0.4838709677419355,0.6666666666666666,0,
+960,merged,0.05,top3_per_class,car,small,14,32,1,0,0,0.30434782608695654,0.9333333333333333,0,
+960,merged,0.05,top3_per_class,car,medium,14,17,1,0,0,0.45161290322580644,0.9333333333333333,0,
+960,merged,0.05,top3_per_class,car,large,10,2,5,0,0,0.8333333333333334,0.6666666666666666,0,
+960,merged,0.05,top3_per_class,car,all,38,51,7,0,0,0.42696629213483145,0.8444444444444444,0,
+960,merged,0.05,top3_per_class,traffic light,small,15,40,0,15,0,0.2727272727272727,1.0,15,0.0
+960,merged,0.05,top3_per_class,traffic light,medium,15,18,0,15,0,0.45454545454545453,1.0,15,0.0
+960,merged,0.05,top3_per_class,traffic light,large,15,3,0,15,0,0.8333333333333334,1.0,15,0.0
+960,merged,0.05,top3_per_class,traffic light,all,45,61,0,45,0,0.42452830188679247,1.0,45,0.0
+960,merged,0.1,top3_per_class,person,small,12,15,3,0,0,0.4444444444444444,0.8,0,
+960,merged,0.1,top3_per_class,person,medium,10,4,5,0,0,0.7142857142857143,0.6666666666666666,0,
+960,merged,0.1,top3_per_class,person,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+960,merged,0.1,top3_per_class,person,all,30,20,15,0,0,0.6,0.6666666666666666,0,
+960,merged,0.1,top3_per_class,car,small,14,21,1,0,0,0.4,0.9333333333333333,0,
+960,merged,0.1,top3_per_class,car,medium,14,12,1,0,0,0.5384615384615384,0.9333333333333333,0,
+960,merged,0.1,top3_per_class,car,large,10,2,5,0,0,0.8333333333333334,0.6666666666666666,0,
+960,merged,0.1,top3_per_class,car,all,38,35,7,0,0,0.5205479452054794,0.8444444444444444,0,
+960,merged,0.1,top3_per_class,traffic light,small,15,27,0,15,0,0.35714285714285715,1.0,15,0.0
+960,merged,0.1,top3_per_class,traffic light,medium,15,14,0,15,0,0.5172413793103449,1.0,15,0.0
+960,merged,0.1,top3_per_class,traffic light,large,15,3,0,15,0,0.8333333333333334,1.0,15,0.0
+960,merged,0.1,top3_per_class,traffic light,all,45,44,0,45,0,0.5056179775280899,1.0,45,0.0
+960,merged,0.15,top3_per_class,person,small,12,9,3,0,0,0.5714285714285714,0.8,0,
+960,merged,0.15,top3_per_class,person,medium,10,4,5,0,0,0.7142857142857143,0.6666666666666666,0,
+960,merged,0.15,top3_per_class,person,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+960,merged,0.15,top3_per_class,person,all,30,14,15,0,0,0.6818181818181818,0.6666666666666666,0,
+960,merged,0.15,top3_per_class,car,small,14,17,1,0,0,0.45161290322580644,0.9333333333333333,0,
+960,merged,0.15,top3_per_class,car,medium,14,5,1,0,0,0.7368421052631579,0.9333333333333333,0,
+960,merged,0.15,top3_per_class,car,large,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,merged,0.15,top3_per_class,car,all,38,23,7,0,0,0.6229508196721312,0.8444444444444444,0,
+960,merged,0.15,top3_per_class,traffic light,small,15,21,0,15,0,0.4166666666666667,1.0,15,0.0
+960,merged,0.15,top3_per_class,traffic light,medium,15,13,0,15,0,0.5357142857142857,1.0,15,0.0
+960,merged,0.15,top3_per_class,traffic light,large,15,2,0,15,0,0.8823529411764706,1.0,15,0.0
+960,merged,0.15,top3_per_class,traffic light,all,45,36,0,45,0,0.5555555555555556,1.0,45,0.0
+960,merged,0.2,top3_per_class,person,small,12,7,3,0,0,0.631578947368421,0.8,0,
+960,merged,0.2,top3_per_class,person,medium,10,2,5,0,0,0.8333333333333334,0.6666666666666666,0,
+960,merged,0.2,top3_per_class,person,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+960,merged,0.2,top3_per_class,person,all,30,10,15,0,0,0.75,0.6666666666666666,0,
+960,merged,0.2,top3_per_class,car,small,14,14,1,0,0,0.5,0.9333333333333333,0,
+960,merged,0.2,top3_per_class,car,medium,14,4,1,0,0,0.7777777777777778,0.9333333333333333,0,
+960,merged,0.2,top3_per_class,car,large,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,merged,0.2,top3_per_class,car,all,38,19,7,0,0,0.6666666666666666,0.8444444444444444,0,
+960,merged,0.2,top3_per_class,traffic light,small,15,16,0,15,0,0.4838709677419355,1.0,15,0.0
+960,merged,0.2,top3_per_class,traffic light,medium,15,12,0,15,0,0.5555555555555556,1.0,15,0.0
+960,merged,0.2,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+960,merged,0.2,top3_per_class,traffic light,all,45,29,0,45,0,0.6081081081081081,1.0,45,0.0
+960,merged,0.25,top3_per_class,person,small,11,6,4,0,0,0.6470588235294118,0.7333333333333333,0,
+960,merged,0.25,top3_per_class,person,medium,10,2,5,0,0,0.8333333333333334,0.6666666666666666,0,
+960,merged,0.25,top3_per_class,person,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+960,merged,0.25,top3_per_class,person,all,29,9,16,0,0,0.7631578947368421,0.6444444444444445,0,
+960,merged,0.25,top3_per_class,car,small,13,10,2,0,0,0.5652173913043478,0.8666666666666667,0,
+960,merged,0.25,top3_per_class,car,medium,14,4,1,0,0,0.7777777777777778,0.9333333333333333,0,
+960,merged,0.25,top3_per_class,car,large,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,merged,0.25,top3_per_class,car,all,37,15,8,0,0,0.7115384615384616,0.8222222222222222,0,
+960,merged,0.25,top3_per_class,traffic light,small,15,12,0,15,0,0.5555555555555556,1.0,15,0.0
+960,merged,0.25,top3_per_class,traffic light,medium,15,8,0,15,0,0.6521739130434783,1.0,15,0.0
+960,merged,0.25,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+960,merged,0.25,top3_per_class,traffic light,all,45,21,0,45,0,0.6818181818181818,1.0,45,0.0
+960,merged,0.3,top3_per_class,person,small,11,5,4,0,0,0.6875,0.7333333333333333,0,
+960,merged,0.3,top3_per_class,person,medium,10,2,5,0,0,0.8333333333333334,0.6666666666666666,0,
+960,merged,0.3,top3_per_class,person,large,8,0,7,0,0,1.0,0.5333333333333333,0,
+960,merged,0.3,top3_per_class,person,all,29,7,16,0,0,0.8055555555555556,0.6444444444444445,0,
+960,merged,0.3,top3_per_class,car,small,13,8,2,0,0,0.6190476190476191,0.8666666666666667,0,
+960,merged,0.3,top3_per_class,car,medium,13,3,2,0,0,0.8125,0.8666666666666667,0,
+960,merged,0.3,top3_per_class,car,large,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,merged,0.3,top3_per_class,car,all,36,12,9,0,0,0.75,0.8,0,
+960,merged,0.3,top3_per_class,traffic light,small,15,10,0,15,0,0.6,1.0,15,0.0
+960,merged,0.3,top3_per_class,traffic light,medium,15,8,0,15,0,0.6521739130434783,1.0,15,0.0
+960,merged,0.3,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+960,merged,0.3,top3_per_class,traffic light,all,45,19,0,45,0,0.703125,1.0,45,0.0
+960,merged,0.4,top3_per_class,person,small,9,3,6,0,0,0.75,0.6,0,
+960,merged,0.4,top3_per_class,person,medium,10,2,5,0,0,0.8333333333333334,0.6666666666666666,0,
+960,merged,0.4,top3_per_class,person,large,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,merged,0.4,top3_per_class,person,all,26,5,19,0,0,0.8387096774193549,0.5777777777777777,0,
+960,merged,0.4,top3_per_class,car,small,13,2,2,0,0,0.8666666666666667,0.8666666666666667,0,
+960,merged,0.4,top3_per_class,car,medium,12,1,3,0,0,0.9230769230769231,0.8,0,
+960,merged,0.4,top3_per_class,car,large,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,merged,0.4,top3_per_class,car,all,35,4,10,0,0,0.8974358974358975,0.7777777777777778,0,
+960,merged,0.4,top3_per_class,traffic light,small,15,7,0,15,0,0.6818181818181818,1.0,15,0.0
+960,merged,0.4,top3_per_class,traffic light,medium,15,6,0,15,0,0.7142857142857143,1.0,15,0.0
+960,merged,0.4,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+960,merged,0.4,top3_per_class,traffic light,all,45,14,0,45,0,0.7627118644067796,1.0,45,0.0
+960,merged,0.5,top3_per_class,person,small,9,0,6,0,0,1.0,0.6,0,
+960,merged,0.5,top3_per_class,person,medium,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+960,merged,0.5,top3_per_class,person,large,7,0,8,0,0,1.0,0.4666666666666667,0,
+960,merged,0.5,top3_per_class,person,all,26,1,19,0,0,0.9629629629629629,0.5777777777777777,0,
+960,merged,0.5,top3_per_class,car,small,11,0,4,0,0,1.0,0.7333333333333333,0,
+960,merged,0.5,top3_per_class,car,medium,12,1,3,0,0,0.9230769230769231,0.8,0,
+960,merged,0.5,top3_per_class,car,large,10,0,5,0,0,1.0,0.6666666666666666,0,
+960,merged,0.5,top3_per_class,car,all,33,1,12,0,0,0.9705882352941176,0.7333333333333333,0,
+960,merged,0.5,top3_per_class,traffic light,small,15,4,0,15,0,0.7894736842105263,1.0,15,0.0
+960,merged,0.5,top3_per_class,traffic light,medium,15,4,0,15,0,0.7894736842105263,1.0,15,0.0
+960,merged,0.5,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+960,merged,0.5,top3_per_class,traffic light,all,45,9,0,45,0,0.8333333333333334,1.0,45,0.0
+1280,full,0.05,top3_per_class,person,small,10,13,5,0,0,0.43478260869565216,0.6666666666666666,0,
+1280,full,0.05,top3_per_class,person,medium,11,4,4,0,0,0.7333333333333333,0.7333333333333333,0,
+1280,full,0.05,top3_per_class,person,large,6,3,9,0,0,0.6666666666666666,0.4,0,
+1280,full,0.05,top3_per_class,person,all,27,20,18,0,0,0.574468085106383,0.6,0,
+1280,full,0.05,top3_per_class,car,small,14,29,1,0,0,0.32558139534883723,0.9333333333333333,0,
+1280,full,0.05,top3_per_class,car,medium,12,14,3,0,0,0.46153846153846156,0.8,0,
+1280,full,0.05,top3_per_class,car,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,full,0.05,top3_per_class,car,all,34,44,11,0,0,0.4358974358974359,0.7555555555555555,0,
+1280,full,0.05,top3_per_class,traffic light,small,15,28,0,15,0,0.3488372093023256,1.0,15,0.0
+1280,full,0.05,top3_per_class,traffic light,medium,15,15,0,15,0,0.5,1.0,15,0.0
+1280,full,0.05,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,full,0.05,top3_per_class,traffic light,all,45,44,0,45,0,0.5056179775280899,1.0,45,0.0
+1280,full,0.1,top3_per_class,person,small,9,11,6,0,0,0.45,0.6,0,
+1280,full,0.1,top3_per_class,person,medium,11,2,4,0,0,0.8461538461538461,0.7333333333333333,0,
+1280,full,0.1,top3_per_class,person,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+1280,full,0.1,top3_per_class,person,all,25,14,20,0,0,0.6410256410256411,0.5555555555555556,0,
+1280,full,0.1,top3_per_class,car,small,14,17,1,0,0,0.45161290322580644,0.9333333333333333,0,
+1280,full,0.1,top3_per_class,car,medium,11,6,4,0,0,0.6470588235294118,0.7333333333333333,0,
+1280,full,0.1,top3_per_class,car,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,full,0.1,top3_per_class,car,all,33,24,12,0,0,0.5789473684210527,0.7333333333333333,0,
+1280,full,0.1,top3_per_class,traffic light,small,15,20,0,15,0,0.42857142857142855,1.0,15,0.0
+1280,full,0.1,top3_per_class,traffic light,medium,15,11,0,15,0,0.5769230769230769,1.0,15,0.0
+1280,full,0.1,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,full,0.1,top3_per_class,traffic light,all,45,32,0,45,0,0.5844155844155844,1.0,45,0.0
+1280,full,0.15,top3_per_class,person,small,9,5,6,0,0,0.6428571428571429,0.6,0,
+1280,full,0.15,top3_per_class,person,medium,11,1,4,0,0,0.9166666666666666,0.7333333333333333,0,
+1280,full,0.15,top3_per_class,person,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+1280,full,0.15,top3_per_class,person,all,25,7,20,0,0,0.78125,0.5555555555555556,0,
+1280,full,0.15,top3_per_class,car,small,12,13,3,0,0,0.48,0.8,0,
+1280,full,0.15,top3_per_class,car,medium,11,4,4,0,0,0.7333333333333333,0.7333333333333333,0,
+1280,full,0.15,top3_per_class,car,large,7,0,8,0,0,1.0,0.4666666666666667,0,
+1280,full,0.15,top3_per_class,car,all,30,17,15,0,0,0.6382978723404256,0.6666666666666666,0,
+1280,full,0.15,top3_per_class,traffic light,small,15,17,0,15,0,0.46875,1.0,15,0.0
+1280,full,0.15,top3_per_class,traffic light,medium,15,7,0,15,0,0.6818181818181818,1.0,15,0.0
+1280,full,0.15,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,full,0.15,top3_per_class,traffic light,all,45,25,0,45,0,0.6428571428571429,1.0,45,0.0
+1280,full,0.2,top3_per_class,person,small,9,1,6,0,0,0.9,0.6,0,
+1280,full,0.2,top3_per_class,person,medium,11,1,4,0,0,0.9166666666666666,0.7333333333333333,0,
+1280,full,0.2,top3_per_class,person,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+1280,full,0.2,top3_per_class,person,all,25,3,20,0,0,0.8928571428571429,0.5555555555555556,0,
+1280,full,0.2,top3_per_class,car,small,12,11,3,0,0,0.5217391304347826,0.8,0,
+1280,full,0.2,top3_per_class,car,medium,11,4,4,0,0,0.7333333333333333,0.7333333333333333,0,
+1280,full,0.2,top3_per_class,car,large,7,0,8,0,0,1.0,0.4666666666666667,0,
+1280,full,0.2,top3_per_class,car,all,30,15,15,0,0,0.6666666666666666,0.6666666666666666,0,
+1280,full,0.2,top3_per_class,traffic light,small,15,16,0,15,0,0.4838709677419355,1.0,15,0.0
+1280,full,0.2,top3_per_class,traffic light,medium,15,6,0,15,0,0.7142857142857143,1.0,15,0.0
+1280,full,0.2,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,full,0.2,top3_per_class,traffic light,all,45,23,0,45,0,0.6617647058823529,1.0,45,0.0
+1280,full,0.25,top3_per_class,person,small,9,1,6,0,0,0.9,0.6,0,
+1280,full,0.25,top3_per_class,person,medium,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,full,0.25,top3_per_class,person,large,4,1,11,0,0,0.8,0.26666666666666666,0,
+1280,full,0.25,top3_per_class,person,all,21,3,24,0,0,0.875,0.4666666666666667,0,
+1280,full,0.25,top3_per_class,car,small,12,6,3,0,0,0.6666666666666666,0.8,0,
+1280,full,0.25,top3_per_class,car,medium,11,3,4,0,0,0.7857142857142857,0.7333333333333333,0,
+1280,full,0.25,top3_per_class,car,large,6,0,9,0,0,1.0,0.4,0,
+1280,full,0.25,top3_per_class,car,all,29,9,16,0,0,0.7631578947368421,0.6444444444444445,0,
+1280,full,0.25,top3_per_class,traffic light,small,15,10,0,15,0,0.6,1.0,15,0.0
+1280,full,0.25,top3_per_class,traffic light,medium,15,6,0,15,0,0.7142857142857143,1.0,15,0.0
+1280,full,0.25,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,full,0.25,top3_per_class,traffic light,all,45,17,0,45,0,0.7258064516129032,1.0,45,0.0
+1280,full,0.3,top3_per_class,person,small,7,1,8,0,0,0.875,0.4666666666666667,0,
+1280,full,0.3,top3_per_class,person,medium,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,full,0.3,top3_per_class,person,large,4,1,11,0,0,0.8,0.26666666666666666,0,
+1280,full,0.3,top3_per_class,person,all,19,3,26,0,0,0.8636363636363636,0.4222222222222222,0,
+1280,full,0.3,top3_per_class,car,small,12,3,3,0,0,0.8,0.8,0,
+1280,full,0.3,top3_per_class,car,medium,11,1,4,0,0,0.9166666666666666,0.7333333333333333,0,
+1280,full,0.3,top3_per_class,car,large,6,0,9,0,0,1.0,0.4,0,
+1280,full,0.3,top3_per_class,car,all,29,4,16,0,0,0.8787878787878788,0.6444444444444445,0,
+1280,full,0.3,top3_per_class,traffic light,small,15,8,0,15,0,0.6521739130434783,1.0,15,0.0
+1280,full,0.3,top3_per_class,traffic light,medium,15,5,0,15,0,0.75,1.0,15,0.0
+1280,full,0.3,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,full,0.3,top3_per_class,traffic light,all,45,14,0,45,0,0.7627118644067796,1.0,45,0.0
+1280,full,0.4,top3_per_class,person,small,7,1,8,0,0,0.875,0.4666666666666667,0,
+1280,full,0.4,top3_per_class,person,medium,7,1,8,0,0,0.875,0.4666666666666667,0,
+1280,full,0.4,top3_per_class,person,large,4,0,11,0,0,1.0,0.26666666666666666,0,
+1280,full,0.4,top3_per_class,person,all,18,2,27,0,0,0.9,0.4,0,
+1280,full,0.4,top3_per_class,car,small,12,2,3,0,0,0.8571428571428571,0.8,0,
+1280,full,0.4,top3_per_class,car,medium,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+1280,full,0.4,top3_per_class,car,large,5,0,10,0,0,1.0,0.3333333333333333,0,
+1280,full,0.4,top3_per_class,car,all,27,3,18,0,0,0.9,0.6,0,
+1280,full,0.4,top3_per_class,traffic light,small,15,4,0,15,0,0.7894736842105263,1.0,15,0.0
+1280,full,0.4,top3_per_class,traffic light,medium,15,5,0,15,0,0.75,1.0,15,0.0
+1280,full,0.4,top3_per_class,traffic light,large,14,1,1,14,0,0.9333333333333333,0.9333333333333333,14,0.0
+1280,full,0.4,top3_per_class,traffic light,all,44,10,1,44,0,0.8148148148148148,0.9777777777777777,44,0.0
+1280,full,0.5,top3_per_class,person,small,7,0,8,0,0,1.0,0.4666666666666667,0,
+1280,full,0.5,top3_per_class,person,medium,4,1,11,0,0,0.8,0.26666666666666666,0,
+1280,full,0.5,top3_per_class,person,large,3,0,12,0,0,1.0,0.2,0,
+1280,full,0.5,top3_per_class,person,all,14,1,31,0,0,0.9333333333333333,0.3111111111111111,0,
+1280,full,0.5,top3_per_class,car,small,12,2,3,0,0,0.8571428571428571,0.8,0,
+1280,full,0.5,top3_per_class,car,medium,9,1,6,0,0,0.9,0.6,0,
+1280,full,0.5,top3_per_class,car,large,4,0,11,0,0,1.0,0.26666666666666666,0,
+1280,full,0.5,top3_per_class,car,all,25,3,20,0,0,0.8928571428571429,0.5555555555555556,0,
+1280,full,0.5,top3_per_class,traffic light,small,15,4,0,15,0,0.7894736842105263,1.0,15,0.0
+1280,full,0.5,top3_per_class,traffic light,medium,15,3,0,15,0,0.8333333333333334,1.0,15,0.0
+1280,full,0.5,top3_per_class,traffic light,large,14,0,1,14,0,1.0,0.9333333333333333,14,0.0
+1280,full,0.5,top3_per_class,traffic light,all,44,7,1,44,0,0.8627450980392157,0.9777777777777777,44,0.0
+1280,tiles,0.05,top3_per_class,person,small,8,7,7,0,0,0.5333333333333333,0.5333333333333333,0,
+1280,tiles,0.05,top3_per_class,person,medium,4,8,11,0,0,0.3333333333333333,0.26666666666666666,0,
+1280,tiles,0.05,top3_per_class,person,large,5,4,10,0,0,0.5555555555555556,0.3333333333333333,0,
+1280,tiles,0.05,top3_per_class,person,all,17,19,28,0,0,0.4722222222222222,0.37777777777777777,0,
+1280,tiles,0.05,top3_per_class,car,small,12,29,3,0,0,0.2926829268292683,0.8,0,
+1280,tiles,0.05,top3_per_class,car,medium,8,7,7,0,0,0.5333333333333333,0.5333333333333333,0,
+1280,tiles,0.05,top3_per_class,car,large,6,2,9,0,0,0.75,0.4,0,
+1280,tiles,0.05,top3_per_class,car,all,26,38,19,0,0,0.40625,0.5777777777777777,0,
+1280,tiles,0.05,top3_per_class,traffic light,small,15,38,0,15,0,0.2830188679245283,1.0,15,0.0
+1280,tiles,0.05,top3_per_class,traffic light,medium,14,3,1,14,0,0.8235294117647058,0.9333333333333333,14,0.0
+1280,tiles,0.05,top3_per_class,traffic light,large,13,0,2,13,0,1.0,0.8666666666666667,13,0.0
+1280,tiles,0.05,top3_per_class,traffic light,all,42,41,3,42,0,0.5060240963855421,0.9333333333333333,42,0.0
+1280,tiles,0.1,top3_per_class,person,small,6,5,9,0,0,0.5454545454545454,0.4,0,
+1280,tiles,0.1,top3_per_class,person,medium,4,2,11,0,0,0.6666666666666666,0.26666666666666666,0,
+1280,tiles,0.1,top3_per_class,person,large,5,4,10,0,0,0.5555555555555556,0.3333333333333333,0,
+1280,tiles,0.1,top3_per_class,person,all,15,11,30,0,0,0.5769230769230769,0.3333333333333333,0,
+1280,tiles,0.1,top3_per_class,car,small,12,15,3,0,0,0.4444444444444444,0.8,0,
+1280,tiles,0.1,top3_per_class,car,medium,7,3,8,0,0,0.7,0.4666666666666667,0,
+1280,tiles,0.1,top3_per_class,car,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+1280,tiles,0.1,top3_per_class,car,all,24,19,21,0,0,0.5581395348837209,0.5333333333333333,0,
+1280,tiles,0.1,top3_per_class,traffic light,small,15,26,0,15,0,0.36585365853658536,1.0,15,0.0
+1280,tiles,0.1,top3_per_class,traffic light,medium,14,2,1,14,0,0.875,0.9333333333333333,14,0.0
+1280,tiles,0.1,top3_per_class,traffic light,large,9,0,6,9,0,1.0,0.6,9,0.0
+1280,tiles,0.1,top3_per_class,traffic light,all,38,28,7,38,0,0.5757575757575758,0.8444444444444444,38,0.0
+1280,tiles,0.15,top3_per_class,person,small,6,3,9,0,0,0.6666666666666666,0.4,0,
+1280,tiles,0.15,top3_per_class,person,medium,4,2,11,0,0,0.6666666666666666,0.26666666666666666,0,
+1280,tiles,0.15,top3_per_class,person,large,5,0,10,0,0,1.0,0.3333333333333333,0,
+1280,tiles,0.15,top3_per_class,person,all,15,5,30,0,0,0.75,0.3333333333333333,0,
+1280,tiles,0.15,top3_per_class,car,small,12,7,3,0,0,0.631578947368421,0.8,0,
+1280,tiles,0.15,top3_per_class,car,medium,7,1,8,0,0,0.875,0.4666666666666667,0,
+1280,tiles,0.15,top3_per_class,car,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+1280,tiles,0.15,top3_per_class,car,all,24,9,21,0,0,0.7272727272727273,0.5333333333333333,0,
+1280,tiles,0.15,top3_per_class,traffic light,small,15,21,0,15,0,0.4166666666666667,1.0,15,0.0
+1280,tiles,0.15,top3_per_class,traffic light,medium,13,2,2,13,0,0.8666666666666667,0.8666666666666667,13,0.0
+1280,tiles,0.15,top3_per_class,traffic light,large,8,0,7,8,0,1.0,0.5333333333333333,8,0.0
+1280,tiles,0.15,top3_per_class,traffic light,all,36,23,9,36,0,0.6101694915254238,0.8,36,0.0
+1280,tiles,0.2,top3_per_class,person,small,6,3,9,0,0,0.6666666666666666,0.4,0,
+1280,tiles,0.2,top3_per_class,person,medium,4,2,11,0,0,0.6666666666666666,0.26666666666666666,0,
+1280,tiles,0.2,top3_per_class,person,large,5,0,10,0,0,1.0,0.3333333333333333,0,
+1280,tiles,0.2,top3_per_class,person,all,15,5,30,0,0,0.75,0.3333333333333333,0,
+1280,tiles,0.2,top3_per_class,car,small,11,5,4,0,0,0.6875,0.7333333333333333,0,
+1280,tiles,0.2,top3_per_class,car,medium,7,0,8,0,0,1.0,0.4666666666666667,0,
+1280,tiles,0.2,top3_per_class,car,large,4,1,11,0,0,0.8,0.26666666666666666,0,
+1280,tiles,0.2,top3_per_class,car,all,22,6,23,0,0,0.7857142857142857,0.4888888888888889,0,
+1280,tiles,0.2,top3_per_class,traffic light,small,15,16,0,15,0,0.4838709677419355,1.0,15,0.0
+1280,tiles,0.2,top3_per_class,traffic light,medium,13,2,2,13,0,0.8666666666666667,0.8666666666666667,13,0.0
+1280,tiles,0.2,top3_per_class,traffic light,large,7,0,8,7,0,1.0,0.4666666666666667,7,0.0
+1280,tiles,0.2,top3_per_class,traffic light,all,35,18,10,35,0,0.660377358490566,0.7777777777777778,35,0.0
+1280,tiles,0.25,top3_per_class,person,small,5,2,10,0,0,0.7142857142857143,0.3333333333333333,0,
+1280,tiles,0.25,top3_per_class,person,medium,4,2,11,0,0,0.6666666666666666,0.26666666666666666,0,
+1280,tiles,0.25,top3_per_class,person,large,4,0,11,0,0,1.0,0.26666666666666666,0,
+1280,tiles,0.25,top3_per_class,person,all,13,4,32,0,0,0.7647058823529411,0.28888888888888886,0,
+1280,tiles,0.25,top3_per_class,car,small,8,3,7,0,0,0.7272727272727273,0.5333333333333333,0,
+1280,tiles,0.25,top3_per_class,car,medium,7,0,8,0,0,1.0,0.4666666666666667,0,
+1280,tiles,0.25,top3_per_class,car,large,4,1,11,0,0,0.8,0.26666666666666666,0,
+1280,tiles,0.25,top3_per_class,car,all,19,4,26,0,0,0.8260869565217391,0.4222222222222222,0,
+1280,tiles,0.25,top3_per_class,traffic light,small,15,12,0,15,0,0.5555555555555556,1.0,15,0.0
+1280,tiles,0.25,top3_per_class,traffic light,medium,9,2,6,9,0,0.8181818181818182,0.6,9,0.0
+1280,tiles,0.25,top3_per_class,traffic light,large,7,0,8,7,0,1.0,0.4666666666666667,7,0.0
+1280,tiles,0.25,top3_per_class,traffic light,all,31,14,14,31,0,0.6888888888888889,0.6888888888888889,31,0.0
+1280,tiles,0.3,top3_per_class,person,small,4,0,11,0,0,1.0,0.26666666666666666,0,
+1280,tiles,0.3,top3_per_class,person,medium,4,2,11,0,0,0.6666666666666666,0.26666666666666666,0,
+1280,tiles,0.3,top3_per_class,person,large,4,0,11,0,0,1.0,0.26666666666666666,0,
+1280,tiles,0.3,top3_per_class,person,all,12,2,33,0,0,0.8571428571428571,0.26666666666666666,0,
+1280,tiles,0.3,top3_per_class,car,small,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,tiles,0.3,top3_per_class,car,medium,7,0,8,0,0,1.0,0.4666666666666667,0,
+1280,tiles,0.3,top3_per_class,car,large,3,0,12,0,0,1.0,0.2,0,
+1280,tiles,0.3,top3_per_class,car,all,18,1,27,0,0,0.9473684210526315,0.4,0,
+1280,tiles,0.3,top3_per_class,traffic light,small,15,9,0,15,0,0.625,1.0,15,0.0
+1280,tiles,0.3,top3_per_class,traffic light,medium,9,2,6,9,0,0.8181818181818182,0.6,9,0.0
+1280,tiles,0.3,top3_per_class,traffic light,large,5,0,10,5,0,1.0,0.3333333333333333,5,0.0
+1280,tiles,0.3,top3_per_class,traffic light,all,29,11,16,29,0,0.725,0.6444444444444445,29,0.0
+1280,tiles,0.4,top3_per_class,person,small,3,0,12,0,0,1.0,0.2,0,
+1280,tiles,0.4,top3_per_class,person,medium,4,0,11,0,0,1.0,0.26666666666666666,0,
+1280,tiles,0.4,top3_per_class,person,large,3,0,12,0,0,1.0,0.2,0,
+1280,tiles,0.4,top3_per_class,person,all,10,0,35,0,0,1.0,0.2222222222222222,0,
+1280,tiles,0.4,top3_per_class,car,small,6,1,9,0,0,0.8571428571428571,0.4,0,
+1280,tiles,0.4,top3_per_class,car,medium,7,0,8,0,0,1.0,0.4666666666666667,0,
+1280,tiles,0.4,top3_per_class,car,large,2,0,13,0,0,1.0,0.13333333333333333,0,
+1280,tiles,0.4,top3_per_class,car,all,15,1,30,0,0,0.9375,0.3333333333333333,0,
+1280,tiles,0.4,top3_per_class,traffic light,small,15,6,0,15,0,0.7142857142857143,1.0,15,0.0
+1280,tiles,0.4,top3_per_class,traffic light,medium,8,0,7,8,0,1.0,0.5333333333333333,8,0.0
+1280,tiles,0.4,top3_per_class,traffic light,large,5,0,10,5,0,1.0,0.3333333333333333,5,0.0
+1280,tiles,0.4,top3_per_class,traffic light,all,28,6,17,28,0,0.8235294117647058,0.6222222222222222,28,0.0
+1280,tiles,0.5,top3_per_class,person,small,3,0,12,0,0,1.0,0.2,0,
+1280,tiles,0.5,top3_per_class,person,medium,4,0,11,0,0,1.0,0.26666666666666666,0,
+1280,tiles,0.5,top3_per_class,person,large,3,0,12,0,0,1.0,0.2,0,
+1280,tiles,0.5,top3_per_class,person,all,10,0,35,0,0,1.0,0.2222222222222222,0,
+1280,tiles,0.5,top3_per_class,car,small,6,1,9,0,0,0.8571428571428571,0.4,0,
+1280,tiles,0.5,top3_per_class,car,medium,6,0,9,0,0,1.0,0.4,0,
+1280,tiles,0.5,top3_per_class,car,large,2,0,13,0,0,1.0,0.13333333333333333,0,
+1280,tiles,0.5,top3_per_class,car,all,14,1,31,0,0,0.9333333333333333,0.3111111111111111,0,
+1280,tiles,0.5,top3_per_class,traffic light,small,15,3,0,15,0,0.8333333333333334,1.0,15,0.0
+1280,tiles,0.5,top3_per_class,traffic light,medium,8,0,7,8,0,1.0,0.5333333333333333,8,0.0
+1280,tiles,0.5,top3_per_class,traffic light,large,4,0,11,4,0,1.0,0.26666666666666666,4,0.0
+1280,tiles,0.5,top3_per_class,traffic light,all,27,3,18,27,0,0.9,0.6,27,0.0
+1280,merged,0.05,top3_per_class,person,small,12,16,3,0,0,0.42857142857142855,0.8,0,
+1280,merged,0.05,top3_per_class,person,medium,11,8,4,0,0,0.5789473684210527,0.7333333333333333,0,
+1280,merged,0.05,top3_per_class,person,large,7,4,8,0,0,0.6363636363636364,0.4666666666666667,0,
+1280,merged,0.05,top3_per_class,person,all,30,28,15,0,0,0.5172413793103449,0.6666666666666666,0,
+1280,merged,0.05,top3_per_class,car,small,14,35,1,0,0,0.2857142857142857,0.9333333333333333,0,
+1280,merged,0.05,top3_per_class,car,medium,12,17,3,0,0,0.41379310344827586,0.8,0,
+1280,merged,0.05,top3_per_class,car,large,8,2,7,0,0,0.8,0.5333333333333333,0,
+1280,merged,0.05,top3_per_class,car,all,34,54,11,0,0,0.38636363636363635,0.7555555555555555,0,
+1280,merged,0.05,top3_per_class,traffic light,small,15,38,0,15,0,0.2830188679245283,1.0,15,0.0
+1280,merged,0.05,top3_per_class,traffic light,medium,15,17,0,15,0,0.46875,1.0,15,0.0
+1280,merged,0.05,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,merged,0.05,top3_per_class,traffic light,all,45,56,0,45,0,0.44554455445544555,1.0,45,0.0
+1280,merged,0.1,top3_per_class,person,small,11,14,4,0,0,0.44,0.7333333333333333,0,
+1280,merged,0.1,top3_per_class,person,medium,11,2,4,0,0,0.8461538461538461,0.7333333333333333,0,
+1280,merged,0.1,top3_per_class,person,large,6,3,9,0,0,0.6666666666666666,0.4,0,
+1280,merged,0.1,top3_per_class,person,all,28,19,17,0,0,0.5957446808510638,0.6222222222222222,0,
+1280,merged,0.1,top3_per_class,car,small,14,24,1,0,0,0.3684210526315789,0.9333333333333333,0,
+1280,merged,0.1,top3_per_class,car,medium,11,9,4,0,0,0.55,0.7333333333333333,0,
+1280,merged,0.1,top3_per_class,car,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,merged,0.1,top3_per_class,car,all,33,34,12,0,0,0.4925373134328358,0.7333333333333333,0,
+1280,merged,0.1,top3_per_class,traffic light,small,15,29,0,15,0,0.3409090909090909,1.0,15,0.0
+1280,merged,0.1,top3_per_class,traffic light,medium,15,13,0,15,0,0.5357142857142857,1.0,15,0.0
+1280,merged,0.1,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,merged,0.1,top3_per_class,traffic light,all,45,43,0,45,0,0.5113636363636364,1.0,45,0.0
+1280,merged,0.15,top3_per_class,person,small,11,8,4,0,0,0.5789473684210527,0.7333333333333333,0,
+1280,merged,0.15,top3_per_class,person,medium,11,1,4,0,0,0.9166666666666666,0.7333333333333333,0,
+1280,merged,0.15,top3_per_class,person,large,6,1,9,0,0,0.8571428571428571,0.4,0,
+1280,merged,0.15,top3_per_class,person,all,28,10,17,0,0,0.7368421052631579,0.6222222222222222,0,
+1280,merged,0.15,top3_per_class,car,small,14,16,1,0,0,0.4666666666666667,0.9333333333333333,0,
+1280,merged,0.15,top3_per_class,car,medium,11,5,4,0,0,0.6875,0.7333333333333333,0,
+1280,merged,0.15,top3_per_class,car,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,merged,0.15,top3_per_class,car,all,33,22,12,0,0,0.6,0.7333333333333333,0,
+1280,merged,0.15,top3_per_class,traffic light,small,15,25,0,15,0,0.375,1.0,15,0.0
+1280,merged,0.15,top3_per_class,traffic light,medium,15,9,0,15,0,0.625,1.0,15,0.0
+1280,merged,0.15,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,merged,0.15,top3_per_class,traffic light,all,45,35,0,45,0,0.5625,1.0,45,0.0
+1280,merged,0.2,top3_per_class,person,small,11,4,4,0,0,0.7333333333333333,0.7333333333333333,0,
+1280,merged,0.2,top3_per_class,person,medium,11,1,4,0,0,0.9166666666666666,0.7333333333333333,0,
+1280,merged,0.2,top3_per_class,person,large,6,1,9,0,0,0.8571428571428571,0.4,0,
+1280,merged,0.2,top3_per_class,person,all,28,6,17,0,0,0.8235294117647058,0.6222222222222222,0,
+1280,merged,0.2,top3_per_class,car,small,13,14,2,0,0,0.48148148148148145,0.8666666666666667,0,
+1280,merged,0.2,top3_per_class,car,medium,11,4,4,0,0,0.7333333333333333,0.7333333333333333,0,
+1280,merged,0.2,top3_per_class,car,large,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,merged,0.2,top3_per_class,car,all,32,19,13,0,0,0.6274509803921569,0.7111111111111111,0,
+1280,merged,0.2,top3_per_class,traffic light,small,15,21,0,15,0,0.4166666666666667,1.0,15,0.0
+1280,merged,0.2,top3_per_class,traffic light,medium,15,8,0,15,0,0.6521739130434783,1.0,15,0.0
+1280,merged,0.2,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,merged,0.2,top3_per_class,traffic light,all,45,30,0,45,0,0.6,1.0,45,0.0
+1280,merged,0.25,top3_per_class,person,small,10,3,5,0,0,0.7692307692307693,0.6666666666666666,0,
+1280,merged,0.25,top3_per_class,person,medium,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,merged,0.25,top3_per_class,person,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+1280,merged,0.25,top3_per_class,person,all,23,5,22,0,0,0.8214285714285714,0.5111111111111111,0,
+1280,merged,0.25,top3_per_class,car,small,13,9,2,0,0,0.5909090909090909,0.8666666666666667,0,
+1280,merged,0.25,top3_per_class,car,medium,11,3,4,0,0,0.7857142857142857,0.7333333333333333,0,
+1280,merged,0.25,top3_per_class,car,large,7,1,8,0,0,0.875,0.4666666666666667,0,
+1280,merged,0.25,top3_per_class,car,all,31,13,14,0,0,0.7045454545454546,0.6888888888888889,0,
+1280,merged,0.25,top3_per_class,traffic light,small,15,16,0,15,0,0.4838709677419355,1.0,15,0.0
+1280,merged,0.25,top3_per_class,traffic light,medium,15,8,0,15,0,0.6521739130434783,1.0,15,0.0
+1280,merged,0.25,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,merged,0.25,top3_per_class,traffic light,all,45,25,0,45,0,0.6428571428571429,1.0,45,0.0
+1280,merged,0.3,top3_per_class,person,small,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,merged,0.3,top3_per_class,person,medium,8,1,7,0,0,0.8888888888888888,0.5333333333333333,0,
+1280,merged,0.3,top3_per_class,person,large,5,1,10,0,0,0.8333333333333334,0.3333333333333333,0,
+1280,merged,0.3,top3_per_class,person,all,21,3,24,0,0,0.875,0.4666666666666667,0,
+1280,merged,0.3,top3_per_class,car,small,13,4,2,0,0,0.7647058823529411,0.8666666666666667,0,
+1280,merged,0.3,top3_per_class,car,medium,11,1,4,0,0,0.9166666666666666,0.7333333333333333,0,
+1280,merged,0.3,top3_per_class,car,large,6,0,9,0,0,1.0,0.4,0,
+1280,merged,0.3,top3_per_class,car,all,30,5,15,0,0,0.8571428571428571,0.6666666666666666,0,
+1280,merged,0.3,top3_per_class,traffic light,small,15,13,0,15,0,0.5357142857142857,1.0,15,0.0
+1280,merged,0.3,top3_per_class,traffic light,medium,15,7,0,15,0,0.6818181818181818,1.0,15,0.0
+1280,merged,0.3,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,merged,0.3,top3_per_class,traffic light,all,45,21,0,45,0,0.6818181818181818,1.0,45,0.0
+1280,merged,0.4,top3_per_class,person,small,7,1,8,0,0,0.875,0.4666666666666667,0,
+1280,merged,0.4,top3_per_class,person,medium,7,1,8,0,0,0.875,0.4666666666666667,0,
+1280,merged,0.4,top3_per_class,person,large,5,0,10,0,0,1.0,0.3333333333333333,0,
+1280,merged,0.4,top3_per_class,person,all,19,2,26,0,0,0.9047619047619048,0.4222222222222222,0,
+1280,merged,0.4,top3_per_class,car,small,13,3,2,0,0,0.8125,0.8666666666666667,0,
+1280,merged,0.4,top3_per_class,car,medium,10,1,5,0,0,0.9090909090909091,0.6666666666666666,0,
+1280,merged,0.4,top3_per_class,car,large,5,0,10,0,0,1.0,0.3333333333333333,0,
+1280,merged,0.4,top3_per_class,car,all,28,4,17,0,0,0.875,0.6222222222222222,0,
+1280,merged,0.4,top3_per_class,traffic light,small,15,8,0,15,0,0.6521739130434783,1.0,15,0.0
+1280,merged,0.4,top3_per_class,traffic light,medium,15,5,0,15,0,0.75,1.0,15,0.0
+1280,merged,0.4,top3_per_class,traffic light,large,15,1,0,15,0,0.9375,1.0,15,0.0
+1280,merged,0.4,top3_per_class,traffic light,all,45,14,0,45,0,0.7627118644067796,1.0,45,0.0
+1280,merged,0.5,top3_per_class,person,small,7,0,8,0,0,1.0,0.4666666666666667,0,
+1280,merged,0.5,top3_per_class,person,medium,4,1,11,0,0,0.8,0.26666666666666666,0,
+1280,merged,0.5,top3_per_class,person,large,4,0,11,0,0,1.0,0.26666666666666666,0,
+1280,merged,0.5,top3_per_class,person,all,15,1,30,0,0,0.9375,0.3333333333333333,0,
+1280,merged,0.5,top3_per_class,car,small,13,3,2,0,0,0.8125,0.8666666666666667,0,
+1280,merged,0.5,top3_per_class,car,medium,9,1,6,0,0,0.9,0.6,0,
+1280,merged,0.5,top3_per_class,car,large,4,0,11,0,0,1.0,0.26666666666666666,0,
+1280,merged,0.5,top3_per_class,car,all,26,4,19,0,0,0.8666666666666667,0.5777777777777777,0,
+1280,merged,0.5,top3_per_class,traffic light,small,15,6,0,15,0,0.7142857142857143,1.0,15,0.0
+1280,merged,0.5,top3_per_class,traffic light,medium,15,3,0,15,0,0.8333333333333334,1.0,15,0.0
+1280,merged,0.5,top3_per_class,traffic light,large,15,0,0,15,0,1.0,1.0,15,0.0
+1280,merged,0.5,top3_per_class,traffic light,all,45,9,0,45,0,0.8333333333333334,1.0,45,0.0

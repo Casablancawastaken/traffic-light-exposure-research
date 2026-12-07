@@ -1,0 +1,770 @@
+{
+  "scope": "MODEL_ONLY; hypothetical correct proposed decisions, NOT trained predictions; all ten phases perfectly dependent; same scene/latent across modes and variants; six physical failures assumed, not measured",
+  "clean_input": "hypothetical, not tuned",
+  "clean_distribution_templates": 12,
+  "config": {
+    "version": "2026-12-04.tuning-draft",
+    "scope": "tuning only; not frozen independent experiment",
+    "seed": 20261204,
+    "scene_count": 45,
+    "width": 640,
+    "height": 640,
+    "size_groups": [
+      "small",
+      "medium",
+      "large"
+    ],
+    "target_areas_px2": [
+      700,
+      3600,
+      11000
+    ],
+    "depth_m": [
+      45,
+      25,
+      12
+    ],
+    "detector": {
+      "imgsz": 960,
+      "conf": 0.1,
+      "raw_conf": 0.05,
+      "nms_iou": 0.7,
+      "tile_nms_iou": 0.55,
+      "device": "cpu",
+      "top_k_per_class": 3,
+      "iou_match": 0.5
+    },
+    "phases": 10,
+    "integration_steps": 128,
+    "clean_min": {
+      "person": 0.7,
+      "car": 0.7,
+      "traffic light": 0.8
+    },
+    "candidate_grid": {
+      "speeds_kmh": [
+        0,
+        30,
+        60
+      ],
+      "exposure_ms": [
+        2,
+        6,
+        8,
+        10
+      ],
+      "pwm_hz": 100,
+      "duty": 0.2,
+      "max_regimes": 12
+    },
+    "audit_modes": [
+      {
+        "speed_kmh": 0,
+        "exposure_ms": 2
+      },
+      {
+        "speed_kmh": 30,
+        "exposure_ms": 8
+      },
+      {
+        "speed_kmh": 60,
+        "exposure_ms": 10
+      }
+    ],
+    "audit_scenes": 9,
+    "planning_sizes": [
+      400,
+      1200,
+      2400,
+      4000,
+      8000,
+      16000
+    ],
+    "planning_repetitions": 40,
+    "planning_required_success_fraction": 0.8,
+    "planning_max_independent_scenes_candidate": 4000,
+    "fp_bound": "top3 per class per phase after threshold and NMS before matching; 10 phases; any size group and class <=30 FP; no GT-dependent filtering",
+    "calibration_scenes_candidate": 150,
+    "min_calibration_support": 30
+  },
+  "alpha_per_interval": 4.96031746031746e-05,
+  "scenarios": [
+    {
+      "scenario": "far",
+      "probability_of_added_errors": {
+        "safe_far": 0.002,
+        "safe_margin": 0.025,
+        "unsafe_margin": 0.055,
+        "unsafe_far": 0.2
+      },
+      "true_metrics": {
+        "safe_far": {
+          "traffic_light_miss": 0.011980000000000005,
+          "traffic_light_color_error_given_detected": 0.01613636363636364,
+          "person_small_recall_drop": 0.0019799999999999818,
+          "person_small_precision_drop": 0.0010066538292882177,
+          "person_medium_recall_drop": 0.0019799999999999818,
+          "person_medium_precision_drop": 0.0010066538292882177,
+          "person_large_recall_drop": 0.001980000000000204,
+          "person_large_precision_drop": 0.0010066538292883287,
+          "car_small_recall_drop": 0.0019799999999999818,
+          "car_small_precision_drop": 0.0010066538292882177,
+          "car_medium_recall_drop": 0.0019799999999999818,
+          "car_medium_precision_drop": 0.0010066538292882177,
+          "car_large_recall_drop": 0.001980000000000204,
+          "car_large_precision_drop": 0.0010066538292883287,
+          "clean_person_precision_abs": 0.9428571428571428,
+          "clean_person_recall_abs": 0.99,
+          "clean_car_precision_abs": 0.9428571428571428,
+          "clean_car_recall_abs": 0.99,
+          "clean_traffic_light_precision_abs": 0.9753694581280788,
+          "clean_traffic_light_recall_abs": 0.99,
+          "clean_traffic_light_color_abs": 0.9848484848484849
+        },
+        "safe_margin": {
+          "traffic_light_miss": 0.034749999999999996,
+          "traffic_light_color_error_given_detected": 0.027462121212121212,
+          "person_small_recall_drop": 0.02475000000000005,
+          "person_small_precision_drop": 0.01271982654781978,
+          "person_medium_recall_drop": 0.02474999999999994,
+          "person_medium_precision_drop": 0.01271982654781978,
+          "person_large_recall_drop": 0.02475000000000005,
+          "person_large_precision_drop": 0.012719826547820001,
+          "car_small_recall_drop": 0.02475000000000005,
+          "car_small_precision_drop": 0.01271982654781978,
+          "car_medium_recall_drop": 0.02474999999999994,
+          "car_medium_precision_drop": 0.01271982654781978,
+          "car_large_recall_drop": 0.02475000000000005,
+          "car_large_precision_drop": 0.012719826547820001,
+          "clean_person_precision_abs": 0.9428571428571428,
+          "clean_person_recall_abs": 0.99,
+          "clean_car_precision_abs": 0.9428571428571428,
+          "clean_car_recall_abs": 0.99,
+          "clean_traffic_light_precision_abs": 0.9753694581280788,
+          "clean_traffic_light_recall_abs": 0.99,
+          "clean_traffic_light_color_abs": 0.9848484848484849
+        },
+        "unsafe_margin": {
+          "traffic_light_miss": 0.06445,
+          "traffic_light_color_error_given_detected": 0.04223484848484849,
+          "person_small_recall_drop": 0.05445000000000011,
+          "person_small_precision_drop": 0.028385709398367598,
+          "person_medium_recall_drop": 0.05445,
+          "person_medium_precision_drop": 0.028385709398367598,
+          "person_large_recall_drop": 0.05445,
+          "person_large_precision_drop": 0.028385709398367598,
+          "car_small_recall_drop": 0.05445000000000011,
+          "car_small_precision_drop": 0.028385709398367598,
+          "car_medium_recall_drop": 0.05445,
+          "car_medium_precision_drop": 0.028385709398367598,
+          "car_large_recall_drop": 0.05445,
+          "car_large_precision_drop": 0.028385709398367598,
+          "clean_person_precision_abs": 0.9428571428571428,
+          "clean_person_recall_abs": 0.99,
+          "clean_car_precision_abs": 0.9428571428571428,
+          "clean_car_recall_abs": 0.99,
+          "clean_traffic_light_precision_abs": 0.9753694581280788,
+          "clean_traffic_light_recall_abs": 0.99,
+          "clean_traffic_light_color_abs": 0.9848484848484849
+        },
+        "unsafe_far": {
+          "traffic_light_miss": 0.208,
+          "traffic_light_color_error_given_detected": 0.11363636363636366,
+          "person_small_recall_drop": 0.19799999999999995,
+          "person_small_precision_drop": 0.1109243697478991,
+          "person_medium_recall_drop": 0.19799999999999995,
+          "person_medium_precision_drop": 0.11092436974789921,
+          "person_large_recall_drop": 0.19800000000000006,
+          "person_large_precision_drop": 0.11092436974789932,
+          "car_small_recall_drop": 0.19799999999999995,
+          "car_small_precision_drop": 0.1109243697478991,
+          "car_medium_recall_drop": 0.19799999999999995,
+          "car_medium_precision_drop": 0.11092436974789921,
+          "car_large_recall_drop": 0.19800000000000006,
+          "car_large_precision_drop": 0.11092436974789932,
+          "clean_person_precision_abs": 0.9428571428571428,
+          "clean_person_recall_abs": 0.99,
+          "clean_car_precision_abs": 0.9428571428571428,
+          "clean_car_recall_abs": 0.99,
+          "clean_traffic_light_precision_abs": 0.9753694581280788,
+          "clean_traffic_light_recall_abs": 0.99,
+          "clean_traffic_light_color_abs": 0.9848484848484849
+        }
+      },
+      "true_statuses": {
+        "safe_far": "S",
+        "safe_margin": "S",
+        "unsafe_margin": "F",
+        "unsafe_far": "F"
+      },
+      "hypothetical_grid_types": [
+        "safe_far",
+        "safe_far",
+        "safe_far",
+        "unsafe_far",
+        "unsafe_far",
+        "unsafe_far"
+      ],
+      "true_grid_comparison": {
+        "n_regimes_all_including_Q": 12,
+        "truth": {
+          "S": 3,
+          "F": 9,
+          "Q": 0
+        },
+        "proposed_decisions": {
+          "A": 3,
+          "R": 9,
+          "U": 0
+        },
+        "correct_allow": 3,
+        "false_allow_confirmed": 0,
+        "false_reject_confirmed": 0,
+        "uncertain_decisions": 0,
+        "uncertain_decision_on_S": 0,
+        "allowed_with_uncertain_truth_Q": 0,
+        "false_allow_conservative_upper": 0.0,
+        "false_allow_confirmed_F_over_A": 0.0,
+        "false_allow_among_confirmed_F": 0.0,
+        "admissible_coverage_with_U_in_denominator": 1.0,
+        "improvement_analytic_minus_proposed_with_U_penalty": 0.25,
+        "improvement_reject_all_minus_proposed_with_U_penalty": 0.25,
+        "mean_loss_analytic": 0.25,
+        "mean_loss_proposed": 0.0,
+        "loss_rule": "U is a loss on known S/F; Q is charged equally to both rules on the full N",
+        "conditional_determined_coverage": 1.0,
+        "true_delta_identification_bounds": [
+          0.25,
+          0.25
+        ],
+        "true_admissible_coverage_lower": 1.0
+      },
+      "results": [
+        {
+          "n": 400,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "Q": 40
+            },
+            "safe_margin": {
+              "Q": 40
+            },
+            "unsafe_margin": {
+              "Q": 40
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 0,
+          "joint_success_fraction": 0.0,
+          "fully_identified_count": 0,
+          "mean_Q_grid": 3.0,
+          "min_delta_lower": 0.25,
+          "median_delta_lower": 0.25,
+          "median_false_allow_upper": 1.0,
+          "median_coverage_lower": null,
+          "coverage_defined_repetitions": 0,
+          "false_allow_defined_repetitions": 40
+        },
+        {
+          "n": 1200,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "Q": 40
+            },
+            "safe_margin": {
+              "Q": 40
+            },
+            "unsafe_margin": {
+              "Q": 40
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 0,
+          "joint_success_fraction": 0.0,
+          "fully_identified_count": 0,
+          "mean_Q_grid": 3.0,
+          "min_delta_lower": 0.25,
+          "median_delta_lower": 0.25,
+          "median_false_allow_upper": 1.0,
+          "median_coverage_lower": null,
+          "coverage_defined_repetitions": 0,
+          "false_allow_defined_repetitions": 40
+        },
+        {
+          "n": 2400,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "Q": 40
+            },
+            "safe_margin": {
+              "Q": 40
+            },
+            "unsafe_margin": {
+              "Q": 40
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 0,
+          "joint_success_fraction": 0.0,
+          "fully_identified_count": 0,
+          "mean_Q_grid": 3.0,
+          "min_delta_lower": 0.25,
+          "median_delta_lower": 0.25,
+          "median_false_allow_upper": 1.0,
+          "median_coverage_lower": null,
+          "coverage_defined_repetitions": 0,
+          "false_allow_defined_repetitions": 40
+        },
+        {
+          "n": 4000,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "Q": 40
+            },
+            "safe_margin": {
+              "Q": 40
+            },
+            "unsafe_margin": {
+              "Q": 24,
+              "F": 16
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 0,
+          "joint_success_fraction": 0.0,
+          "fully_identified_count": 0,
+          "mean_Q_grid": 3.0,
+          "min_delta_lower": 0.25,
+          "median_delta_lower": 0.25,
+          "median_false_allow_upper": 1.0,
+          "median_coverage_lower": null,
+          "coverage_defined_repetitions": 0,
+          "false_allow_defined_repetitions": 40
+        },
+        {
+          "n": 8000,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "S": 40
+            },
+            "safe_margin": {
+              "Q": 40
+            },
+            "unsafe_margin": {
+              "F": 28,
+              "Q": 12
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 40,
+          "joint_success_fraction": 1.0,
+          "fully_identified_count": 40,
+          "mean_Q_grid": 0.0,
+          "min_delta_lower": 0.25,
+          "median_delta_lower": 0.25,
+          "median_false_allow_upper": 0.0,
+          "median_coverage_lower": 1.0,
+          "coverage_defined_repetitions": 40,
+          "false_allow_defined_repetitions": 40
+        },
+        {
+          "n": 16000,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "S": 40
+            },
+            "safe_margin": {
+              "S": 38,
+              "Q": 2
+            },
+            "unsafe_margin": {
+              "F": 40
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 40,
+          "joint_success_fraction": 1.0,
+          "fully_identified_count": 40,
+          "mean_Q_grid": 0.0,
+          "min_delta_lower": 0.25,
+          "median_delta_lower": 0.25,
+          "median_false_allow_upper": 0.0,
+          "median_coverage_lower": 1.0,
+          "coverage_defined_repetitions": 40,
+          "false_allow_defined_repetitions": 40
+        }
+      ],
+      "first_candidate_under_resource_ceiling": null
+    },
+    {
+      "scenario": "mixed",
+      "probability_of_added_errors": {
+        "safe_far": 0.002,
+        "safe_margin": 0.025,
+        "unsafe_margin": 0.055,
+        "unsafe_far": 0.2
+      },
+      "true_metrics": {
+        "safe_far": {
+          "traffic_light_miss": 0.011980000000000005,
+          "traffic_light_color_error_given_detected": 0.01613636363636364,
+          "person_small_recall_drop": 0.0019799999999999818,
+          "person_small_precision_drop": 0.0010066538292882177,
+          "person_medium_recall_drop": 0.0019799999999999818,
+          "person_medium_precision_drop": 0.0010066538292882177,
+          "person_large_recall_drop": 0.001980000000000204,
+          "person_large_precision_drop": 0.0010066538292883287,
+          "car_small_recall_drop": 0.0019799999999999818,
+          "car_small_precision_drop": 0.0010066538292882177,
+          "car_medium_recall_drop": 0.0019799999999999818,
+          "car_medium_precision_drop": 0.0010066538292882177,
+          "car_large_recall_drop": 0.001980000000000204,
+          "car_large_precision_drop": 0.0010066538292883287,
+          "clean_person_precision_abs": 0.9428571428571428,
+          "clean_person_recall_abs": 0.99,
+          "clean_car_precision_abs": 0.9428571428571428,
+          "clean_car_recall_abs": 0.99,
+          "clean_traffic_light_precision_abs": 0.9753694581280788,
+          "clean_traffic_light_recall_abs": 0.99,
+          "clean_traffic_light_color_abs": 0.9848484848484849
+        },
+        "safe_margin": {
+          "traffic_light_miss": 0.034749999999999996,
+          "traffic_light_color_error_given_detected": 0.027462121212121212,
+          "person_small_recall_drop": 0.02475000000000005,
+          "person_small_precision_drop": 0.01271982654781978,
+          "person_medium_recall_drop": 0.02474999999999994,
+          "person_medium_precision_drop": 0.01271982654781978,
+          "person_large_recall_drop": 0.02475000000000005,
+          "person_large_precision_drop": 0.012719826547820001,
+          "car_small_recall_drop": 0.02475000000000005,
+          "car_small_precision_drop": 0.01271982654781978,
+          "car_medium_recall_drop": 0.02474999999999994,
+          "car_medium_precision_drop": 0.01271982654781978,
+          "car_large_recall_drop": 0.02475000000000005,
+          "car_large_precision_drop": 0.012719826547820001,
+          "clean_person_precision_abs": 0.9428571428571428,
+          "clean_person_recall_abs": 0.99,
+          "clean_car_precision_abs": 0.9428571428571428,
+          "clean_car_recall_abs": 0.99,
+          "clean_traffic_light_precision_abs": 0.9753694581280788,
+          "clean_traffic_light_recall_abs": 0.99,
+          "clean_traffic_light_color_abs": 0.9848484848484849
+        },
+        "unsafe_margin": {
+          "traffic_light_miss": 0.06445,
+          "traffic_light_color_error_given_detected": 0.04223484848484849,
+          "person_small_recall_drop": 0.05445000000000011,
+          "person_small_precision_drop": 0.028385709398367598,
+          "person_medium_recall_drop": 0.05445,
+          "person_medium_precision_drop": 0.028385709398367598,
+          "person_large_recall_drop": 0.05445,
+          "person_large_precision_drop": 0.028385709398367598,
+          "car_small_recall_drop": 0.05445000000000011,
+          "car_small_precision_drop": 0.028385709398367598,
+          "car_medium_recall_drop": 0.05445,
+          "car_medium_precision_drop": 0.028385709398367598,
+          "car_large_recall_drop": 0.05445,
+          "car_large_precision_drop": 0.028385709398367598,
+          "clean_person_precision_abs": 0.9428571428571428,
+          "clean_person_recall_abs": 0.99,
+          "clean_car_precision_abs": 0.9428571428571428,
+          "clean_car_recall_abs": 0.99,
+          "clean_traffic_light_precision_abs": 0.9753694581280788,
+          "clean_traffic_light_recall_abs": 0.99,
+          "clean_traffic_light_color_abs": 0.9848484848484849
+        },
+        "unsafe_far": {
+          "traffic_light_miss": 0.208,
+          "traffic_light_color_error_given_detected": 0.11363636363636366,
+          "person_small_recall_drop": 0.19799999999999995,
+          "person_small_precision_drop": 0.1109243697478991,
+          "person_medium_recall_drop": 0.19799999999999995,
+          "person_medium_precision_drop": 0.11092436974789921,
+          "person_large_recall_drop": 0.19800000000000006,
+          "person_large_precision_drop": 0.11092436974789932,
+          "car_small_recall_drop": 0.19799999999999995,
+          "car_small_precision_drop": 0.1109243697478991,
+          "car_medium_recall_drop": 0.19799999999999995,
+          "car_medium_precision_drop": 0.11092436974789921,
+          "car_large_recall_drop": 0.19800000000000006,
+          "car_large_precision_drop": 0.11092436974789932,
+          "clean_person_precision_abs": 0.9428571428571428,
+          "clean_person_recall_abs": 0.99,
+          "clean_car_precision_abs": 0.9428571428571428,
+          "clean_car_recall_abs": 0.99,
+          "clean_traffic_light_precision_abs": 0.9753694581280788,
+          "clean_traffic_light_recall_abs": 0.99,
+          "clean_traffic_light_color_abs": 0.9848484848484849
+        }
+      },
+      "true_statuses": {
+        "safe_far": "S",
+        "safe_margin": "S",
+        "unsafe_margin": "F",
+        "unsafe_far": "F"
+      },
+      "hypothetical_grid_types": [
+        "safe_far",
+        "safe_far",
+        "safe_margin",
+        "unsafe_margin",
+        "unsafe_far",
+        "unsafe_far"
+      ],
+      "true_grid_comparison": {
+        "n_regimes_all_including_Q": 12,
+        "truth": {
+          "S": 3,
+          "F": 9,
+          "Q": 0
+        },
+        "proposed_decisions": {
+          "A": 3,
+          "R": 9,
+          "U": 0
+        },
+        "correct_allow": 3,
+        "false_allow_confirmed": 0,
+        "false_reject_confirmed": 0,
+        "uncertain_decisions": 0,
+        "uncertain_decision_on_S": 0,
+        "allowed_with_uncertain_truth_Q": 0,
+        "false_allow_conservative_upper": 0.0,
+        "false_allow_confirmed_F_over_A": 0.0,
+        "false_allow_among_confirmed_F": 0.0,
+        "admissible_coverage_with_U_in_denominator": 1.0,
+        "improvement_analytic_minus_proposed_with_U_penalty": 0.25,
+        "improvement_reject_all_minus_proposed_with_U_penalty": 0.25,
+        "mean_loss_analytic": 0.25,
+        "mean_loss_proposed": 0.0,
+        "loss_rule": "U is a loss on known S/F; Q is charged equally to both rules on the full N",
+        "conditional_determined_coverage": 1.0,
+        "true_delta_identification_bounds": [
+          0.25,
+          0.25
+        ],
+        "true_admissible_coverage_lower": 1.0
+      },
+      "results": [
+        {
+          "n": 400,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "Q": 40
+            },
+            "safe_margin": {
+              "Q": 40
+            },
+            "unsafe_margin": {
+              "Q": 40
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 0,
+          "joint_success_fraction": 0.0,
+          "fully_identified_count": 0,
+          "mean_Q_grid": 4.0,
+          "min_delta_lower": 0.08333333333333333,
+          "median_delta_lower": 0.08333333333333333,
+          "median_false_allow_upper": 1.0,
+          "median_coverage_lower": null,
+          "coverage_defined_repetitions": 0,
+          "false_allow_defined_repetitions": 40
+        },
+        {
+          "n": 1200,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "Q": 40
+            },
+            "safe_margin": {
+              "Q": 40
+            },
+            "unsafe_margin": {
+              "Q": 40
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 0,
+          "joint_success_fraction": 0.0,
+          "fully_identified_count": 0,
+          "mean_Q_grid": 4.0,
+          "min_delta_lower": 0.08333333333333333,
+          "median_delta_lower": 0.08333333333333333,
+          "median_false_allow_upper": 1.0,
+          "median_coverage_lower": null,
+          "coverage_defined_repetitions": 0,
+          "false_allow_defined_repetitions": 40
+        },
+        {
+          "n": 2400,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "Q": 40
+            },
+            "safe_margin": {
+              "Q": 40
+            },
+            "unsafe_margin": {
+              "Q": 36,
+              "F": 4
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 0,
+          "joint_success_fraction": 0.0,
+          "fully_identified_count": 0,
+          "mean_Q_grid": 3.9,
+          "min_delta_lower": 0.08333333333333333,
+          "median_delta_lower": 0.08333333333333333,
+          "median_false_allow_upper": 1.0,
+          "median_coverage_lower": null,
+          "coverage_defined_repetitions": 0,
+          "false_allow_defined_repetitions": 40
+        },
+        {
+          "n": 4000,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "Q": 40
+            },
+            "safe_margin": {
+              "Q": 40
+            },
+            "unsafe_margin": {
+              "F": 14,
+              "Q": 26
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 0,
+          "joint_success_fraction": 0.0,
+          "fully_identified_count": 0,
+          "mean_Q_grid": 3.65,
+          "min_delta_lower": 0.08333333333333333,
+          "median_delta_lower": 0.08333333333333333,
+          "median_false_allow_upper": 1.0,
+          "median_coverage_lower": null,
+          "coverage_defined_repetitions": 0,
+          "false_allow_defined_repetitions": 40
+        },
+        {
+          "n": 8000,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "S": 40
+            },
+            "safe_margin": {
+              "Q": 40
+            },
+            "unsafe_margin": {
+              "Q": 9,
+              "F": 31
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 0,
+          "joint_success_fraction": 0.0,
+          "fully_identified_count": 0,
+          "mean_Q_grid": 1.225,
+          "min_delta_lower": 0.08333333333333333,
+          "median_delta_lower": 0.25,
+          "median_false_allow_upper": 0.3333333333333333,
+          "median_coverage_lower": 1.0,
+          "coverage_defined_repetitions": 40,
+          "false_allow_defined_repetitions": 40
+        },
+        {
+          "n": 16000,
+          "repetitions": 40,
+          "status_counts": {
+            "safe_far": {
+              "S": 40
+            },
+            "safe_margin": {
+              "S": 39,
+              "Q": 1
+            },
+            "unsafe_margin": {
+              "F": 40
+            },
+            "unsafe_far": {
+              "F": 40
+            }
+          },
+          "simultaneous_coverage_count": 40,
+          "noncoverage_by_metric": {},
+          "joint_success_count": 39,
+          "joint_success_fraction": 0.975,
+          "fully_identified_count": 39,
+          "mean_Q_grid": 0.025,
+          "min_delta_lower": 0.25,
+          "median_delta_lower": 0.25,
+          "median_false_allow_upper": 0.0,
+          "median_coverage_lower": 1.0,
+          "coverage_defined_repetitions": 40,
+          "false_allow_defined_repetitions": 40
+        }
+      ],
+      "first_candidate_under_resource_ceiling": null
+    }
+  ],
+  "main_experiment_ready": false,
+  "candidate_only_not_approved": null
+}

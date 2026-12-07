@@ -1,0 +1,3608 @@
+[
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7702001482579689,
+    "outside_fraction": 0.07314897413024085,
+    "box_coverage": [
+      0.9473684210526315,
+      0.971830985915493
+    ],
+    "id": "tune_001",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_006/8490643a-2f174143.jpg",
+    "source_image_sha256": "ce8a02c0398417ec091a05534fd6a4277ec2442ee06de8dc1b2e07e3ff5e432d",
+    "source_box": [
+      1219.798625,
+      317.617642,
+      1258.09295,
+      388.574774
+    ],
+    "prompt": [
+      32,
+      32,
+      70,
+      103
+    ],
+    "roi": [
+      1188,
+      286,
+      1280,
+      421
+    ],
+    "mask_file": "masks/tune_001_person.png",
+    "mask_sha256": "06f0519ed3b003b33b8868a2dd4849c7e21e8364e0ba0203c9a16211ac8635a0",
+    "mask_shape": [
+      71,
+      38
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7017857142857142,
+    "outside_fraction": 0.010515402843601895,
+    "box_coverage": [
+      1.0,
+      0.9294117647058824
+    ],
+    "id": "tune_001",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_006/7e247ce3-e6a383dd.jpg",
+    "source_image_sha256": "a067bade473d274026766baa6250a93e9f676a6215a62bd316b3108cbf5a78df",
+    "source_box": [
+      596.679095,
+      220.175806,
+      708.706192,
+      304.745281
+    ],
+    "prompt": [
+      50,
+      50,
+      162,
+      135
+    ],
+    "roi": [
+      547,
+      170,
+      759,
+      355
+    ],
+    "mask_file": "masks/tune_001_car.png",
+    "mask_sha256": "5b800d52e607e15fd4dd2d5b63fafde40e76df522c4eadd396475c94f44c6db5",
+    "mask_shape": [
+      85,
+      112
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.4117577895355673,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.7936507936507936,
+      0.9703703703703703
+    ],
+    "id": "tune_002",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/594c71c9-9f9d27b8.jpg",
+    "source_image_sha256": "59ff244c64053546d289fb1a974322259f61d18eff9a303f9ba431aa6c760367",
+    "source_box": [
+      1158.402885,
+      325.91495,
+      1221.338188,
+      460.526569
+    ],
+    "prompt": [
+      61,
+      61,
+      124,
+      196
+    ],
+    "roi": [
+      1097,
+      265,
+      1280,
+      522
+    ],
+    "mask_file": "masks/tune_002_person.png",
+    "mask_sha256": "34393957f6eb2742c04b39a5f3f560168b3f546fcc28be29af798fda3eff268a",
+    "mask_shape": [
+      135,
+      63
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8758263868927852,
+    "outside_fraction": 0.027760051052967454,
+    "box_coverage": [
+      1.0,
+      1.0
+    ],
+    "id": "tune_002",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/5b441ba8-7417e6f9.jpg",
+    "source_image_sha256": "e3e0f4ea769690c1ea17a47bd78d57f5c8910939e2fb596a057027eb500c249f",
+    "source_box": [
+      369.702965,
+      359.909508,
+      440.705521,
+      408.876789
+    ],
+    "prompt": [
+      32,
+      32,
+      103,
+      81
+    ],
+    "roi": [
+      338,
+      328,
+      473,
+      441
+    ],
+    "mask_file": "masks/tune_002_car.png",
+    "mask_sha256": "50473f1c61740167c6314ce9238c468d01b730027a66d22e706d71394fba9063",
+    "mask_shape": [
+      49,
+      71
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.754813863928113,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9210526315789473,
+      0.975609756097561
+    ],
+    "id": "tune_003",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_006/84d21407-9f47c405.jpg",
+    "source_image_sha256": "97299c40b95acf4749b5fc377d33c831066e8a9e78233e0cf5521a033d8433b0",
+    "source_box": [
+      1021.174135,
+      302.604045,
+      1059.365197,
+      384.656383
+    ],
+    "prompt": [
+      37,
+      37,
+      75,
+      119
+    ],
+    "roi": [
+      984,
+      266,
+      1096,
+      422
+    ],
+    "mask_file": "masks/tune_003_person.png",
+    "mask_sha256": "eb94b1660d1de651b4f0ff897c7ef4cfd055a1358130a493b1a1b0fce45d576e",
+    "mask_shape": [
+      82,
+      38
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8253968253968254,
+    "outside_fraction": 0.024237685691946835,
+    "box_coverage": [
+      1.0,
+      1.0
+    ],
+    "id": "tune_003",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_006/8184a8d7-fcfbf2ab.jpg",
+    "source_image_sha256": "3019628264107e042bac17d0dc83166461f13cbb559e386a44b79a9bcfa567c5",
+    "source_box": [
+      820.424526,
+      452.296994,
+      862.046714,
+      487.798271
+    ],
+    "prompt": [
+      19,
+      19,
+      61,
+      55
+    ],
+    "roi": [
+      801,
+      433,
+      881,
+      507
+    ],
+    "mask_file": "masks/tune_003_car.png",
+    "mask_sha256": "6b2c4d4ce5aa70f0af4d51f657db0e56e996bcf66c6f01dafe3e57dd83d02efb",
+    "mask_shape": [
+      36,
+      42
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7809573361082206,
+    "outside_fraction": 0.05538074260541221,
+    "box_coverage": [
+      1.0,
+      0.9032258064516129
+    ],
+    "id": "tune_004",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_006/7b635e82-f06f63e1.jpg",
+    "source_image_sha256": "f7f7dadee72bf9780a592020e0964300f73bf87331ea047726ce899833d02ee2",
+    "source_box": [
+      450.238937,
+      151.540199,
+      480.85312,
+      214.299272
+    ],
+    "prompt": [
+      28,
+      28,
+      59,
+      90
+    ],
+    "roi": [
+      422,
+      124,
+      509,
+      242
+    ],
+    "mask_file": "masks/tune_004_person.png",
+    "mask_sha256": "dd66178155485e5b155cc8665f60dad4342254e23a3c92e03829548d6850670f",
+    "mask_shape": [
+      62,
+      31
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7367044463818657,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.918918918918919,
+      0.9354838709677419
+    ],
+    "id": "tune_004",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_003/3d7caf85-a91f8e38.jpg",
+    "source_image_sha256": "08738c2940643c7129428ae684d4bffdbecf88a19d79bd18b89cdc68408f4c5e",
+    "source_box": [
+      546.516272,
+      291.974446,
+      583.948892,
+      323.168298
+    ],
+    "prompt": [
+      17,
+      17,
+      54,
+      48
+    ],
+    "roi": [
+      530,
+      275,
+      601,
+      340
+    ],
+    "mask_file": "masks/tune_004_car.png",
+    "mask_sha256": "972f7bb8c2b0403cca158370784dcb81d6e529964cf93ad537c432d40cc3894b",
+    "mask_shape": [
+      31,
+      37
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.42766934557979336,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.7692307692307693,
+      0.9701492537313433
+    ],
+    "id": "tune_005",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_005/6ca36e77-1be4a28a.jpg",
+    "source_image_sha256": "4415bba39a60caba7d9d3d4fde80237249d101a0044a01703be4b2b560b0d304",
+    "source_box": [
+      1072.849397,
+      215.487999,
+      1098.953646,
+      281.516392
+    ],
+    "prompt": [
+      30,
+      30,
+      56,
+      97
+    ],
+    "roi": [
+      1043,
+      185,
+      1129,
+      312
+    ],
+    "mask_file": "masks/tune_005_person.png",
+    "mask_sha256": "042e787ae04b1356ccaf6191df68eed699d682a12d9b574c1888a94a1f6cf5a0",
+    "mask_shape": [
+      67,
+      26
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6658795749704841,
+    "outside_fraction": 0.033419023136246784,
+    "box_coverage": [
+      1.0,
+      0.9772727272727273
+    ],
+    "id": "tune_005",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_005/66e1c788-dc37e2a1.jpg",
+    "source_image_sha256": "d1ea3d69cfe6ba87eff5e6fa5d965d60f553581c3457451f5cc17cf719a40cf1",
+    "source_box": [
+      505.836962,
+      371.938943,
+      582.979854,
+      416.020595
+    ],
+    "prompt": [
+      35,
+      35,
+      112,
+      79
+    ],
+    "roi": [
+      471,
+      337,
+      618,
+      451
+    ],
+    "mask_file": "masks/tune_005_car.png",
+    "mask_sha256": "911114aa4e0d3e4df747b3c18faee51061a660b22d83ff6752dc66935c9251dd",
+    "mask_shape": [
+      44,
+      77
+    ]
+  },
+  {
+    "status": "GEOMETRY_FLAG_REVIEW_REQUIRED",
+    "flags": [
+      "box_coverage"
+    ],
+    "candidates": 1,
+    "foreground_fraction": 0.4833239118145845,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.6551724137931034,
+      0.9344262295081968
+    ],
+    "id": "tune_006",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_006/873cf954-12c335ef.jpg",
+    "source_image_sha256": "edb1b054e72e4c87689f25b66327491634382adc2c05b9f532efed0af20d1299",
+    "source_box": [
+      25.57896,
+      166.936369,
+      55.196702,
+      227.518115
+    ],
+    "prompt": [
+      26,
+      27,
+      55,
+      88
+    ],
+    "roi": [
+      0,
+      140,
+      82,
+      255
+    ],
+    "mask_file": "masks/tune_006_person.png",
+    "mask_sha256": "43828b51d84f2ea527186f89cc58cd8c7d23d36dbe84af9764b6a554d156eb70",
+    "mask_shape": [
+      61,
+      29
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5322648229624973,
+    "outside_fraction": 0.011093810821331257,
+    "box_coverage": [
+      1.0,
+      0.813953488372093
+    ],
+    "id": "tune_006",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_004/50170d78-22028e52.jpg",
+    "source_image_sha256": "0ab36319b91651960aaf42e184e885a7ddfd84c4a38de11663e21ded73a067da",
+    "source_box": [
+      506.984465,
+      412.974103,
+      617.782396,
+      498.590685
+    ],
+    "prompt": [
+      50,
+      50,
+      161,
+      136
+    ],
+    "roi": [
+      457,
+      363,
+      668,
+      549
+    ],
+    "mask_file": "masks/tune_006_car.png",
+    "mask_sha256": "86817dd3d58e2072358e0b6f8e1511e67fc23a2f382ac03171cfaab7f2f9d9f5",
+    "mask_shape": [
+      86,
+      111
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5393939393939394,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.75,
+      0.9696969696969697
+    ],
+    "id": "tune_007",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_004/60c3ab38-116ca36d.jpg",
+    "source_image_sha256": "82a9862e8262d6e14fadd9ca33492c84b7798ffaf6957a7415ec556b7bd0c5d9",
+    "source_box": [
+      531.543222,
+      343.132362,
+      551.507287,
+      409.263326
+    ],
+    "prompt": [
+      30,
+      30,
+      50,
+      96
+    ],
+    "roi": [
+      502,
+      313,
+      582,
+      439
+    ],
+    "mask_file": "masks/tune_007_person.png",
+    "mask_sha256": "c5d16d78a044931c5c88c9a870bb3dd39d3098ca5e464b44f21d96350ff9a23d",
+    "mask_shape": [
+      66,
+      20
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6122702434177844,
+    "outside_fraction": 0.007449164485604993,
+    "box_coverage": [
+      0.9262295081967213,
+      0.8787878787878788
+    ],
+    "id": "tune_007",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_003/4611ad11-2b5ea5e2.jpg",
+    "source_image_sha256": "bb48b4fb9729211b5f6c1025e205ef401bb2d21b17f0e044e87617b7e1b1d67b",
+    "source_box": [
+      202.195947,
+      355.222505,
+      323.503923,
+      421.250899
+    ],
+    "prompt": [
+      55,
+      55,
+      177,
+      121
+    ],
+    "roi": [
+      147,
+      300,
+      379,
+      476
+    ],
+    "mask_file": "masks/tune_007_car.png",
+    "mask_sha256": "d29b66fc41770209bff00a8f823925624ccb6853a0bade886eba0b3d0f2bcc7e",
+    "mask_shape": [
+      66,
+      122
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6218510405257394,
+    "outside_fraction": 0.0016485328058028356,
+    "box_coverage": [
+      0.8554216867469879,
+      0.9886363636363636
+    ],
+    "id": "tune_008",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_005/6384bf9e-993d4aab.jpg",
+    "source_image_sha256": "504ba6296a8ed2376395e3c103f401e354104c98f981e9a4ab52e6d997a6dff9",
+    "source_box": [
+      1122.553468,
+      271.631404,
+      1206.245304,
+      447.824745
+    ],
+    "prompt": [
+      79,
+      79,
+      162,
+      255
+    ],
+    "roi": [
+      1044,
+      193,
+      1280,
+      527
+    ],
+    "mask_file": "masks/tune_008_person.png",
+    "mask_sha256": "5887afd9a815181d92ef4d74eb469c141c0a07da4c95d60fd0b6a6ef9f32248d",
+    "mask_shape": [
+      176,
+      83
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6860913039914761,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9591836734693877,
+      0.927710843373494
+    ],
+    "id": "tune_008",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_003/49a49546-a82ceffc.jpg",
+    "source_image_sha256": "260a55c36c4db8d1df0709d6226490cd410938ec2bf03ce1993ec0914a14fb50",
+    "source_box": [
+      782.449308,
+      235.250736,
+      929.277093,
+      318.453149
+    ],
+    "prompt": [
+      66,
+      66,
+      213,
+      149
+    ],
+    "roi": [
+      716,
+      169,
+      995,
+      384
+    ],
+    "mask_file": "masks/tune_008_car.png",
+    "mask_sha256": "d1fa867fc21ddcc1a8b2bd1ab83d22392b30da3bf7d841cd89cff16424c9b605",
+    "mask_shape": [
+      83,
+      147
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5563986874487284,
+    "outside_fraction": 0.02829512893982808,
+    "box_coverage": [
+      0.8043478260869565,
+      0.9433962264150944
+    ],
+    "id": "tune_009",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_004/60ff4adb-a59af992.jpg",
+    "source_image_sha256": "0beaff0efbdd80ea693e5e033d9ac6afd539a741f03d36da0ab9b3b603dcb4f0",
+    "source_box": [
+      943.001454,
+      321.91992,
+      988.518067,
+      427.635926
+    ],
+    "prompt": [
+      48,
+      48,
+      94,
+      154
+    ],
+    "roi": [
+      895,
+      274,
+      1037,
+      476
+    ],
+    "mask_file": "masks/tune_009_person.png",
+    "mask_sha256": "40492bac2bc4b04e7c3933c2d2b809420bf5cf8c8f9351f9b54f4926e8425d5e",
+    "mask_shape": [
+      106,
+      46
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8110614908965991,
+    "outside_fraction": 0.02154993783671778,
+    "box_coverage": [
+      0.9859154929577465,
+      1.0
+    ],
+    "id": "tune_009",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_006/78631209-e117a06f.jpg",
+    "source_image_sha256": "8e5a97063eeac20015dd495e747d38e8a8d2744aaa2d0f6202196dc44c199054",
+    "source_box": [
+      394.47732,
+      363.480346,
+      464.954655,
+      403.613276
+    ],
+    "prompt": [
+      32,
+      32,
+      103,
+      73
+    ],
+    "roi": [
+      362,
+      331,
+      497,
+      436
+    ],
+    "mask_file": "masks/tune_009_car.png",
+    "mask_sha256": "2d16e02e9e5fb2768a7bfb5f7b6a4877495ac0d08b69357d002df3d2b2f505a8",
+    "mask_shape": [
+      41,
+      71
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.41919191919191917,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.7727272727272727,
+      0.8333333333333334
+    ],
+    "id": "tune_010",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_003/4a04af8f-d6c6e945.jpg",
+    "source_image_sha256": "15e1836d722a5e9c619f3aedb0368eda0211a51671b7ed186b0da8972b359131",
+    "source_box": [
+      994.168842,
+      305.774785,
+      1038.043812,
+      378.337235
+    ],
+    "prompt": [
+      32,
+      32,
+      76,
+      104
+    ],
+    "roi": [
+      962,
+      274,
+      1070,
+      410
+    ],
+    "mask_file": "masks/tune_010_person.png",
+    "mask_sha256": "e7f65501ab42cb15a04266269a5ed46c75e1b86db864b02b46fc188a41059fc1",
+    "mask_shape": [
+      72,
+      44
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7507127583749109,
+    "outside_fraction": 0.025219805645534474,
+    "box_coverage": [
+      0.9347826086956522,
+      0.9508196721311475
+    ],
+    "id": "tune_010",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_005/6c4103aa-881b551e.jpg",
+    "source_image_sha256": "0a96c7ea2275a669a91dc11f251539e139fe54a8f22551ac16844741bbaa0ce6",
+    "source_box": [
+      782.71968,
+      294.448557,
+      874.56846,
+      355.148621
+    ],
+    "prompt": [
+      41,
+      41,
+      133,
+      102
+    ],
+    "roi": [
+      742,
+      253,
+      916,
+      396
+    ],
+    "mask_file": "masks/tune_010_car.png",
+    "mask_sha256": "34880686e12f129d0c30c07357e6c481e6b6d1daa4ae27040d558c60d83e0fc2",
+    "mask_shape": [
+      61,
+      92
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5100751879699248,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.8,
+      0.9052631578947369
+    ],
+    "id": "tune_011",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_005/7672e8f1-9fa7d7da.jpg",
+    "source_image_sha256": "248bb52a5d68fc19a018e832e878512d0d4a5d4a8f2c3e02571c5b602e9c268d",
+    "source_box": [
+      534.690413,
+      337.741223,
+      569.955735,
+      432.516777
+    ],
+    "prompt": [
+      43,
+      43,
+      78,
+      138
+    ],
+    "roi": [
+      492,
+      295,
+      613,
+      476
+    ],
+    "mask_file": "masks/tune_011_person.png",
+    "mask_sha256": "d2b5f3968d951f7c8d7ea1e4dd18e3e22b4ad3c26671fb5153b374a4f48d15ec",
+    "mask_shape": [
+      95,
+      35
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5212801796743403,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9153846153846154,
+      0.8248175182481752
+    ],
+    "id": "tune_011",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_003/49069e94-9e026b41.jpg",
+    "source_image_sha256": "87c78c307cba7bbb55fa00983c9324a676730282d50ecca9952807cf2cc2b53b",
+    "source_box": [
+      501.726088,
+      263.593408,
+      632.0251,
+      401.380871
+    ],
+    "prompt": [
+      62,
+      62,
+      192,
+      199
+    ],
+    "roi": [
+      440,
+      202,
+      694,
+      463
+    ],
+    "mask_file": "masks/tune_011_car.png",
+    "mask_sha256": "d19a145b045929b455a844e0901d8dcc4d2e4294f62a0cffca8738e82b708ed7",
+    "mask_shape": [
+      137,
+      130
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5196399345335515,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9615384615384616,
+      0.7872340425531915
+    ],
+    "id": "tune_012",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_004/5075163f-fbd375b6.jpg",
+    "source_image_sha256": "4acf6b57a925046853c941e75fd8f210c91bb1a9c5bc2cfe68c65b66bf97c033",
+    "source_box": [
+      1042.431395,
+      345.779436,
+      1068.126257,
+      392.764328
+    ],
+    "prompt": [
+      21,
+      21,
+      47,
+      68
+    ],
+    "roi": [
+      1021,
+      325,
+      1089,
+      414
+    ],
+    "mask_file": "masks/tune_012_person.png",
+    "mask_sha256": "4cd6c8711cb10d742bc0a9eab1ceeb0eab630a18fce9fbc9cbca84ae24f1644e",
+    "mask_shape": [
+      47,
+      26
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6721491228070176,
+    "outside_fraction": 0.026984126984126985,
+    "box_coverage": [
+      1.0,
+      0.7916666666666666
+    ],
+    "id": "tune_012",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_004/55c38a4c-68102f3d.jpg",
+    "source_image_sha256": "1f76ed49a8f69d78ae7d844450ea9c5ca8864f4b60f193f7b860e991da872ee8",
+    "source_box": [
+      385.697227,
+      376.612832,
+      424.157689,
+      401.087672
+    ],
+    "prompt": [
+      17,
+      17,
+      55,
+      41
+    ],
+    "roi": [
+      369,
+      360,
+      441,
+      418
+    ],
+    "mask_file": "masks/tune_012_car.png",
+    "mask_sha256": "23ee6c9972989739cad8a9efc2867767529e687a6fc4d35d7a368ad2b1b0c238",
+    "mask_shape": [
+      24,
+      38
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5978260869565217,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.8888888888888888,
+      0.8695652173913043
+    ],
+    "id": "tune_013",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_004/5b437bb9-438e287a.jpg",
+    "source_image_sha256": "e23550bcea715d01d8827069ced258af8009155a2419515335a424965c7e1287",
+    "source_box": [
+      590.88706,
+      346.740642,
+      608.907919,
+      392.919094
+    ],
+    "prompt": [
+      21,
+      21,
+      39,
+      67
+    ],
+    "roi": [
+      570,
+      326,
+      630,
+      414
+    ],
+    "mask_file": "masks/tune_013_person.png",
+    "mask_sha256": "6a4e43889e465432fefc575a09408e8b8586c8b2ff3847e7aa0894f2c24c4e83",
+    "mask_shape": [
+      46,
+      18
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7047325102880658,
+    "outside_fraction": 0.015804597701149427,
+    "box_coverage": [
+      0.8333333333333334,
+      1.0
+    ],
+    "id": "tune_013",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/5c0a4834-ffd1d819.jpg",
+    "source_image_sha256": "9ed0573ec171b8fb5d5eff2dc0053f6c408d309b704e7356bd56c304f89b0037",
+    "source_box": [
+      577.624632,
+      224.653473,
+      613.569187,
+      251.611889
+    ],
+    "prompt": [
+      16,
+      16,
+      52,
+      43
+    ],
+    "roi": [
+      562,
+      209,
+      630,
+      268
+    ],
+    "mask_file": "masks/tune_013_car.png",
+    "mask_sha256": "a331cedb989e4c2625b085f2afd164f51ea6218acedd05e510b55e50b6b40308",
+    "mask_shape": [
+      27,
+      36
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6648844531574882,
+    "outside_fraction": 0.016087912087912087,
+    "box_coverage": [
+      0.989247311827957,
+      0.9502762430939227
+    ],
+    "id": "tune_014",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/50190c98-822e081e.jpg",
+    "source_image_sha256": "81d1b1e2542767d4dd874b5cd980146cbc050b39a6f99e043f4103a50720133f",
+    "source_box": [
+      933.408349,
+      124.103547,
+      1025.979758,
+      305.279018
+    ],
+    "prompt": [
+      81,
+      81,
+      174,
+      262
+    ],
+    "roi": [
+      852,
+      43,
+      1107,
+      386
+    ],
+    "mask_file": "masks/tune_014_person.png",
+    "mask_sha256": "680d636d19171ec59020693e035244977121e1e7ea3aa100c193d2bc1f2016f4",
+    "mask_shape": [
+      181,
+      93
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6866995073891625,
+    "outside_fraction": 0.015536723163841809,
+    "box_coverage": [
+      1.0,
+      0.9655172413793104
+    ],
+    "id": "tune_014",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_004/60471f89-56186842.jpg",
+    "source_image_sha256": "b0b22973672041049a5160e061530f0af64c7998ee5a02f47e1b729ff4149f21",
+    "source_box": [
+      396.151737,
+      287.18975,
+      431.392229,
+      315.949238
+    ],
+    "prompt": [
+      16,
+      16,
+      51,
+      45
+    ],
+    "roi": [
+      380,
+      271,
+      447,
+      332
+    ],
+    "mask_file": "masks/tune_014_car.png",
+    "mask_sha256": "c3067a1e4db4fd251f4e7c558b6ab68e4f64cf0231a4cced996cc8f6465dcdde",
+    "mask_shape": [
+      29,
+      35
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.4497869750456482,
+    "outside_fraction": 0.012032085561497326,
+    "box_coverage": [
+      0.7741935483870968,
+      0.9811320754716981
+    ],
+    "id": "tune_015",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_005/68852764-102773bd.jpg",
+    "source_image_sha256": "e10a5960f6da7de11e8367b7d69c058fb118013948a62b340f2fdd095ed509af",
+    "source_box": [
+      240.619605,
+      402.41102,
+      271.942865,
+      455.269022
+    ],
+    "prompt": [
+      24,
+      24,
+      55,
+      77
+    ],
+    "roi": [
+      217,
+      378,
+      296,
+      479
+    ],
+    "mask_file": "masks/tune_015_person.png",
+    "mask_sha256": "5f1a042c2b4709363c4c9272ef19acb4270af198f8b6230575eb5ffe892a4e75",
+    "mask_shape": [
+      53,
+      31
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6321353065539113,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9204545454545454,
+      0.8837209302325582
+    ],
+    "id": "tune_015",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_003/484279ab-a509d96a.jpg",
+    "source_image_sha256": "cea1e37adf83d788f595dc21433ec880e83a873489aa624586a15f128ec86cf6",
+    "source_box": [
+      139.33679,
+      330.715033,
+      226.632129,
+      374.362702
+    ],
+    "prompt": [
+      40,
+      40,
+      128,
+      83
+    ],
+    "roi": [
+      99,
+      291,
+      267,
+      414
+    ],
+    "mask_file": "masks/tune_015_car.png",
+    "mask_sha256": "97493cb540112edb9217b208fb1176f3c96e58ec4f337b6be3c3559a46047c2f",
+    "mask_shape": [
+      43,
+      88
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5644654088050315,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      1.0,
+      0.8490566037735849
+    ],
+    "id": "tune_016",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_005/701992bd-6a64bd14.jpg",
+    "source_image_sha256": "39e474f471fec4a8270a3cb8dadf692fdebc456991290ee2e8a838820d4932ab",
+    "source_box": [
+      17.107014,
+      378.337235,
+      40.731998,
+      430.649699
+    ],
+    "prompt": [
+      17,
+      24,
+      41,
+      77
+    ],
+    "roi": [
+      0,
+      354,
+      65,
+      455
+    ],
+    "mask_file": "masks/tune_016_person.png",
+    "mask_sha256": "d404b93f9110e45ef531d9ef5d9704ade9c7334038e97c970b0c2d19c9831ad4",
+    "mask_shape": [
+      53,
+      24
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6319191919191919,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.96,
+      0.898989898989899
+    ],
+    "id": "tune_016",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_003/4baea2a2-ea7bce5b.jpg",
+    "source_image_sha256": "84f576bdd6ef97401503220a2a1303d7aeded66fb05f97ddfab0d60ee3958b39",
+    "source_box": [
+      77.864028,
+      336.149882,
+      253.363966,
+      434.699848
+    ],
+    "prompt": [
+      78,
+      79,
+      253,
+      178
+    ],
+    "roi": [
+      0,
+      257,
+      332,
+      514
+    ],
+    "mask_file": "masks/tune_016_car.png",
+    "mask_sha256": "4d860692887d6dc7a606e5827ea5bc11bacc948981204f10c52efa0f78151131",
+    "mask_shape": [
+      99,
+      175
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7766937669376693,
+    "outside_fraction": 0.04498500499833389,
+    "box_coverage": [
+      1.0,
+      0.9555555555555556
+    ],
+    "id": "tune_017",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_003/4e406457-a1774287.jpg",
+    "source_image_sha256": "2352091899de86409bc7177621f3213b9901272a7e27d32bf35faf67ce36578e",
+    "source_box": [
+      915.851467,
+      361.848672,
+      957.027351,
+      451.686963
+    ],
+    "prompt": [
+      40,
+      40,
+      81,
+      130
+    ],
+    "roi": [
+      876,
+      322,
+      997,
+      492
+    ],
+    "mask_file": "masks/tune_017_person.png",
+    "mask_sha256": "12a60aaa4f3ae62326b0d7072bf78c01260185c389e5945a217c53b3dba81511",
+    "mask_shape": [
+      90,
+      41
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8577090764962346,
+    "outside_fraction": 0.008930615983512708,
+    "box_coverage": [
+      0.9885057471264368,
+      1.0
+    ],
+    "id": "tune_017",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_003/3c162fba-0ec297f9.jpg",
+    "source_image_sha256": "b8abb2b41f2f69bdd14d40997ece557e887cd6fae1a494ceeeb5b89745a9da63",
+    "source_box": [
+      634.499778,
+      420.749849,
+      720.899748,
+      478.799828
+    ],
+    "prompt": [
+      39,
+      39,
+      126,
+      97
+    ],
+    "roi": [
+      595,
+      382,
+      760,
+      518
+    ],
+    "mask_file": "masks/tune_017_car.png",
+    "mask_sha256": "393af9ed20deb69cbfe21b8d008ab46a1cf4ad9c4a55ffbddccee789439954a3",
+    "mask_shape": [
+      58,
+      87
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.4496753246753247,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9285714285714286,
+      0.9090909090909091
+    ],
+    "id": "tune_018",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_004/5dc4179b-56fab491.jpg",
+    "source_image_sha256": "429331b05e1e76444859d027553979d35021cfd921a4583657276c4081784599",
+    "source_box": [
+      1083.075309,
+      316.630389,
+      1111.2815,
+      383.434524
+    ],
+    "prompt": [
+      30,
+      30,
+      58,
+      96
+    ],
+    "roi": [
+      1053,
+      287,
+      1141,
+      413
+    ],
+    "mask_file": "masks/tune_018_person.png",
+    "mask_sha256": "78ecd9510a973e4b8bc6756835905d6b14fbd1ae6d864f6720c7c2ab9e8718d2",
+    "mask_shape": [
+      66,
+      28
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7167832167832168,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9615384615384616,
+      0.9090909090909091
+    ],
+    "id": "tune_018",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/62c33bc3-b92d9e47.jpg",
+    "source_image_sha256": "fcd8e59e9c645c7ec0687de6282a8440f9720e1ac53251637f60e27bd7c6472a",
+    "source_box": [
+      628.161582,
+      490.491562,
+      680.265081,
+      522.831664
+    ],
+    "prompt": [
+      23,
+      23,
+      75,
+      56
+    ],
+    "roi": [
+      605,
+      467,
+      703,
+      546
+    ],
+    "mask_file": "masks/tune_018_car.png",
+    "mask_sha256": "6c065599c1062c02f666d54048331e80d24efb57ab6057a936f4e7b4dddfa8a8",
+    "mask_shape": [
+      33,
+      52
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.4280397022332506,
+    "outside_fraction": 0.024045261669024046,
+    "box_coverage": [
+      0.8076923076923077,
+      0.9032258064516129
+    ],
+    "id": "tune_019",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_006/7797fea2-5a7f0ca8.jpg",
+    "source_image_sha256": "fce8bddf1848a719698748bf3bceddd1075263e14c0a12d556c94e95c7d95dff",
+    "source_box": [
+      801.649617,
+      377.072227,
+      828.371271,
+      439.422753
+    ],
+    "prompt": [
+      28,
+      28,
+      54,
+      90
+    ],
+    "roi": [
+      774,
+      349,
+      856,
+      467
+    ],
+    "mask_file": "masks/tune_019_person.png",
+    "mask_sha256": "391fc126857e3159bcad7dab5f64eb5977c13056b4b859c30b6653b00220b2a1",
+    "mask_shape": [
+      62,
+      26
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6945637683306177,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9617834394904459,
+      0.9224806201550387
+    ],
+    "id": "tune_019",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_005/694e9ad7-665a59c4.jpg",
+    "source_image_sha256": "c2716b3ce6dca1ca22b2403e0cd9338ab4be14aaf2237312e6efd6813f79dcaa",
+    "source_box": [
+      708.724296,
+      329.407067,
+      865.941306,
+      457.925734
+    ],
+    "prompt": [
+      71,
+      71,
+      228,
+      200
+    ],
+    "roi": [
+      638,
+      258,
+      937,
+      529
+    ],
+    "mask_file": "masks/tune_019_car.png",
+    "mask_sha256": "c032bc44bcd7dcfac77ccdd4b75d56d44d13b95484982de75ac9d5be7eca9a2e",
+    "mask_shape": [
+      129,
+      157
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.46535923753665687,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.7258064516129032,
+      0.8011363636363636
+    ],
+    "id": "tune_020",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_005/75cbf7f6-ad9b9949.jpg",
+    "source_image_sha256": "e81a3bfda3389fd5a960d1e1157cbe7adb3fa73d10c90c60d28b40ebf88780db",
+    "source_box": [
+      1151.297962,
+      338.542578,
+      1213.22597,
+      514.902774
+    ],
+    "prompt": [
+      79,
+      79,
+      141,
+      255
+    ],
+    "roi": [
+      1072,
+      260,
+      1280,
+      594
+    ],
+    "mask_file": "masks/tune_020_person.png",
+    "mask_sha256": "3e50110d6c42db06655f92f0502f47303ad24056003258cc71dc74a2852bb5c5",
+    "mask_shape": [
+      176,
+      62
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5224541429475016,
+    "outside_fraction": 0.04398148148148148,
+    "box_coverage": [
+      0.9607843137254902,
+      0.7096774193548387
+    ],
+    "id": "tune_020",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/500f0f7b-8fadced9.jpg",
+    "source_image_sha256": "376802e327c22579222a0d350b77230d6d81cba56d830d8a335e575409d5c7d6",
+    "source_box": [
+      307.367438,
+      362.137253,
+      358.262695,
+      392.512232
+    ],
+    "prompt": [
+      23,
+      23,
+      74,
+      54
+    ],
+    "roi": [
+      284,
+      339,
+      381,
+      416
+    ],
+    "mask_file": "masks/tune_020_car.png",
+    "mask_sha256": "52c59564ec59d849d01845fd9d89cc9ba240ed679803fad8ce024243d7b22850",
+    "mask_shape": [
+      31,
+      51
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6502717391304348,
+    "outside_fraction": 0.00498960498960499,
+    "box_coverage": [
+      0.95,
+      0.8695652173913043
+    ],
+    "id": "tune_021",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_005/6d52af37-1c46ea42.jpg",
+    "source_image_sha256": "4fb1f6b7d32856142afb00f05c53d53d5a617a489332bb1e3cc9a6503c5de528",
+    "source_box": [
+      954.96069,
+      211.026316,
+      994.608058,
+      303.110527
+    ],
+    "prompt": [
+      41,
+      41,
+      81,
+      133
+    ],
+    "roi": [
+      914,
+      170,
+      1036,
+      344
+    ],
+    "mask_file": "masks/tune_021_person.png",
+    "mask_sha256": "33d52dd61f8c07b075a51250e7082d7109a61adb26248b66db6534694782eee8",
+    "mask_shape": [
+      92,
+      40
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.9017386912921146,
+    "outside_fraction": 0.03460261064339229,
+    "box_coverage": [
+      1.0,
+      1.0
+    ],
+    "id": "tune_021",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_003/46a25544-d3e416b7.jpg",
+    "source_image_sha256": "aeb2f49462883bb603558b59ea8984f48f5150dc60de7a9eb2e9ac9f3d563839",
+    "source_box": [
+      121.244195,
+      345.315792,
+      287.507353,
+      428.447371
+    ],
+    "prompt": [
+      75,
+      75,
+      242,
+      158
+    ],
+    "roi": [
+      46,
+      270,
+      363,
+      503
+    ],
+    "mask_file": "masks/tune_021_car.png",
+    "mask_sha256": "96f9b377061ce76bfb96056baa61051f4e02ad227f1312eb99bb3864556fb7ab",
+    "mask_shape": [
+      83,
+      167
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8779633620689655,
+    "outside_fraction": 0.05040792540792541,
+    "box_coverage": [
+      1.0,
+      0.984375
+    ],
+    "id": "tune_022",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_005/63a80825-f17a5502.jpg",
+    "source_image_sha256": "ee8227352d7289ad704a874ce4bfdaf3eb6a0624c103b55c2c6cd8ac3d13d8ae",
+    "source_box": [
+      15.628951,
+      234.693318,
+      73.816695,
+      362.970842
+    ],
+    "prompt": [
+      16,
+      58,
+      74,
+      186
+    ],
+    "roi": [
+      0,
+      177,
+      132,
+      421
+    ],
+    "mask_file": "masks/tune_022_person.png",
+    "mask_sha256": "a21fd9ea1d4ef35c9a5858529f72eb8f1955e594c74a33101ff1d1b058d58a7c",
+    "mask_shape": [
+      128,
+      58
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.885989010989011,
+    "outside_fraction": 0.047267355982274745,
+    "box_coverage": [
+      1.0,
+      0.9230769230769231
+    ],
+    "id": "tune_022",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_006/7770624c-9426f2fa.jpg",
+    "source_image_sha256": "51e10ec85de7471d6b3c4e5ff4a7231647c28958816c46d4792e6e287a45cf16",
+    "source_box": [
+      546.894796,
+      463.470181,
+      575.217974,
+      488.699666
+    ],
+    "prompt": [
+      13,
+      13,
+      41,
+      39
+    ],
+    "roi": [
+      534,
+      450,
+      588,
+      502
+    ],
+    "mask_file": "masks/tune_022_car.png",
+    "mask_sha256": "1de394c7db07d9a66883ef79f0e6a2a246c537015cf22d19d508d0921cf6c324",
+    "mask_shape": [
+      26,
+      28
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6472125435540069,
+    "outside_fraction": 0.015024304021210782,
+    "box_coverage": [
+      0.9642857142857143,
+      0.959349593495935
+    ],
+    "id": "tune_023",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/60bce1e9-6e7965b7.jpg",
+    "source_image_sha256": "92bd5a0e7374c37cbf11b47d8f525999d2d1328b5db94f960ff0decf12183d41",
+    "source_box": [
+      989.252207,
+      311.641975,
+      1017.149486,
+      434.977316
+    ],
+    "prompt": [
+      55,
+      55,
+      83,
+      178
+    ],
+    "roi": [
+      934,
+      257,
+      1072,
+      490
+    ],
+    "mask_file": "masks/tune_023_person.png",
+    "mask_sha256": "99a8d767192a8b91ad3385eca0db358f29f946710d2fb9e6e4c404bd91aeb8a4",
+    "mask_shape": [
+      123,
+      28
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8519785051294577,
+    "outside_fraction": 0.033527292878913824,
+    "box_coverage": [
+      0.9662921348314607,
+      1.0
+    ],
+    "id": "tune_023",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_005/752bc1e1-c4161322.jpg",
+    "source_image_sha256": "fa0e2da167100b516b67af27ab0a410e6153536d0e12d54251d49ff68ace98ca",
+    "source_box": [
+      195.59746,
+      339.301717,
+      285.412621,
+      385.207243
+    ],
+    "prompt": [
+      40,
+      40,
+      129,
+      86
+    ],
+    "roi": [
+      156,
+      299,
+      325,
+      425
+    ],
+    "mask_file": "masks/tune_023_car.png",
+    "mask_sha256": "7f1203cec08f90f75e4243cb3fcfaa8058da8cf48c63c3f6179f97afd33e9113",
+    "mask_shape": [
+      46,
+      89
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5833333333333334,
+    "outside_fraction": 0.034482758620689655,
+    "box_coverage": [
+      0.9583333333333334,
+      0.918918918918919
+    ],
+    "id": "tune_024",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_006/785bc33b-3bfaf796.jpg",
+    "source_image_sha256": "e51d17c0a91ea7709200eca9e15ae7cd73d71f68821f8b2c26e0c8db3e18d99c",
+    "source_box": [
+      820.39318,
+      348.453143,
+      844.234711,
+      421.8117
+    ],
+    "prompt": [
+      33,
+      33,
+      57,
+      107
+    ],
+    "roi": [
+      787,
+      315,
+      877,
+      455
+    ],
+    "mask_file": "masks/tune_024_person.png",
+    "mask_sha256": "c60927da0c6d6a0b058bc276eb1b9b872ba836fa442a049c071055f39077b5f5",
+    "mask_shape": [
+      74,
+      24
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.712037037037037,
+    "outside_fraction": 0.0012987012987012987,
+    "box_coverage": [
+      1.0,
+      0.85
+    ],
+    "id": "tune_024",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_005/76077d85-0444cefe.jpg",
+    "source_image_sha256": "e76e703faf1bc0612b36d03f4462e88f1818a1238bd85c61744c46afeed723a4",
+    "source_box": [
+      1003.905485,
+      297.631534,
+      1112.294062,
+      337.840199
+    ],
+    "prompt": [
+      49,
+      49,
+      157,
+      89
+    ],
+    "roi": [
+      955,
+      249,
+      1161,
+      387
+    ],
+    "mask_file": "masks/tune_024_car.png",
+    "mask_sha256": "173d17e2d221d2e753283fba1857e1cffd3140c7b6e48f3667457778ac07b92e",
+    "mask_shape": [
+      40,
+      108
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7144268774703557,
+    "outside_fraction": 0.051181102362204724,
+    "box_coverage": [
+      1.0,
+      0.8695652173913043
+    ],
+    "id": "tune_025",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_006/7e8826ba-66955b36.jpg",
+    "source_image_sha256": "98ad59068153b7d51d15086d134ed402d9a3cb68890b879dc9e1fd424cb08265",
+    "source_box": [
+      265.443357,
+      363.124854,
+      287.450924,
+      408.973952
+    ],
+    "prompt": [
+      21,
+      21,
+      43,
+      67
+    ],
+    "roi": [
+      244,
+      342,
+      308,
+      430
+    ],
+    "mask_file": "masks/tune_025_person.png",
+    "mask_sha256": "2aed031e0bc58e5bbfc4eec5d4a6f07a2bc2be6891dd8c1c62a925ac3c646c57",
+    "mask_shape": [
+      46,
+      22
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6470588235294118,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9264705882352942,
+      0.8888888888888888
+    ],
+    "id": "tune_025",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_006/837c8cb0-f6e8ef1f.jpg",
+    "source_image_sha256": "7e06b07d8b14db2103f970b14b2c5e0c37fb22d4888266cb6e042af53783e6fa",
+    "source_box": [
+      687.14976,
+      268.842758,
+      754.649737,
+      322.842739
+    ],
+    "prompt": [
+      31,
+      31,
+      99,
+      85
+    ],
+    "roi": [
+      656,
+      238,
+      786,
+      354
+    ],
+    "mask_file": "masks/tune_025_car.png",
+    "mask_sha256": "6b5f7df0411fd853762d9f1525e94c801f12eab5e6c430cde0ad4946f6bee6ff",
+    "mask_shape": [
+      54,
+      68
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6179667519181585,
+    "outside_fraction": 0.021761133603238867,
+    "box_coverage": [
+      0.8235294117647058,
+      0.9347826086956522
+    ],
+    "id": "tune_026",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_006/7845b80e-86451b15.jpg",
+    "source_image_sha256": "a573c596c11c3d8b3794021a64a5c97da12791c5f47b082d708f483679c78018",
+    "source_box": [
+      915.740406,
+      330.320209,
+      949.670578,
+      422.131262
+    ],
+    "prompt": [
+      41,
+      41,
+      75,
+      133
+    ],
+    "roi": [
+      875,
+      289,
+      991,
+      463
+    ],
+    "mask_file": "masks/tune_026_person.png",
+    "mask_sha256": "561a8e682a530af3e8d135c573b4ad9157a231c0f056f72ba2e62d11bebebd25",
+    "mask_shape": [
+      92,
+      34
+    ]
+  },
+  {
+    "status": "GEOMETRY_FLAG_REVIEW_REQUIRED",
+    "flags": [
+      "box_coverage"
+    ],
+    "candidates": 1,
+    "foreground_fraction": 0.5852490421455939,
+    "outside_fraction": 0.06,
+    "box_coverage": [
+      0.6666666666666666,
+      0.9655172413793104
+    ],
+    "id": "tune_026",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_004/615dbd36-2291ac99.jpg",
+    "source_image_sha256": "034fbb6b35e2bddb68060381c4856000f1365683b236ade8197041b5aa64d15a",
+    "source_box": [
+      597.012619,
+      291.600002,
+      632.823147,
+      321.015793
+    ],
+    "prompt": [
+      16,
+      16,
+      52,
+      45
+    ],
+    "roi": [
+      581,
+      276,
+      649,
+      337
+    ],
+    "mask_file": "masks/tune_026_car.png",
+    "mask_sha256": "83bf26b5fd0578d6ceac7b665be84e04962033412c90f0a062debcc82cbb8160",
+    "mask_shape": [
+      29,
+      36
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.44091216979002035,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.8155339805825242,
+      0.827906976744186
+    ],
+    "id": "tune_027",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_004/5af4a8f7-a861623b.jpg",
+    "source_image_sha256": "2b5cd1a4f98a2cd5c9f8eb9495e598d6c8167883881623ffc463a98244be0c33",
+    "source_box": [
+      130.025378,
+      245.687042,
+      232.906828,
+      460.663202
+    ],
+    "prompt": [
+      97,
+      97,
+      200,
+      312
+    ],
+    "roi": [
+      33,
+      149,
+      330,
+      558
+    ],
+    "mask_file": "masks/tune_027_person.png",
+    "mask_sha256": "64e1a11c5e0cbaa1dc4697e2e1901ff427e1e3b8120614dfbf5f5cd28cd48f23",
+    "mask_shape": [
+      215,
+      103
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8137477313974592,
+    "outside_fraction": 0.02208287895310796,
+    "box_coverage": [
+      1.0,
+      1.0
+    ],
+    "id": "tune_027",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_006/7df64ab3-2bbd4bb6.jpg",
+    "source_image_sha256": "4f8b5faa0d825fe5bb1e4c3b870939bf79b1ad6b8a7c50ba84a18999b00c5529",
+    "source_box": [
+      597.114665,
+      204.198568,
+      673.001655,
+      262.324773
+    ],
+    "prompt": [
+      34,
+      34,
+      110,
+      92
+    ],
+    "roi": [
+      563,
+      170,
+      707,
+      296
+    ],
+    "mask_file": "masks/tune_027_car.png",
+    "mask_sha256": "68b88ac856784a2b134e1abb1932f80fb0e9877fcf7401c0436fd1624f683287",
+    "mask_shape": [
+      58,
+      76
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.4762237762237762,
+    "outside_fraction": 0.0007336757153338225,
+    "box_coverage": [
+      1.0,
+      0.7769230769230769
+    ],
+    "id": "tune_028",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_006/7c93379a-d315cc38.jpg",
+    "source_image_sha256": "b272b9d34bafaa5076e166976886a1488337a0bb8cb72ffc67c14e505b9bda67",
+    "source_box": [
+      1180.286772,
+      396.922187,
+      1224.301906,
+      527.133624
+    ],
+    "prompt": [
+      58,
+      58,
+      102,
+      188
+    ],
+    "roi": [
+      1122,
+      339,
+      1280,
+      585
+    ],
+    "mask_file": "masks/tune_028_person.png",
+    "mask_sha256": "e5c3f23ca51d9e1eb647de2ba1a71f085aa3645839543762b3bafc95d1417512",
+    "mask_shape": [
+      130,
+      44
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6526115859449193,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9012345679012346,
+      0.8769230769230769
+    ],
+    "id": "tune_028",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_003/3b990653-aa892ccb.jpg",
+    "source_image_sha256": "910e2c6f7edaf7f8b4cafbf9a2e6777cb7ed4dc41d26ca12a82357a1d4b055cd",
+    "source_box": [
+      675.231563,
+      356.399749,
+      756.231507,
+      420.524705
+    ],
+    "prompt": [
+      36,
+      36,
+      117,
+      101
+    ],
+    "roi": [
+      639,
+      320,
+      792,
+      457
+    ],
+    "mask_file": "masks/tune_028_car.png",
+    "mask_sha256": "448d41f467bf88d12df3c73fc2237dc9cb3a1a27379ae3aaa2193b59a7c27c58",
+    "mask_shape": [
+      65,
+      81
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7984189723320159,
+    "outside_fraction": 0.048292108362779744,
+    "box_coverage": [
+      1.0,
+      0.9782608695652174
+    ],
+    "id": "tune_029",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/52e22215-43184a32.jpg",
+    "source_image_sha256": "1fbd8d00813c648669bf11c27f19d96cbddda1f6e4e4afb8516067414984431b",
+    "source_box": [
+      281.465596,
+      205.897843,
+      303.431693,
+      252.026648
+    ],
+    "prompt": [
+      21,
+      21,
+      43,
+      67
+    ],
+    "roi": [
+      260,
+      185,
+      324,
+      273
+    ],
+    "mask_file": "masks/tune_029_person.png",
+    "mask_sha256": "254fb2c3db98d53ff7382bd01b501cb3949126298128afe91d3e597bc0e9b98b",
+    "mask_shape": [
+      46,
+      22
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8794326241134752,
+    "outside_fraction": 0.06503298774740811,
+    "box_coverage": [
+      1.0,
+      1.0
+    ],
+    "id": "tune_029",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_003/4835ad8b-2502615d.jpg",
+    "source_image_sha256": "0478eec1a810546ff545fb42762fb9e2b22cb56a4ff62aedabc8132c01adae21",
+    "source_box": [
+      321.519674,
+      257.602648,
+      369.445749,
+      281.565684
+    ],
+    "prompt": [
+      21,
+      21,
+      68,
+      45
+    ],
+    "roi": [
+      301,
+      237,
+      390,
+      303
+    ],
+    "mask_file": "masks/tune_029_car.png",
+    "mask_sha256": "b012b5f86aa60a035fe0af6896f2935e4154baa4cebe1f89a9c238d4bc284427",
+    "mask_shape": [
+      24,
+      47
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.48872180451127817,
+    "outside_fraction": 0.026622296173044926,
+    "box_coverage": [
+      0.8947368421052632,
+      0.8095238095238095
+    ],
+    "id": "tune_030",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_003/437d2a2c-18e51ee9.jpg",
+    "source_image_sha256": "d0ddc5c4c4ea6f21718d1ef1efba6bf710f63be2b1834a5bd7f8a0268430f633",
+    "source_box": [
+      785.017883,
+      221.257896,
+      804.202094,
+      283.926316
+    ],
+    "prompt": [
+      28,
+      28,
+      47,
+      91
+    ],
+    "roi": [
+      757,
+      193,
+      832,
+      312
+    ],
+    "mask_file": "masks/tune_030_person.png",
+    "mask_sha256": "56274c2f1b9a144c1173fd1d5761ed99ebd14042b580f035ef62b3de06ddbd56",
+    "mask_shape": [
+      63,
+      19
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7508223684210527,
+    "outside_fraction": 0.0010940919037199124,
+    "box_coverage": [
+      0.8421052631578947,
+      0.96875
+    ],
+    "id": "tune_030",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_005/64505e49-1450b789.jpg",
+    "source_image_sha256": "538f7af697682906eb3c21b9a19568982c1fcc17724243e0c5c296fa03e85b7b",
+    "source_box": [
+      564.634385,
+      410.490719,
+      602.809611,
+      441.813974
+    ],
+    "prompt": [
+      17,
+      17,
+      55,
+      49
+    ],
+    "roi": [
+      548,
+      393,
+      620,
+      459
+    ],
+    "mask_file": "masks/tune_030_car.png",
+    "mask_sha256": "61405f9080ef547d343dad12d0c4d16f850a6a63dcef0c19f52e3843e69f989b",
+    "mask_shape": [
+      32,
+      38
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.43290322580645163,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.8,
+      0.9290322580645162
+    ],
+    "id": "tune_031",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_006/88c1e06b-95ad8f50.jpg",
+    "source_image_sha256": "d6cea090e5e4d3b57e207e77a6e357bad384660d445f2c5c68d9133301ce4a3b",
+    "source_box": [
+      533.53899,
+      207.658119,
+      593.523871,
+      362.517048
+    ],
+    "prompt": [
+      70,
+      70,
+      130,
+      225
+    ],
+    "roi": [
+      464,
+      138,
+      664,
+      433
+    ],
+    "mask_file": "masks/tune_031_person.png",
+    "mask_sha256": "2ec8352cfdcf8fb2eaaf6ab6bac05486afc3cc6a9261eceeac58b8c01b548832",
+    "mask_shape": [
+      155,
+      60
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7420338983050847,
+    "outside_fraction": 0.009950248756218905,
+    "box_coverage": [
+      0.9830508474576272,
+      0.86
+    ],
+    "id": "tune_031",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/5626cd4f-eede5d4b.jpg",
+    "source_image_sha256": "fe1ff196f47bab4b46961601f014d9e56dbe51e2ca6b20e3bd42fdce583d3e24",
+    "source_box": [
+      718.178822,
+      372.920249,
+      777.087928,
+      422.864923
+    ],
+    "prompt": [
+      27,
+      27,
+      86,
+      77
+    ],
+    "roi": [
+      691,
+      346,
+      804,
+      450
+    ],
+    "mask_file": "masks/tune_031_car.png",
+    "mask_sha256": "dcb082df83114cafd7034b0e2664471d7b3fa93420570d315768d250ef094295",
+    "mask_shape": [
+      50,
+      59
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6953296703296703,
+    "outside_fraction": 0.07357247437774524,
+    "box_coverage": [
+      1.0,
+      0.9120879120879121
+    ],
+    "id": "tune_032",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_003/3e4a8c82-51a1b1ea.jpg",
+    "source_image_sha256": "84440cca04ae788ec713abc225419dd85ca3e5df09dc2a1c6e061f70837ab746",
+    "source_box": [
+      1011.928529,
+      268.267119,
+      1051.856658,
+      359.353164
+    ],
+    "prompt": [
+      41,
+      41,
+      81,
+      132
+    ],
+    "roi": [
+      971,
+      227,
+      1093,
+      400
+    ],
+    "mask_file": "masks/tune_032_person.png",
+    "mask_sha256": "f62786273499eec0de5d03141b4ba8bcf5368102ef42d9611dc7caa4f29c6d75",
+    "mask_shape": [
+      91,
+      40
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5943043884220355,
+    "outside_fraction": 0.02095750817150548,
+    "box_coverage": [
+      1.0,
+      0.9722222222222222
+    ],
+    "id": "tune_032",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_004/504ddb09-cffcf445.jpg",
+    "source_image_sha256": "89538e925a4a15b01cc26f97573566b2dd1c1fe65bb87ca0e3a6f4b82019356f",
+    "source_box": [
+      320.863942,
+      305.099893,
+      439.663901,
+      376.649868
+    ],
+    "prompt": [
+      54,
+      54,
+      173,
+      126
+    ],
+    "roi": [
+      267,
+      251,
+      494,
+      431
+    ],
+    "mask_file": "masks/tune_032_car.png",
+    "mask_sha256": "df7ccd9bab026a7edd806226abc1362fc85f9facc0ed0b80b85825f2f371cb65",
+    "mask_shape": [
+      72,
+      119
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7565217391304347,
+    "outside_fraction": 0.07315340909090909,
+    "box_coverage": [
+      0.96,
+      0.9565217391304348
+    ],
+    "id": "tune_033",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_005/6ea1d0c9-66031b1a.jpg",
+    "source_image_sha256": "17c60a0634e7e8be2a77aea6f06a9bdcd78d049085b1c6e88c1a7fbdcc1a158a",
+    "source_box": [
+      212.118187,
+      252.046317,
+      237.073268,
+      320.672789
+    ],
+    "prompt": [
+      31,
+      31,
+      56,
+      100
+    ],
+    "roi": [
+      181,
+      221,
+      268,
+      352
+    ],
+    "mask_file": "masks/tune_033_person.png",
+    "mask_sha256": "e084be6c987555e7ca7c0120fb7dc6db09e6cb13709aebd1281e38bd154579a6",
+    "mask_shape": [
+      69,
+      25
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7880688225791703,
+    "outside_fraction": 0.0028057928534238386,
+    "box_coverage": [
+      0.9977064220183486,
+      0.9401993355481728
+    ],
+    "id": "tune_033",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_003/48d38fc9-22a1e8e0.jpg",
+    "source_image_sha256": "fd10e9bf5f0e0388d439fff390c900d55e864cf766fc09d8500c2342a65a1fce",
+    "source_box": [
+      839.738471,
+      220.852466,
+      1276.452387,
+      521.561191
+    ],
+    "prompt": [
+      196,
+      196,
+      632,
+      497
+    ],
+    "roi": [
+      644,
+      25,
+      1280,
+      718
+    ],
+    "mask_file": "masks/tune_033_car.png",
+    "mask_sha256": "0a9a91a564b0af2245002ec5372016f2935a74562c5a9d725e4070b07fe1423c",
+    "mask_shape": [
+      301,
+      436
+    ]
+  },
+  {
+    "status": "GEOMETRY_FLAG_REVIEW_REQUIRED",
+    "flags": [
+      "box_coverage"
+    ],
+    "candidates": 1,
+    "foreground_fraction": 0.3202479338842975,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.6818181818181818,
+      0.7727272727272727
+    ],
+    "id": "tune_034",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_006/87361764-248f21a7.jpg",
+    "source_image_sha256": "73336fee3dd94aec4363a5c928571612ff0358ab377fb4dd62d9bc57ee9b67da",
+    "source_box": [
+      649.919079,
+      282.149802,
+      671.856564,
+      326.024772
+    ],
+    "prompt": [
+      20,
+      20,
+      42,
+      64
+    ],
+    "roi": [
+      630,
+      262,
+      692,
+      346
+    ],
+    "mask_file": "masks/tune_034_person.png",
+    "mask_sha256": "0b6dfcb13e204bf33858a772baaf57896fb04864156cd577779d647bb712c9c4",
+    "mask_shape": [
+      44,
+      22
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7125431530494821,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9746835443037974,
+      0.9636363636363636
+    ],
+    "id": "tune_034",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_003/4855080b-43135872.jpg",
+    "source_image_sha256": "64cabea4bcd91c116b5d13ec06b456c824fd34915cf49758e8af7817b0089735",
+    "source_box": [
+      233.279981,
+      317.519974,
+      312.119975,
+      372.599968
+    ],
+    "prompt": [
+      36,
+      36,
+      115,
+      91
+    ],
+    "roi": [
+      197,
+      282,
+      348,
+      409
+    ],
+    "mask_file": "masks/tune_034_car.png",
+    "mask_sha256": "38ab8eed5ba8450a2e6f00f9caeb0ad37fdc74723490febe725515655bf9e99b",
+    "mask_shape": [
+      55,
+      79
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.859465737514518,
+    "outside_fraction": 0.028871391076115485,
+    "box_coverage": [
+      0.9523809523809523,
+      1.0
+    ],
+    "id": "tune_035",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_003/4557fd2f-16cdb52c.jpg",
+    "source_image_sha256": "1bba129b18fa05f65ecb2ed62adeae640a9724f8609d6518226ef3a975544bf1",
+    "source_box": [
+      405.170513,
+      416.936844,
+      425.633671,
+      457.86316
+    ],
+    "prompt": [
+      18,
+      18,
+      39,
+      59
+    ],
+    "roi": [
+      387,
+      399,
+      444,
+      476
+    ],
+    "mask_file": "masks/tune_035_person.png",
+    "mask_sha256": "fa9335908ce1985634eca859d86bb61085366bd6f884bbf012f3a88906ffcad3",
+    "mask_shape": [
+      41,
+      21
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7473015873015874,
+    "outside_fraction": 0.007588532883642495,
+    "box_coverage": [
+      0.9333333333333333,
+      0.9047619047619048
+    ],
+    "id": "tune_035",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_003/4aab9181-8e608a41.jpg",
+    "source_image_sha256": "b14e75e1817db82409e7fdcabc42ccc2da393fdc09cfd1276fb230116be8fec8",
+    "source_box": [
+      180.698332,
+      252.341057,
+      255.939988,
+      293.800745
+    ],
+    "prompt": [
+      34,
+      34,
+      109,
+      76
+    ],
+    "roi": [
+      147,
+      218,
+      290,
+      328
+    ],
+    "mask_file": "masks/tune_035_car.png",
+    "mask_sha256": "34fea5de5ba6266042e07e032d9eef05eb80f67d530bbca313a8a52089551655",
+    "mask_shape": [
+      42,
+      75
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8706896551724138,
+    "outside_fraction": 0.08762420957542909,
+    "box_coverage": [
+      1.0,
+      0.95
+    ],
+    "id": "tune_036",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_003/4ce66f8e-87927bcf.jpg",
+    "source_image_sha256": "cdc0ec4dc7061576b4033ab175e90e74507c0a98cf38ab542704c18899d0c6ad",
+    "source_box": [
+      850.499414,
+      317.249783,
+      879.186896,
+      396.562228
+    ],
+    "prompt": [
+      36,
+      36,
+      65,
+      116
+    ],
+    "roi": [
+      814,
+      281,
+      915,
+      433
+    ],
+    "mask_file": "masks/tune_036_person.png",
+    "mask_sha256": "5bf8e582c27160aea5eb084df02462a0e5117da9f6238fe0532388e081573904",
+    "mask_shape": [
+      80,
+      29
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7161999397771756,
+    "outside_fraction": 0.013070539419087137,
+    "box_coverage": [
+      0.9390243902439024,
+      0.8888888888888888
+    ],
+    "id": "tune_036",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_003/45424054-924f2cc6.jpg",
+    "source_image_sha256": "236ff4d67284f97bc601dca40584b53ecb81b2add10af181893444bc1e033d7f",
+    "source_box": [
+      595.489295,
+      343.762164,
+      676.619248,
+      424.892117
+    ],
+    "prompt": [
+      37,
+      37,
+      119,
+      118
+    ],
+    "roi": [
+      558,
+      307,
+      714,
+      462
+    ],
+    "mask_file": "masks/tune_036_car.png",
+    "mask_sha256": "7af67d66e856dfa13df4a238f0fbf7093e2906ae2eb6fe1fa7ff14b673fe7574",
+    "mask_shape": [
+      81,
+      82
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7123018042646255,
+    "outside_fraction": 0.008674478770354589,
+    "box_coverage": [
+      1.0,
+      0.896774193548387
+    ],
+    "id": "tune_037",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_005/74723732-9d9d21e8.jpg",
+    "source_image_sha256": "3d68ed445d3db882c819d82df527401f6a6eed472ac7728753b800d36966639c",
+    "source_box": [
+      1194.74918,
+      227.812343,
+      1253.811639,
+      383.062236
+    ],
+    "prompt": [
+      70,
+      70,
+      129,
+      225
+    ],
+    "roi": [
+      1125,
+      158,
+      1280,
+      453
+    ],
+    "mask_file": "masks/tune_037_person.png",
+    "mask_sha256": "4e6dd4ace11dd633d1a34c81a974d8c74d380418b9aec080299f059590f01e5e",
+    "mask_shape": [
+      155,
+      59
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7080988500122339,
+    "outside_fraction": 0.0013802622498274672,
+    "box_coverage": [
+      0.9850746268656716,
+      0.9672131147540983
+    ],
+    "id": "tune_037",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_003/449f1d66-b3740de2.jpg",
+    "source_image_sha256": "a32a44fa7fd79f80286af524565535787a89b758a38c550fe776e4724bca5bdc",
+    "source_box": [
+      523.620505,
+      366.995017,
+      591.184442,
+      428.416776
+    ],
+    "prompt": [
+      30,
+      30,
+      97,
+      91
+    ],
+    "roi": [
+      494,
+      337,
+      621,
+      458
+    ],
+    "mask_file": "masks/tune_037_car.png",
+    "mask_sha256": "aa8fa205babc66419ad827983509c749d856e52cb620ed0a9caf92fa44a9acd6",
+    "mask_shape": [
+      61,
+      67
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.47165532879818595,
+    "outside_fraction": 0.007159904534606206,
+    "box_coverage": [
+      0.8571428571428571,
+      0.7857142857142857
+    ],
+    "id": "tune_038",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_005/642dcb62-96c3a754.jpg",
+    "source_image_sha256": "ee546f664f6d840447ce170195e99841f5b01cf31787472e780cc8171f214193",
+    "source_box": [
+      577.356629,
+      197.774859,
+      597.606615,
+      239.962331
+    ],
+    "prompt": [
+      19,
+      19,
+      40,
+      61
+    ],
+    "roi": [
+      558,
+      179,
+      617,
+      259
+    ],
+    "mask_file": "masks/tune_038_person.png",
+    "mask_sha256": "c318a6dd418a3e6656f6c872adbeec59468e8874b521fe9d618d2991e56bd258",
+    "mask_shape": [
+      42,
+      21
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8029383583519643,
+    "outside_fraction": 0.0021169621593014024,
+    "box_coverage": [
+      0.9801980198019802,
+      1.0
+    ],
+    "id": "tune_038",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/5b11bd40-ebe9fc9d.jpg",
+    "source_image_sha256": "6d84623a566c4f1c610f759118e437783668c8b9863a575f18dc1d509ac550a2",
+    "source_box": [
+      507.23321,
+      386.403972,
+      607.578427,
+      479.26074
+    ],
+    "prompt": [
+      45,
+      45,
+      146,
+      138
+    ],
+    "roi": [
+      462,
+      341,
+      653,
+      524
+    ],
+    "mask_file": "masks/tune_038_car.png",
+    "mask_sha256": "9122b7076fbb768ef0a4f094ae73c55cbd419c5eaee72741b710b7d99af3b63b",
+    "mask_shape": [
+      93,
+      101
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8435409161091096,
+    "outside_fraction": 0.05587557603686636,
+    "box_coverage": [
+      1.0,
+      0.9402985074626866
+    ],
+    "id": "tune_039",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_004/58cf4493-c4214e98.jpg",
+    "source_image_sha256": "998770d51828239037c6f8e7c14c286eb755b24d5ab16d65b64ed3550d7f33f3",
+    "source_box": [
+      1184.138301,
+      240.637335,
+      1212.902793,
+      308.019779
+    ],
+    "prompt": [
+      30,
+      30,
+      59,
+      97
+    ],
+    "roi": [
+      1154,
+      211,
+      1243,
+      338
+    ],
+    "mask_file": "masks/tune_039_person.png",
+    "mask_sha256": "dae28d0e54dd890ef145443586c50ef5c0fd86f3bcc08ced22a17863db2a06d8",
+    "mask_shape": [
+      67,
+      29
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7593240093240093,
+    "outside_fraction": 0.021036814425244178,
+    "box_coverage": [
+      1.0,
+      0.9090909090909091
+    ],
+    "id": "tune_039",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_006/77acd586-725815a3.jpg",
+    "source_image_sha256": "198c39bef6321b6b491d7c2bed177c5cf851e9e7ea6b94317ff9320dde5c45e2",
+    "source_box": [
+      359.353164,
+      294.469954,
+      410.51108,
+      326.911559
+    ],
+    "prompt": [
+      23,
+      23,
+      75,
+      56
+    ],
+    "roi": [
+      336,
+      271,
+      434,
+      350
+    ],
+    "mask_file": "masks/tune_039_car.png",
+    "mask_sha256": "a9d0d597429ba6ba16e6ac2572cc37a375c2f88dd5145cd9bbac27587fd897bc",
+    "mask_shape": [
+      33,
+      52
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.600452196382429,
+    "outside_fraction": 0.026191723415400735,
+    "box_coverage": [
+      0.9166666666666666,
+      0.9534883720930233
+    ],
+    "id": "tune_040",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_003/4ab694a9-dc961b73.jpg",
+    "source_image_sha256": "c0d67a810f37dd4b2b503a8a1ae2f09eff14c4ccef7e60135b797d72b7533e58",
+    "source_box": [
+      158.937671,
+      267.575704,
+      194.76755,
+      353.934902
+    ],
+    "prompt": [
+      39,
+      39,
+      75,
+      125
+    ],
+    "roi": [
+      120,
+      229,
+      234,
+      393
+    ],
+    "mask_file": "masks/tune_040_person.png",
+    "mask_sha256": "325d0c7d1b81b8a8c511d4a72ea09c32749ae73efe9a827457f1230be26e5f52",
+    "mask_shape": [
+      86,
+      36
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6012895486579697,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9959514170040485,
+      0.8611111111111112
+    ],
+    "id": "tune_040",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_003/475048b2-d69b02dc.jpg",
+    "source_image_sha256": "c85f4123e18455cee344d5a3f70bf89f66a11f2a25e6b95f3663495d17ea4ab5",
+    "source_box": [
+      976.489202,
+      353.380544,
+      1222.549785,
+      461.10856
+    ],
+    "prompt": [
+      111,
+      111,
+      358,
+      219
+    ],
+    "roi": [
+      865,
+      242,
+      1280,
+      572
+    ],
+    "mask_file": "masks/tune_040_car.png",
+    "mask_sha256": "9858146ef428228f5a896ec7e19338faa91c08d1ea89771159a6193e942007c8",
+    "mask_shape": [
+      108,
+      247
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5316373124592303,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.7619047619047619,
+      0.958904109589041
+    ],
+    "id": "tune_041",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_005/676383ed-2e2aef94.jpg",
+    "source_image_sha256": "b3970b8ffc35ab42374ad33b8c985d3aa97a53e64d114f720e3e0aca91026012",
+    "source_box": [
+      1011.445582,
+      349.027611,
+      1031.848598,
+      421.66235
+    ],
+    "prompt": [
+      33,
+      33,
+      54,
+      106
+    ],
+    "roi": [
+      978,
+      316,
+      1065,
+      455
+    ],
+    "mask_file": "masks/tune_041_person.png",
+    "mask_sha256": "7938de99cb67f20555f274e73eea27b3f380a22f1bf5cc231a7d6d39e8104cb6",
+    "mask_shape": [
+      73,
+      21
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7092907092907093,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9230769230769231,
+      0.9090909090909091
+    ],
+    "id": "tune_041",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_005/6e6ef4b9-750550da.jpg",
+    "source_image_sha256": "dbc0885b3851dcbe7b4ec2dea2884e7ab1173049f1e783b91eac46e0624c3304",
+    "source_box": [
+      525.065146,
+      330.03339,
+      615.565756,
+      395.852016
+    ],
+    "prompt": [
+      41,
+      41,
+      132,
+      107
+    ],
+    "roi": [
+      484,
+      289,
+      657,
+      437
+    ],
+    "mask_file": "masks/tune_041_car.png",
+    "mask_sha256": "79ddeb4e70a8b2b16657eedaca16040c31127373f000a3a1f9661c723b68bef1",
+    "mask_shape": [
+      66,
+      91
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.34462025316455697,
+    "outside_fraction": 0.01358695652173913,
+    "box_coverage": [
+      0.9,
+      0.9113924050632911
+    ],
+    "id": "tune_042",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_003/4c753273-33ed2c89.jpg",
+    "source_image_sha256": "53aec8e3dc13934e93af34d83d754b3c02488155528faef0a029e56c9625f46a",
+    "source_box": [
+      843.411433,
+      94.619219,
+      882.546999,
+      174.487725
+    ],
+    "prompt": [
+      36,
+      36,
+      76,
+      115
+    ],
+    "roi": [
+      807,
+      59,
+      919,
+      210
+    ],
+    "mask_file": "masks/tune_042_person.png",
+    "mask_sha256": "8f4ad30d9720e6632bf1a6dfe2fe184f7bfb65a6406ea70ff6b766b188888d4d",
+    "mask_shape": [
+      79,
+      40
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7119021134593994,
+    "outside_fraction": 0.012345679012345678,
+    "box_coverage": [
+      0.967741935483871,
+      0.9310344827586207
+    ],
+    "id": "tune_042",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_003/4b4508a4-ea54e41c.jpg",
+    "source_image_sha256": "086dc4b483de61458c18a7e674e54b4defad14b9d0c28152a34d4062ce7d1b3f",
+    "source_box": [
+      533.683498,
+      291.967063,
+      564.860885,
+      321.310486
+    ],
+    "prompt": [
+      14,
+      14,
+      45,
+      43
+    ],
+    "roi": [
+      520,
+      278,
+      579,
+      335
+    ],
+    "mask_file": "masks/tune_042_car.png",
+    "mask_sha256": "7a22fa41cae04508f025503cacf82fdad19e7a01473b834507b4aa974e9dfe87",
+    "mask_shape": [
+      29,
+      31
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.49274988722046786,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.8898305084745762,
+      0.9467680608365019
+    ],
+    "id": "tune_043",
+    "klass": "person",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_005/6b7feb1a-baf7d8be.jpg",
+    "source_image_sha256": "b0f3e78f6a8679376a46f85a22681676d2ca621f4e5c85ac0deb1e9a313f6221",
+    "source_box": [
+      1144.96401,
+      237.05444,
+      1263.107651,
+      500.19255
+    ],
+    "prompt": [
+      118,
+      118,
+      236,
+      381
+    ],
+    "roi": [
+      1027,
+      119,
+      1280,
+      618
+    ],
+    "mask_file": "masks/tune_043_person.png",
+    "mask_sha256": "6610c08243217d36279e02648936a0fa6f199fe48c9fe40bd570832bc24e5d2b",
+    "mask_shape": [
+      263,
+      118
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.7180306905370843,
+    "outside_fraction": 0.0,
+    "box_coverage": [
+      0.9347826086956522,
+      0.9117647058823529
+    ],
+    "id": "tune_043",
+    "klass": "car",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_005/6c0cc8ca-7d32f463.jpg",
+    "source_image_sha256": "ea72f162ce0155cb37191e0a7c371ce8a5e2da35799be2e90703762b6dd2180a",
+    "source_box": [
+      680.294058,
+      368.212242,
+      725.856527,
+      401.962219
+    ],
+    "prompt": [
+      21,
+      21,
+      67,
+      55
+    ],
+    "roi": [
+      659,
+      347,
+      747,
+      423
+    ],
+    "mask_file": "masks/tune_043_car.png",
+    "mask_sha256": "b525138d4a115acf2b74a2c50c20520f1ad2c43ac4505e33b4199e3848af60e1",
+    "mask_shape": [
+      34,
+      46
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.5394308943089431,
+    "outside_fraction": 0.0002690631222084701,
+    "box_coverage": [
+      0.9024390243902439,
+      0.975
+    ],
+    "id": "tune_044",
+    "klass": "person",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_006/80221153-57911f35.jpg",
+    "source_image_sha256": "e03574596940a9e2644460be86304046258026b99453d543de76d159b6381e65",
+    "source_box": [
+      1121.208012,
+      262.095718,
+      1244.018577,
+      542.163713
+    ],
+    "prompt": [
+      126,
+      126,
+      249,
+      406
+    ],
+    "roi": [
+      995,
+      136,
+      1280,
+      668
+    ],
+    "mask_file": "masks/tune_044_person.png",
+    "mask_sha256": "d52e77fe9291b7da630cbe70a219dffe735c67104aa71d0e616c76e2e4f0eea5",
+    "mask_shape": [
+      280,
+      123
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.6867588932806324,
+    "outside_fraction": 0.0014367816091954023,
+    "box_coverage": [
+      0.9239130434782609,
+      0.9454545454545454
+    ],
+    "id": "tune_044",
+    "klass": "car",
+    "size_group": "small",
+    "source_image": "data/images_100k/100k/train/shard_004/5d2a3732-785476ed.jpg",
+    "source_image_sha256": "6befa7a50041bc412083ab48a21e19d16f1ccb9f237ec33b87897b092f7c86a1",
+    "source_box": [
+      727.133203,
+      476.601833,
+      818.539822,
+      531.960771
+    ],
+    "prompt": [
+      41,
+      41,
+      133,
+      96
+    ],
+    "roi": [
+      686,
+      436,
+      860,
+      573
+    ],
+    "mask_file": "masks/tune_044_car.png",
+    "mask_sha256": "215cc238426d312b281cd24f1f34decaae397efd0d9a84e9bae251f652ec5f2c",
+    "mask_shape": [
+      55,
+      92
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.49453125,
+    "outside_fraction": 0.002364066193853428,
+    "box_coverage": [
+      0.84375,
+      0.925
+    ],
+    "id": "tune_045",
+    "klass": "person",
+    "size_group": "large",
+    "source_image": "data/images_100k/100k/train/shard_005/6816340c-b7b87824.jpg",
+    "source_image_sha256": "8d660f2861c19605639e93e86fa134defcd3fd5af55f9056348a26c36b235a03",
+    "source_box": [
+      841.235232,
+      419.918321,
+      872.702881,
+      500.335652
+    ],
+    "prompt": [
+      36,
+      36,
+      68,
+      116
+    ],
+    "roi": [
+      805,
+      384,
+      909,
+      536
+    ],
+    "mask_file": "masks/tune_045_person.png",
+    "mask_sha256": "1566da393f6b2d2eb307342c7f90b6a4cd612a8b701dd2643947b50c469cb690",
+    "mask_shape": [
+      80,
+      32
+    ]
+  },
+  {
+    "status": "MASK_REVIEW_REQUIRED",
+    "flags": [],
+    "candidates": 1,
+    "foreground_fraction": 0.8488750432675667,
+    "outside_fraction": 0.023181709551501634,
+    "box_coverage": [
+      1.0,
+      0.9719626168224299
+    ],
+    "id": "tune_045",
+    "klass": "car",
+    "size_group": "medium",
+    "source_image": "data/images_100k/100k/train/shard_004/5ef6af6d-10c86523.jpg",
+    "source_image_sha256": "221f0d2601184af862501ab5120f23e79b97a3a6df7ff2c38c8f1fd5130ec276",
+    "source_box": [
+      1002.968538,
+      431.334666,
+      1137.760623,
+      537.670643
+    ],
+    "prompt": [
+      61,
+      61,
+      196,
+      168
+    ],
+    "roi": [
+      942,
+      370,
+      1199,
+      599
+    ],
+    "mask_file": "masks/tune_045_car.png",
+    "mask_sha256": "118e6b970a0a8e512bac20f6fda6914c83c75e3b90d65be75606d10a0f459293",
+    "mask_shape": [
+      107,
+      135
+    ]
+  }
+]

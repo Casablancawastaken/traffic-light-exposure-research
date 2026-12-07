@@ -1,0 +1,25 @@
+pipeline,class,size,tp,fp,fn,correct_color,color_errors,precision,recall,color_error_denominator,color_error_rate
+uncapped,person,small,6,5,9,0,0,0.5454545454545454,0.4,0,
+uncapped,person,medium,7,7,8,0,0,0.5,0.4666666666666667,0,
+uncapped,person,large,6,1,9,0,0,0.8571428571428571,0.4,0,
+uncapped,person,all,19,13,26,0,0,0.59375,0.4222222222222222,0,
+uncapped,car,small,10,7,5,0,0,0.5882352941176471,0.6666666666666666,0,
+uncapped,car,medium,11,12,4,0,0,0.4782608695652174,0.7333333333333333,0,
+uncapped,car,large,7,0,8,0,0,1.0,0.4666666666666667,0,
+uncapped,car,all,28,19,17,0,0,0.5957446808510638,0.6222222222222222,0,
+uncapped,traffic light,small,15,7,0,15,0,0.6818181818181818,1.0,15,0.0
+uncapped,traffic light,medium,15,0,0,15,0,1.0,1.0,15,0.0
+uncapped,traffic light,large,15,0,0,15,0,1.0,1.0,15,0.0
+uncapped,traffic light,all,45,7,0,45,0,0.8653846153846154,1.0,45,0.0
+top3_per_class,person,small,6,4,9,0,0,0.6,0.4,0,
+top3_per_class,person,medium,7,7,8,0,0,0.5,0.4666666666666667,0,
+top3_per_class,person,large,6,1,9,0,0,0.8571428571428571,0.4,0,
+top3_per_class,person,all,19,12,26,0,0,0.6129032258064516,0.4222222222222222,0,
+top3_per_class,car,small,10,7,5,0,0,0.5882352941176471,0.6666666666666666,0,
+top3_per_class,car,medium,11,7,4,0,0,0.6111111111111112,0.7333333333333333,0,
+top3_per_class,car,large,7,0,8,0,0,1.0,0.4666666666666667,0,
+top3_per_class,car,all,28,14,17,0,0,0.6666666666666666,0.6222222222222222,0,
+top3_per_class,traffic light,small,15,7,0,15,0,0.6818181818181818,1.0,15,0.0
+top3_per_class,traffic light,medium,15,0,0,15,0,1.0,1.0,15,0.0
+top3_per_class,traffic light,large,15,0,0,15,0,1.0,1.0,15,0.0
+top3_per_class,traffic light,all,45,7,0,45,0,0.8653846153846154,1.0,45,0.0

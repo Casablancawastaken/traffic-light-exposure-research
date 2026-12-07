@@ -1,0 +1,2165 @@
+{
+  "scope": "TUNING_ONLY; distinct source video prefixes; previous pilot excluded; selected by labels not detector output",
+  "revision": "8815413186fa94069e0ea8a384453476d576dda8",
+  "repo": "dronefreak/BDD100K",
+  "scenes": [
+    {
+      "id": "tune_001",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_003/3c3f3365-448036bc.jpg",
+          "label": "data/labels/100k/train/shard_003/3c3f3365-448036bc.json",
+          "box": null,
+          "image_sha256": "c9654155d6face696f88c5be6c98e24ccc47a2170f61c74d8592826968cf98d0",
+          "label_sha256": "e43c561d15f93be0bfff5fe1c1b825dc0f936b00dc38b0a94f888678ad74456b",
+          "video_id": "3c3f3365"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_003/3e4a8c82-51a1b1ea.jpg",
+          "label": "data/labels/100k/train/shard_003/3e4a8c82-51a1b1ea.json",
+          "box": [
+            1011.928529,
+            268.267119,
+            1051.856658,
+            359.353164
+          ],
+          "image_sha256": "84440cca04ae788ec713abc225419dd85ca3e5df09dc2a1c6e061f70837ab746",
+          "label_sha256": "be2088cf5a333d853edb1b97e23649688783b74e29addf52c7b36cad79dc105a",
+          "video_id": "3e4a8c82"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/3b990653-aa892ccb.jpg",
+          "label": "data/labels/100k/train/shard_003/3b990653-aa892ccb.json",
+          "box": [
+            675.231563,
+            356.399749,
+            756.231507,
+            420.524705
+          ],
+          "image_sha256": "910e2c6f7edaf7f8b4cafbf9a2e6777cb7ed4dc41d26ca12a82357a1d4b055cd",
+          "label_sha256": "3318dd18f84ddd2c2ecaff0fa13bfed56a0a9cf77f2858c57ee48674246f99f5",
+          "video_id": "3b990653"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "small",
+        "traffic light": "small"
+      },
+      "color": "red",
+      "phase_offset": 0.730603266434836
+    },
+    {
+      "id": "tune_002",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_003/4230553d-d5a0ab9d.jpg",
+          "label": "data/labels/100k/train/shard_003/4230553d-d5a0ab9d.json",
+          "box": null,
+          "image_sha256": "36cb35af1679c43e6ac78241d81135d789c2b77772246d1b79e8f5aef04661fb",
+          "label_sha256": "7f6a4c51ce610e6f225a423562a649d6dd020f862c642c32ab04d56474e02c04",
+          "video_id": "4230553d"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_003/437d2a2c-18e51ee9.jpg",
+          "label": "data/labels/100k/train/shard_003/437d2a2c-18e51ee9.json",
+          "box": [
+            785.017883,
+            221.257896,
+            804.202094,
+            283.926316
+          ],
+          "image_sha256": "d0ddc5c4c4ea6f21718d1ef1efba6bf710f63be2b1834a5bd7f8a0268430f633",
+          "label_sha256": "bf492a2b7c0ffec8e6b0c86c9cc590a82fdc1e29c0bfa3ec8ccd0225b8211d59",
+          "video_id": "437d2a2c"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/3c162fba-0ec297f9.jpg",
+          "label": "data/labels/100k/train/shard_003/3c162fba-0ec297f9.json",
+          "box": [
+            634.499778,
+            420.749849,
+            720.899748,
+            478.799828
+          ],
+          "image_sha256": "b8abb2b41f2f69bdd14d40997ece557e887cd6fae1a494ceeeb5b89745a9da63",
+          "label_sha256": "f39606fa88f63ef638ae00f21f70127c909142b9b0e29de6395a8fbfad516631",
+          "video_id": "3c162fba"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "medium",
+        "traffic light": "medium"
+      },
+      "color": "red",
+      "phase_offset": 0.007834668104850895
+    },
+    {
+      "id": "tune_003",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_003/477f60cc-fbe900ba.jpg",
+          "label": "data/labels/100k/train/shard_003/477f60cc-fbe900ba.json",
+          "box": null,
+          "image_sha256": "87a04f4d63a6c34d732940a53b4765175b167d8c1dcb6a7eec7c6fbcefd81152",
+          "label_sha256": "dd2f5a8a7bfeb9d39b0bf781312c571c90db08f9492be6c284c60977d38e47e2",
+          "video_id": "477f60cc"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_003/4557fd2f-16cdb52c.jpg",
+          "label": "data/labels/100k/train/shard_003/4557fd2f-16cdb52c.json",
+          "box": [
+            405.170513,
+            416.936844,
+            425.633671,
+            457.86316
+          ],
+          "image_sha256": "1bba129b18fa05f65ecb2ed62adeae640a9724f8609d6518226ef3a975544bf1",
+          "label_sha256": "3b5c502a727441e149635ea8b0a97b3ef42962961b33e6fa665472962fbcf1d0",
+          "video_id": "4557fd2f"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/3d7caf85-a91f8e38.jpg",
+          "label": "data/labels/100k/train/shard_003/3d7caf85-a91f8e38.json",
+          "box": [
+            546.516272,
+            291.974446,
+            583.948892,
+            323.168298
+          ],
+          "image_sha256": "08738c2940643c7129428ae684d4bffdbecf88a19d79bd18b89cdc68408f4c5e",
+          "label_sha256": "ac6ca4b4ea2764864f21401e34d8af5cb87e2d1d00ec22ac69fd383777d8dc2a",
+          "video_id": "3d7caf85"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "large",
+        "traffic light": "large"
+      },
+      "color": "red",
+      "phase_offset": 0.08283943834984364
+    },
+    {
+      "id": "tune_004",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_004/56188d0a-7591cee9.jpg",
+          "label": "data/labels/100k/train/shard_004/56188d0a-7591cee9.json",
+          "box": null,
+          "image_sha256": "ec717ce7cf82c3e551a6c2438b385e3fe7b1ae32ffb4120bd44bcda5ce519b3b",
+          "label_sha256": "d3c6882193c963e6121c30cb76c7821b680209018c1643c484c4ab8f3233a44f",
+          "video_id": "56188d0a"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_003/4a04af8f-d6c6e945.jpg",
+          "label": "data/labels/100k/train/shard_003/4a04af8f-d6c6e945.json",
+          "box": [
+            994.168842,
+            305.774785,
+            1038.043812,
+            378.337235
+          ],
+          "image_sha256": "15e1836d722a5e9c619f3aedb0368eda0211a51671b7ed186b0da8972b359131",
+          "label_sha256": "03e277321592800b34058575bd9eb9c3d6711df2cb54450fa0277111ebf758df",
+          "video_id": "4a04af8f"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/449f1d66-b3740de2.jpg",
+          "label": "data/labels/100k/train/shard_003/449f1d66-b3740de2.json",
+          "box": [
+            523.620505,
+            366.995017,
+            591.184442,
+            428.416776
+          ],
+          "image_sha256": "a32a44fa7fd79f80286af524565535787a89b758a38c550fe776e4724bca5bdc",
+          "label_sha256": "97501bbc4bcc739b3cbe74e23e2a12d78fa0cbf72a649376942943ee837ab3fa",
+          "video_id": "449f1d66"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "medium",
+        "traffic light": "small"
+      },
+      "color": "yellow",
+      "phase_offset": 0.76992949971846
+    },
+    {
+      "id": "tune_005",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_004/5bad77f9-d700d248.jpg",
+          "label": "data/labels/100k/train/shard_004/5bad77f9-d700d248.json",
+          "box": null,
+          "image_sha256": "71d0bb724ff5e3fcb26d00ab8887382f8dd40545632efa2e0a0069c65ed14866",
+          "label_sha256": "b394bb42f8ab0b34e7cf5bac06712ff7d4be8f1324201a740c0d54a52497a4ab",
+          "video_id": "5bad77f9"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_003/4ab694a9-dc961b73.jpg",
+          "label": "data/labels/100k/train/shard_003/4ab694a9-dc961b73.json",
+          "box": [
+            158.937671,
+            267.575704,
+            194.76755,
+            353.934902
+          ],
+          "image_sha256": "c0d67a810f37dd4b2b503a8a1ae2f09eff14c4ccef7e60135b797d72b7533e58",
+          "label_sha256": "721c13b87b1134a0191f3ae81392828dba9029b0228452b365a54c158b25f689",
+          "video_id": "4ab694a9"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/45424054-924f2cc6.jpg",
+          "label": "data/labels/100k/train/shard_003/45424054-924f2cc6.json",
+          "box": [
+            595.489295,
+            343.762164,
+            676.619248,
+            424.892117
+          ],
+          "image_sha256": "236ff4d67284f97bc601dca40584b53ecb81b2add10af181893444bc1e033d7f",
+          "label_sha256": "f2d11b151693aeec9d16a677779bc8de3e274262bae0a7f912f4ba44c55480ea",
+          "video_id": "45424054"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "large",
+        "traffic light": "medium"
+      },
+      "color": "yellow",
+      "phase_offset": 0.10010407858096948
+    },
+    {
+      "id": "tune_006",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_004/5d7fd231-3c31c84d.jpg",
+          "label": "data/labels/100k/train/shard_004/5d7fd231-3c31c84d.json",
+          "box": null,
+          "image_sha256": "b46b6c335992edd6f389f0bb5dff719e02f743a4ab17f60bee88c873a30cb81c",
+          "label_sha256": "65cc2f43fca2d5be6bdb269f49dd194e3b0ea451306eeac5f95bd20f67230df2",
+          "video_id": "5d7fd231"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_003/4c753273-33ed2c89.jpg",
+          "label": "data/labels/100k/train/shard_003/4c753273-33ed2c89.json",
+          "box": [
+            843.411433,
+            94.619219,
+            882.546999,
+            174.487725
+          ],
+          "image_sha256": "53aec8e3dc13934e93af34d83d754b3c02488155528faef0a029e56c9625f46a",
+          "label_sha256": "47e0dfc5b18c635f0c997dd47c6f45e6994b9e7475dd52c62742717a0f3b24d5",
+          "video_id": "4c753273"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/4611ad11-2b5ea5e2.jpg",
+          "label": "data/labels/100k/train/shard_003/4611ad11-2b5ea5e2.json",
+          "box": [
+            202.195947,
+            355.222505,
+            323.503923,
+            421.250899
+          ],
+          "image_sha256": "bb48b4fb9729211b5f6c1025e205ef401bb2d21b17f0e044e87617b7e1b1d67b",
+          "label_sha256": "9849e246d099e6351dc5f150ff526ffcbbab3dfae56592ad1f602442daf9a3c3",
+          "video_id": "4611ad11"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "small",
+        "traffic light": "large"
+      },
+      "color": "yellow",
+      "phase_offset": 0.5279545250081575
+    },
+    {
+      "id": "tune_007",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_004/5f9187fb-93cacfd7.jpg",
+          "label": "data/labels/100k/train/shard_004/5f9187fb-93cacfd7.json",
+          "box": null,
+          "image_sha256": "2341e6841ef48b3488c8598368ad14505cf257b0b1a9f6fd8b7b882094ca5b4a",
+          "label_sha256": "507a454ba07aff8148b838af23f88e0d18c85c4f8bef57244ff7d513c90936f8",
+          "video_id": "5f9187fb"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_003/4ce66f8e-87927bcf.jpg",
+          "label": "data/labels/100k/train/shard_003/4ce66f8e-87927bcf.json",
+          "box": [
+            850.499414,
+            317.249783,
+            879.186896,
+            396.562228
+          ],
+          "image_sha256": "cdc0ec4dc7061576b4033ab175e90e74507c0a98cf38ab542704c18899d0c6ad",
+          "label_sha256": "3289733082c9e50649a18622e26ded814cd7d1fa92a7de7a51df9e430dc3aa8e",
+          "video_id": "4ce66f8e"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/46a25544-d3e416b7.jpg",
+          "label": "data/labels/100k/train/shard_003/46a25544-d3e416b7.json",
+          "box": [
+            121.244195,
+            345.315792,
+            287.507353,
+            428.447371
+          ],
+          "image_sha256": "aeb2f49462883bb603558b59ea8984f48f5150dc60de7a9eb2e9ac9f3d563839",
+          "label_sha256": "9f1efd342b5f84327854e9bded62920791c10586ecb24ed00e2d78ab7c8c788c",
+          "video_id": "46a25544"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "large",
+        "traffic light": "small"
+      },
+      "color": "green",
+      "phase_offset": 0.5602611914553314
+    },
+    {
+      "id": "tune_008",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/713a5718-6f53394d.jpg",
+          "label": "data/labels/100k/train/shard_005/713a5718-6f53394d.json",
+          "box": null,
+          "image_sha256": "7278498d338e4cf5fa8c97ae5a5c835b529e35a9b3fe366d32e7d66b0747cdc0",
+          "label_sha256": "45dd994a3fea3c850d07e742a8aa9e81098ac2406262a6cf000dc5a141cbe4f2",
+          "video_id": "713a5718"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_003/4e406457-a1774287.jpg",
+          "label": "data/labels/100k/train/shard_003/4e406457-a1774287.json",
+          "box": [
+            915.851467,
+            361.848672,
+            957.027351,
+            451.686963
+          ],
+          "image_sha256": "2352091899de86409bc7177621f3213b9901272a7e27d32bf35faf67ce36578e",
+          "label_sha256": "bcc76ec6e33388c9d54a1a4aab757926d59ddf57bc115620e200b09a0f92c386",
+          "video_id": "4e406457"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/475048b2-d69b02dc.jpg",
+          "label": "data/labels/100k/train/shard_003/475048b2-d69b02dc.json",
+          "box": [
+            976.489202,
+            353.380544,
+            1222.549785,
+            461.10856
+          ],
+          "image_sha256": "c85f4123e18455cee344d5a3f70bf89f66a11f2a25e6b95f3663495d17ea4ab5",
+          "label_sha256": "8a9e30b85bfe45042d01a90c4e903984f79ccb14bec3229621ac8e46f8e26493",
+          "video_id": "475048b2"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "small",
+        "traffic light": "medium"
+      },
+      "color": "green",
+      "phase_offset": 0.3720642341367033
+    },
+    {
+      "id": "tune_009",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/7141ba57-55be22f3.jpg",
+          "label": "data/labels/100k/train/shard_005/7141ba57-55be22f3.json",
+          "box": null,
+          "image_sha256": "4e75862e42036f1363bf36e36ef672b7a33f1451a32e32c2939284604cca37dd",
+          "label_sha256": "6e0f880ad136dc01349f8dd91cc73cb3700054ceedb33c410699ee59ff82237c",
+          "video_id": "7141ba57"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/50190c98-822e081e.jpg",
+          "label": "data/labels/100k/train/shard_004/50190c98-822e081e.json",
+          "box": [
+            933.408349,
+            124.103547,
+            1025.979758,
+            305.279018
+          ],
+          "image_sha256": "81d1b1e2542767d4dd874b5cd980146cbc050b39a6f99e043f4103a50720133f",
+          "label_sha256": "d4005d22ab5a2aa6ffcc87895fd11f3aeed0489dde3b7ce966bfc25e4d890602",
+          "video_id": "50190c98"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/4835ad8b-2502615d.jpg",
+          "label": "data/labels/100k/train/shard_003/4835ad8b-2502615d.json",
+          "box": [
+            321.519674,
+            257.602648,
+            369.445749,
+            281.565684
+          ],
+          "image_sha256": "0478eec1a810546ff545fb42762fb9e2b22cb56a4ff62aedabc8132c01adae21",
+          "label_sha256": "6f54b5fab9b6bd7a5eaa9604dd234d50891247702cdf2e564b3dabc5b90cb393",
+          "video_id": "4835ad8b"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "medium",
+        "traffic light": "large"
+      },
+      "color": "green",
+      "phase_offset": 0.5514329272706325
+    },
+    {
+      "id": "tune_010",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_006/7bcc430a-816e5b03.jpg",
+          "label": "data/labels/100k/train/shard_006/7bcc430a-816e5b03.json",
+          "box": null,
+          "image_sha256": "80aafcf880292f48c21ca78524b561ae4ce50a5a373c9c4e84ae424320734e92",
+          "label_sha256": "dc546ae85ee0336784cbfb9c6d3059779f80daa19c5816b339a8f83e47229c56",
+          "video_id": "7bcc430a"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/5075163f-fbd375b6.jpg",
+          "label": "data/labels/100k/train/shard_004/5075163f-fbd375b6.json",
+          "box": [
+            1042.431395,
+            345.779436,
+            1068.126257,
+            392.764328
+          ],
+          "image_sha256": "4acf6b57a925046853c941e75fd8f210c91bb1a9c5bc2cfe68c65b66bf97c033",
+          "label_sha256": "094f74ef0a11edc1c7c90070522573fd0ef5e51cddbfcbe63b6befbf3d572ac5",
+          "video_id": "5075163f"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/484279ab-a509d96a.jpg",
+          "label": "data/labels/100k/train/shard_003/484279ab-a509d96a.json",
+          "box": [
+            139.33679,
+            330.715033,
+            226.632129,
+            374.362702
+          ],
+          "image_sha256": "cea1e37adf83d788f595dc21433ec880e83a873489aa624586a15f128ec86cf6",
+          "label_sha256": "9b1c750154a734dc82223650947c2c01398350567824e66725ac5cd6a4200771",
+          "video_id": "484279ab"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "small",
+        "traffic light": "medium"
+      },
+      "color": "red",
+      "phase_offset": 0.335390030446186
+    },
+    {
+      "id": "tune_011",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_006/7da4529f-fda6359b.jpg",
+          "label": "data/labels/100k/train/shard_006/7da4529f-fda6359b.json",
+          "box": null,
+          "image_sha256": "4d5e04757e9bc29e4342cf72f24c8c174c313cc2d888d280efacf5415bfec94b",
+          "label_sha256": "210a0845209b7cdb2a15712af95d19aaa5aa8e6822baa3a16fc18df716a5c896",
+          "video_id": "7da4529f"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/52e22215-43184a32.jpg",
+          "label": "data/labels/100k/train/shard_004/52e22215-43184a32.json",
+          "box": [
+            281.465596,
+            205.897843,
+            303.431693,
+            252.026648
+          ],
+          "image_sha256": "1fbd8d00813c648669bf11c27f19d96cbddda1f6e4e4afb8516067414984431b",
+          "label_sha256": "7e9dc5f90264f0c4a68be405b400856b7a1acb431f41bb3fc2a18459578eddf2",
+          "video_id": "52e22215"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/4855080b-43135872.jpg",
+          "label": "data/labels/100k/train/shard_003/4855080b-43135872.json",
+          "box": [
+            233.279981,
+            317.519974,
+            312.119975,
+            372.599968
+          ],
+          "image_sha256": "64cabea4bcd91c116b5d13ec06b456c824fd34915cf49758e8af7817b0089735",
+          "label_sha256": "221d777757a0eb7583fd3a6b01510830c852722560793dafc4b632f6fffd9f2c",
+          "video_id": "4855080b"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "medium",
+        "traffic light": "large"
+      },
+      "color": "red",
+      "phase_offset": 0.02105262407429409
+    },
+    {
+      "id": "tune_012",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_006/7dccc743-0ab59ff7.jpg",
+          "label": "data/labels/100k/train/shard_006/7dccc743-0ab59ff7.json",
+          "box": null,
+          "image_sha256": "24da156b3d2f9e992307fd4b47beeef389dd94bfb0f7d7bff600e008a876588b",
+          "label_sha256": "342441eb832f9e9958992fc2277afc6f5cfa6e292157538792b90f86ab14f333",
+          "video_id": "7dccc743"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/58cf4493-c4214e98.jpg",
+          "label": "data/labels/100k/train/shard_004/58cf4493-c4214e98.json",
+          "box": [
+            1184.138301,
+            240.637335,
+            1212.902793,
+            308.019779
+          ],
+          "image_sha256": "998770d51828239037c6f8e7c14c286eb755b24d5ab16d65b64ed3550d7f33f3",
+          "label_sha256": "6d2b199385b4d8b32e2a7a2f1164c77c1e08c614fb031f0907aef718682cb7de",
+          "video_id": "58cf4493"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/48d38fc9-22a1e8e0.jpg",
+          "label": "data/labels/100k/train/shard_003/48d38fc9-22a1e8e0.json",
+          "box": [
+            839.738471,
+            220.852466,
+            1276.452387,
+            521.561191
+          ],
+          "image_sha256": "fd10e9bf5f0e0388d439fff390c900d55e864cf766fc09d8500c2342a65a1fce",
+          "label_sha256": "67138403f26d92bc826edfec1893039b132bcb188b078df904d13e6f8b0a981c",
+          "video_id": "48d38fc9"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "large",
+        "traffic light": "small"
+      },
+      "color": "red",
+      "phase_offset": 0.6275940617623501
+    },
+    {
+      "id": "tune_013",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_006/83aadddd-989f3a00.jpg",
+          "label": "data/labels/100k/train/shard_006/83aadddd-989f3a00.json",
+          "box": null,
+          "image_sha256": "d6eafce7a1f8d31d2b4f5935ce79054706942d7f3705fa1e8019116ae2cb32ae",
+          "label_sha256": "8d7cbfc6b413748f8b69b151a1388791548144648afc9df6b5fcd602b194998c",
+          "video_id": "83aadddd"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/594c71c9-9f9d27b8.jpg",
+          "label": "data/labels/100k/train/shard_004/594c71c9-9f9d27b8.json",
+          "box": [
+            1158.402885,
+            325.91495,
+            1221.338188,
+            460.526569
+          ],
+          "image_sha256": "59ff244c64053546d289fb1a974322259f61d18eff9a303f9ba431aa6c760367",
+          "label_sha256": "10b6829499e074b5ab35e7a2a3fe5669c077004ba5d9c6ec26d0729be97beae4",
+          "video_id": "594c71c9"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/49069e94-9e026b41.jpg",
+          "label": "data/labels/100k/train/shard_003/49069e94-9e026b41.json",
+          "box": [
+            501.726088,
+            263.593408,
+            632.0251,
+            401.380871
+          ],
+          "image_sha256": "87c78c307cba7bbb55fa00983c9324a676730282d50ecca9952807cf2cc2b53b",
+          "label_sha256": "0937dac5ce28f0d229d8521b0f89ea73e7e0e9b3082154bec187fd78912a698e",
+          "video_id": "49069e94"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "medium",
+        "traffic light": "medium"
+      },
+      "color": "yellow",
+      "phase_offset": 0.8930002420619952
+    },
+    {
+      "id": "tune_014",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_007/8c9fb6ed-ca5498ec.jpg",
+          "label": "data/labels/100k/train/shard_007/8c9fb6ed-ca5498ec.json",
+          "box": null,
+          "image_sha256": "082d8ff7bc158fab886bb1f102f6be4a04df79ac3e5370686808018bcfd28280",
+          "label_sha256": "5254af731d834eac4c42b3a3d6b8ebc50e4b31fda2fa4472268e931a8bd811e0",
+          "video_id": "8c9fb6ed"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/5af4a8f7-a861623b.jpg",
+          "label": "data/labels/100k/train/shard_004/5af4a8f7-a861623b.json",
+          "box": [
+            130.025378,
+            245.687042,
+            232.906828,
+            460.663202
+          ],
+          "image_sha256": "2b5cd1a4f98a2cd5c9f8eb9495e598d6c8167883881623ffc463a98244be0c33",
+          "label_sha256": "5212f24023bcf4b90699fa23f7d114fa145c8eb996b4da4143f9370fd219ec9c",
+          "video_id": "5af4a8f7"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/49a49546-a82ceffc.jpg",
+          "label": "data/labels/100k/train/shard_003/49a49546-a82ceffc.json",
+          "box": [
+            782.449308,
+            235.250736,
+            929.277093,
+            318.453149
+          ],
+          "image_sha256": "260a55c36c4db8d1df0709d6226490cd410938ec2bf03ce1993ec0914a14fb50",
+          "label_sha256": "bda673150dcce470b2e8a9b9e7030d905b4ed1ff2836634b28d0545f00e6c246",
+          "video_id": "49a49546"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "large",
+        "traffic light": "large"
+      },
+      "color": "yellow",
+      "phase_offset": 0.9713211161794462
+    },
+    {
+      "id": "tune_015",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/738a2bcd-7a6fde0d.jpg",
+          "label": "data/labels/100k/train/shard_005/738a2bcd-7a6fde0d.json",
+          "box": null,
+          "image_sha256": "a3e81340b9c493b722d7c929a38d03d805126837129490796b63659843f0fc58",
+          "label_sha256": "d6d034e0e515a3bdaef71fbb68b8fb50b4d75bcc44b561105e7029d0a90190a6",
+          "video_id": "738a2bcd"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/5b437bb9-438e287a.jpg",
+          "label": "data/labels/100k/train/shard_004/5b437bb9-438e287a.json",
+          "box": [
+            590.88706,
+            346.740642,
+            608.907919,
+            392.919094
+          ],
+          "image_sha256": "e23550bcea715d01d8827069ced258af8009155a2419515335a424965c7e1287",
+          "label_sha256": "204a7f78fb4f0381ad6a639fa97c4f3a91248ee5cc1cba4b2d5df834add718ae",
+          "video_id": "5b437bb9"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/4aab9181-8e608a41.jpg",
+          "label": "data/labels/100k/train/shard_003/4aab9181-8e608a41.json",
+          "box": [
+            180.698332,
+            252.341057,
+            255.939988,
+            293.800745
+          ],
+          "image_sha256": "b14e75e1817db82409e7fdcabc42ccc2da393fdc09cfd1276fb230116be8fec8",
+          "label_sha256": "ff8a6b4f56332d737bd127feacb55e5b96c8995c0c30f90fd056df056a42f866",
+          "video_id": "4aab9181"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "small",
+        "traffic light": "small"
+      },
+      "color": "yellow",
+      "phase_offset": 0.1811583257803434
+    },
+    {
+      "id": "tune_016",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_001/21fd3bf5-282da30a.jpg",
+          "label": "data/labels/100k/train/shard_001/21fd3bf5-282da30a.json",
+          "box": null,
+          "image_sha256": "8a9e8f88b883b86626cf17bdedee7a49b9f3df664a7566f17ae3c5f273f5c051",
+          "label_sha256": "1f725662864c6197f0ccf577fc6ee35bbdc3fee4d0d920df0a7f3cedf4129a0f",
+          "video_id": "21fd3bf5"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/5dc4179b-56fab491.jpg",
+          "label": "data/labels/100k/train/shard_004/5dc4179b-56fab491.json",
+          "box": [
+            1083.075309,
+            316.630389,
+            1111.2815,
+            383.434524
+          ],
+          "image_sha256": "429331b05e1e76444859d027553979d35021cfd921a4583657276c4081784599",
+          "label_sha256": "8b915748810123c386c9916ff9bb629b66d87dadc97b035a2e734237a6a5200c",
+          "video_id": "5dc4179b"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/4b4508a4-ea54e41c.jpg",
+          "label": "data/labels/100k/train/shard_003/4b4508a4-ea54e41c.json",
+          "box": [
+            533.683498,
+            291.967063,
+            564.860885,
+            321.310486
+          ],
+          "image_sha256": "086dc4b483de61458c18a7e674e54b4defad14b9d0c28152a34d4062ce7d1b3f",
+          "label_sha256": "bc7d89636beecf9d76adb092dd62ecfa4e7145cf9718df0bef541585272e4ac7",
+          "video_id": "4b4508a4"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "large",
+        "traffic light": "medium"
+      },
+      "color": "green",
+      "phase_offset": 0.6911136577883291
+    },
+    {
+      "id": "tune_017",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_003/49fe1b44-0b286a20.jpg",
+          "label": "data/labels/100k/train/shard_003/49fe1b44-0b286a20.json",
+          "box": null,
+          "image_sha256": "e9d900ec007c48c3bc07493c7e3e68d8d3cbcf225201d471ab856f9d2f7b0411",
+          "label_sha256": "8c5f062103ac03e1e8b2132a9dcbaec3221eabcce657948b73ca4a78867d9d2c",
+          "video_id": "49fe1b44"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/60bce1e9-6e7965b7.jpg",
+          "label": "data/labels/100k/train/shard_004/60bce1e9-6e7965b7.json",
+          "box": [
+            989.252207,
+            311.641975,
+            1017.149486,
+            434.977316
+          ],
+          "image_sha256": "92bd5a0e7374c37cbf11b47d8f525999d2d1328b5db94f960ff0decf12183d41",
+          "label_sha256": "ea5ad537b18281274cf0b4248d22f3ec7a8a4f717ab94660f1090a74efa7090e",
+          "video_id": "60bce1e9"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_003/4baea2a2-ea7bce5b.jpg",
+          "label": "data/labels/100k/train/shard_003/4baea2a2-ea7bce5b.json",
+          "box": [
+            77.864028,
+            336.149882,
+            253.363966,
+            434.699848
+          ],
+          "image_sha256": "84f576bdd6ef97401503220a2a1303d7aeded66fb05f97ddfab0d60ee3958b39",
+          "label_sha256": "665a1cd6bc6246ec40a0215fbd1f9a339a374685b525c307ff99f13d1ef80326",
+          "video_id": "4baea2a2"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "small",
+        "traffic light": "large"
+      },
+      "color": "green",
+      "phase_offset": 0.3770912631579132
+    },
+    {
+      "id": "tune_018",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_000/08688b9f-1a6e302c.jpg",
+          "label": "data/labels/100k/train/shard_000/08688b9f-1a6e302c.json",
+          "box": null,
+          "image_sha256": "8c308dceb363a0f84a5a5781f7ee5231cd67ac676a5c86155c516fdbc401f7a4",
+          "label_sha256": "cf84f7fd10fb0e1d47cd235b13d3c02559bbc1291e0a03e4171f925d76f43ba7",
+          "video_id": "08688b9f"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/60c3ab38-116ca36d.jpg",
+          "label": "data/labels/100k/train/shard_004/60c3ab38-116ca36d.json",
+          "box": [
+            531.543222,
+            343.132362,
+            551.507287,
+            409.263326
+          ],
+          "image_sha256": "82a9862e8262d6e14fadd9ca33492c84b7798ffaf6957a7415ec556b7bd0c5d9",
+          "label_sha256": "d653bb597c8ffa94084827fa7f4f778d465b8273c92c6ebd74da4a28131be507",
+          "video_id": "60c3ab38"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/500f0f7b-8fadced9.jpg",
+          "label": "data/labels/100k/train/shard_004/500f0f7b-8fadced9.json",
+          "box": [
+            307.367438,
+            362.137253,
+            358.262695,
+            392.512232
+          ],
+          "image_sha256": "376802e327c22579222a0d350b77230d6d81cba56d830d8a335e575409d5c7d6",
+          "label_sha256": "c77e084ff539d57617cf4debb4507a105b53866afb09bad333f87655a17b5fd6",
+          "video_id": "500f0f7b"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "medium",
+        "traffic light": "small"
+      },
+      "color": "green",
+      "phase_offset": 0.008238021040979149
+    },
+    {
+      "id": "tune_019",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/648dc925-e359dbec.jpg",
+          "label": "data/labels/100k/train/shard_005/648dc925-e359dbec.json",
+          "box": null,
+          "image_sha256": "3c1924fa199231b1bd001f38931c9ced93bdd41760fdcb643fcff8baa01aa742",
+          "label_sha256": "bfb840ec7cb746b69f4e8b40517181b82db8e7cb8a49f0037cbb3dec9bef27a6",
+          "video_id": "648dc925"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_004/60ff4adb-a59af992.jpg",
+          "label": "data/labels/100k/train/shard_004/60ff4adb-a59af992.json",
+          "box": [
+            943.001454,
+            321.91992,
+            988.518067,
+            427.635926
+          ],
+          "image_sha256": "0beaff0efbdd80ea693e5e033d9ac6afd539a741f03d36da0ab9b3b603dcb4f0",
+          "label_sha256": "83014086f309127b283f517021b000bd610d8287a1cde96bb4d07f382adf5487",
+          "video_id": "60ff4adb"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/50170d78-22028e52.jpg",
+          "label": "data/labels/100k/train/shard_004/50170d78-22028e52.json",
+          "box": [
+            506.984465,
+            412.974103,
+            617.782396,
+            498.590685
+          ],
+          "image_sha256": "0ab36319b91651960aaf42e184e885a7ddfd84c4a38de11663e21ded73a067da",
+          "label_sha256": "b2a260e1e1ffe966d83da71d5244f25b1af78db1be2ef555cc567735fa4df92a",
+          "video_id": "50170d78"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "small",
+        "traffic light": "large"
+      },
+      "color": "red",
+      "phase_offset": 0.5006558116660683
+    },
+    {
+      "id": "tune_020",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_007/97e83ce4-8d0ce856.jpg",
+          "label": "data/labels/100k/train/shard_007/97e83ce4-8d0ce856.json",
+          "box": null,
+          "image_sha256": "35c2c446e09ac5405248c4060dd632289b5950db1e8a8f2d060f0d5042699341",
+          "label_sha256": "091c6a677a6ad1f785fbf52787cb79c4cd14baa1ffa6c702abecd121e7aed170",
+          "video_id": "97e83ce4"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/6384bf9e-993d4aab.jpg",
+          "label": "data/labels/100k/train/shard_005/6384bf9e-993d4aab.json",
+          "box": [
+            1122.553468,
+            271.631404,
+            1206.245304,
+            447.824745
+          ],
+          "image_sha256": "504ba6296a8ed2376395e3c103f401e354104c98f981e9a4ab52e6d997a6dff9",
+          "label_sha256": "56c778efb255fc5e9feb6bbfefe71d9735285214cbd15e27f896f66872116090",
+          "video_id": "6384bf9e"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/504ddb09-cffcf445.jpg",
+          "label": "data/labels/100k/train/shard_004/504ddb09-cffcf445.json",
+          "box": [
+            320.863942,
+            305.099893,
+            439.663901,
+            376.649868
+          ],
+          "image_sha256": "89538e925a4a15b01cc26f97573566b2dd1c1fe65bb87ca0e3a6f4b82019356f",
+          "label_sha256": "afbe381e65bf5d67f599252c1adfda24094cef310166a0c7a8c0da0342afb02f",
+          "video_id": "504ddb09"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "medium",
+        "traffic light": "small"
+      },
+      "color": "red",
+      "phase_offset": 0.9588752344176339
+    },
+    {
+      "id": "tune_021",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_002/384a1e3b-8afb607a.jpg",
+          "label": "data/labels/100k/train/shard_002/384a1e3b-8afb607a.json",
+          "box": null,
+          "image_sha256": "9ade66b63b7af90e8d649007b8cdb85636113aa0debb383425df9d0d206dc2c3",
+          "label_sha256": "982c951900d572ef02c7aa43c4d545551b818e34a0c551d8259528311c4b6ddf",
+          "video_id": "384a1e3b"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/63a80825-f17a5502.jpg",
+          "label": "data/labels/100k/train/shard_005/63a80825-f17a5502.json",
+          "box": [
+            15.628951,
+            234.693318,
+            73.816695,
+            362.970842
+          ],
+          "image_sha256": "ee8227352d7289ad704a874ce4bfdaf3eb6a0624c103b55c2c6cd8ac3d13d8ae",
+          "label_sha256": "0bf9a9f03396e81cbfc3c66366b8847505fc249b0d9b99f6785ab550e87daf66",
+          "video_id": "63a80825"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/55c38a4c-68102f3d.jpg",
+          "label": "data/labels/100k/train/shard_004/55c38a4c-68102f3d.json",
+          "box": [
+            385.697227,
+            376.612832,
+            424.157689,
+            401.087672
+          ],
+          "image_sha256": "1f76ed49a8f69d78ae7d844450ea9c5ca8864f4b60f193f7b860e991da872ee8",
+          "label_sha256": "d3e75b4ae1d58cc7784b3d37324a7c29ce031de5bf78ec5ec9255013e2546571",
+          "video_id": "55c38a4c"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "large",
+        "traffic light": "medium"
+      },
+      "color": "red",
+      "phase_offset": 0.19621365519217027
+    },
+    {
+      "id": "tune_022",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_002/34bf1a6f-7fac2681.jpg",
+          "label": "data/labels/100k/train/shard_002/34bf1a6f-7fac2681.json",
+          "box": null,
+          "image_sha256": "b21b22c8ae68ef4a9fd0cf94b19e0fb7efbb40b2feb17007c61857a31c3e5d95",
+          "label_sha256": "6d9acebc7f6bff9e32f1298d7c392a74f0b23b13378cd03fac0b97a215e9f668",
+          "video_id": "34bf1a6f"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/642dcb62-96c3a754.jpg",
+          "label": "data/labels/100k/train/shard_005/642dcb62-96c3a754.json",
+          "box": [
+            577.356629,
+            197.774859,
+            597.606615,
+            239.962331
+          ],
+          "image_sha256": "ee546f664f6d840447ce170195e99841f5b01cf31787472e780cc8171f214193",
+          "label_sha256": "5e2657812fd2caaadfaad1b6217014110cef5dfc1704ecaac3250eb181c6a3f4",
+          "video_id": "642dcb62"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/5626cd4f-eede5d4b.jpg",
+          "label": "data/labels/100k/train/shard_004/5626cd4f-eede5d4b.json",
+          "box": [
+            718.178822,
+            372.920249,
+            777.087928,
+            422.864923
+          ],
+          "image_sha256": "fe1ff196f47bab4b46961601f014d9e56dbe51e2ca6b20e3bd42fdce583d3e24",
+          "label_sha256": "c1a37866720c38ea5819d440e83656b31216a6a49f9fb07143f39c8fc04172dc",
+          "video_id": "5626cd4f"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "medium",
+        "traffic light": "large"
+      },
+      "color": "yellow",
+      "phase_offset": 0.5651364125072327
+    },
+    {
+      "id": "tune_023",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_008/9fc137cd-7781b316.jpg",
+          "label": "data/labels/100k/train/shard_008/9fc137cd-7781b316.json",
+          "box": null,
+          "image_sha256": "10182185e08febaa10297a81d612b2544e27f1a5106ead4f14fdebf78dd031d9",
+          "label_sha256": "b1d72f9a8bb6ec1b608dd08a92f0472f80ecae16d07c1c58b4b6d83e78e377cd",
+          "video_id": "9fc137cd"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/676383ed-2e2aef94.jpg",
+          "label": "data/labels/100k/train/shard_005/676383ed-2e2aef94.json",
+          "box": [
+            1011.445582,
+            349.027611,
+            1031.848598,
+            421.66235
+          ],
+          "image_sha256": "b3970b8ffc35ab42374ad33b8c985d3aa97a53e64d114f720e3e0aca91026012",
+          "label_sha256": "0b734668b22763c842c2d6122bad41c0be65ccfc2ad3419089166b7c655c7488",
+          "video_id": "676383ed"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/5b11bd40-ebe9fc9d.jpg",
+          "label": "data/labels/100k/train/shard_004/5b11bd40-ebe9fc9d.json",
+          "box": [
+            507.23321,
+            386.403972,
+            607.578427,
+            479.26074
+          ],
+          "image_sha256": "6d84623a566c4f1c610f759118e437783668c8b9863a575f18dc1d509ac550a2",
+          "label_sha256": "c49c7c140223582a57b1cec2e901a3cbec2ce64e9d0c69865bd4da5e063684cb",
+          "video_id": "5b11bd40"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "large",
+        "traffic light": "small"
+      },
+      "color": "yellow",
+      "phase_offset": 0.8925151919425603
+    },
+    {
+      "id": "tune_024",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_004/51822648-8a578b88.jpg",
+          "label": "data/labels/100k/train/shard_004/51822648-8a578b88.json",
+          "box": null,
+          "image_sha256": "ff1ad52728bf8c463b9f95529e838951adf6c5cb090214a4035343fdc8f962ca",
+          "label_sha256": "a361d57cb74d158beff8d1e650052bea54e7d74fea707eec9c7a8fe0c9e911e5",
+          "video_id": "51822648"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/6816340c-b7b87824.jpg",
+          "label": "data/labels/100k/train/shard_005/6816340c-b7b87824.json",
+          "box": [
+            841.235232,
+            419.918321,
+            872.702881,
+            500.335652
+          ],
+          "image_sha256": "8d660f2861c19605639e93e86fa134defcd3fd5af55f9056348a26c36b235a03",
+          "label_sha256": "1a030ecff8021d0819ea09ad1c98b58b26a3730f2bb968c7355950fceca40c45",
+          "video_id": "6816340c"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/5b441ba8-7417e6f9.jpg",
+          "label": "data/labels/100k/train/shard_004/5b441ba8-7417e6f9.json",
+          "box": [
+            369.702965,
+            359.909508,
+            440.705521,
+            408.876789
+          ],
+          "image_sha256": "e3e0f4ea769690c1ea17a47bd78d57f5c8910939e2fb596a057027eb500c249f",
+          "label_sha256": "623b25c065ce731010a792107d069ab6e6db2391af64a8c4f443ec937b22e34d",
+          "video_id": "5b441ba8"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "small",
+        "traffic light": "medium"
+      },
+      "color": "yellow",
+      "phase_offset": 0.7849379119483018
+    },
+    {
+      "id": "tune_025",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/72b0329a-1cf80b17.jpg",
+          "label": "data/labels/100k/train/shard_005/72b0329a-1cf80b17.json",
+          "box": null,
+          "image_sha256": "b25b1d3a9b1795253150a350648d7e79f3f8a19911403e4dd33453fd78a38ace",
+          "label_sha256": "5f07aa81a0e9690d1bfb903602243adfcc5b9f711dc68b71ec357adeddd582fd",
+          "video_id": "72b0329a"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/68852764-102773bd.jpg",
+          "label": "data/labels/100k/train/shard_005/68852764-102773bd.json",
+          "box": [
+            240.619605,
+            402.41102,
+            271.942865,
+            455.269022
+          ],
+          "image_sha256": "e10a5960f6da7de11e8367b7d69c058fb118013948a62b340f2fdd095ed509af",
+          "label_sha256": "e5678d5bc598903335d4d311ab4199ef29f10b1540d2a4b3b29181ed1e0a45b1",
+          "video_id": "68852764"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/5c0a4834-ffd1d819.jpg",
+          "label": "data/labels/100k/train/shard_004/5c0a4834-ffd1d819.json",
+          "box": [
+            577.624632,
+            224.653473,
+            613.569187,
+            251.611889
+          ],
+          "image_sha256": "9ed0573ec171b8fb5d5eff2dc0053f6c408d309b704e7356bd56c304f89b0037",
+          "label_sha256": "204b79c3e09043afc14957b08e70678b7b56a643580eaf23a9c1d2f82eb16e77",
+          "video_id": "5c0a4834"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "large",
+        "traffic light": "large"
+      },
+      "color": "green",
+      "phase_offset": 0.49911472234889975
+    },
+    {
+      "id": "tune_026",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_004/55842346-ee2d24d9.jpg",
+          "label": "data/labels/100k/train/shard_004/55842346-ee2d24d9.json",
+          "box": null,
+          "image_sha256": "60c5160fc132d5ad6421bbfc1d3b78104dd40846e3461c14e883c248816d534c",
+          "label_sha256": "d08280273d754654d67fd91da0591e0af219017192406f1084ab009b9189d065",
+          "video_id": "55842346"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/6b7feb1a-baf7d8be.jpg",
+          "label": "data/labels/100k/train/shard_005/6b7feb1a-baf7d8be.json",
+          "box": [
+            1144.96401,
+            237.05444,
+            1263.107651,
+            500.19255
+          ],
+          "image_sha256": "b0f3e78f6a8679376a46f85a22681676d2ca621f4e5c85ac0deb1e9a313f6221",
+          "label_sha256": "cb1a12ed557a507bd4bceab3be6ec9352b2bbeb6c4c8eadff6bf2cfd48c11aa9",
+          "video_id": "6b7feb1a"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/5d2a3732-785476ed.jpg",
+          "label": "data/labels/100k/train/shard_004/5d2a3732-785476ed.json",
+          "box": [
+            727.133203,
+            476.601833,
+            818.539822,
+            531.960771
+          ],
+          "image_sha256": "6befa7a50041bc412083ab48a21e19d16f1ccb9f237ec33b87897b092f7c86a1",
+          "label_sha256": "d03ae011cda87980521179718e7d8276ab4436283a3afa8e4bb8d95ef2ac59b1",
+          "video_id": "5d2a3732"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "small",
+        "traffic light": "small"
+      },
+      "color": "green",
+      "phase_offset": 0.5730020903708187
+    },
+    {
+      "id": "tune_027",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_002/2f490207-be5463a5.jpg",
+          "label": "data/labels/100k/train/shard_002/2f490207-be5463a5.json",
+          "box": null,
+          "image_sha256": "7fcf6d1a78a7997374ba323f93cd1796f4d3b9ee7b978e9fcfc4d4a92f09863d",
+          "label_sha256": "7ba46d17f3766258ab8e6b7155a975f1a1e805df41727383c7a82a280757001e",
+          "video_id": "2f490207"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/6ca36e77-1be4a28a.jpg",
+          "label": "data/labels/100k/train/shard_005/6ca36e77-1be4a28a.json",
+          "box": [
+            1072.849397,
+            215.487999,
+            1098.953646,
+            281.516392
+          ],
+          "image_sha256": "4415bba39a60caba7d9d3d4fde80237249d101a0044a01703be4b2b560b0d304",
+          "label_sha256": "9eb8905dddceadf8ea136b638e114181cd924aaa2fb09be87a22be498dfad802",
+          "video_id": "6ca36e77"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/5ef6af6d-10c86523.jpg",
+          "label": "data/labels/100k/train/shard_004/5ef6af6d-10c86523.json",
+          "box": [
+            1002.968538,
+            431.334666,
+            1137.760623,
+            537.670643
+          ],
+          "image_sha256": "221f0d2601184af862501ab5120f23e79b97a3a6df7ff2c38c8f1fd5130ec276",
+          "label_sha256": "0006b72415e9a6cb0b24cb6678004975192e58b0bb5fcc9482a6311452a98a06",
+          "video_id": "5ef6af6d"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "medium",
+        "traffic light": "medium"
+      },
+      "color": "green",
+      "phase_offset": 0.19987792579989438
+    },
+    {
+      "id": "tune_028",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_001/2756558b-24808c19.jpg",
+          "label": "data/labels/100k/train/shard_001/2756558b-24808c19.json",
+          "box": null,
+          "image_sha256": "bf52e02c438e2e095eac587741c4393829d996c4b69e52f2b92c36d1e6078994",
+          "label_sha256": "63d25ecd06f5a0e870dfd93416f47ce77771c93cf87c4412cb65ac01fa5a89b5",
+          "video_id": "2756558b"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/6d52af37-1c46ea42.jpg",
+          "label": "data/labels/100k/train/shard_005/6d52af37-1c46ea42.json",
+          "box": [
+            954.96069,
+            211.026316,
+            994.608058,
+            303.110527
+          ],
+          "image_sha256": "4fb1f6b7d32856142afb00f05c53d53d5a617a489332bb1e3cc9a6503c5de528",
+          "label_sha256": "ca34fccc385486a800cddf26ed885b0d0c4e0b5638df5463464171dbc0e08268",
+          "video_id": "6d52af37"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/60471f89-56186842.jpg",
+          "label": "data/labels/100k/train/shard_004/60471f89-56186842.json",
+          "box": [
+            396.151737,
+            287.18975,
+            431.392229,
+            315.949238
+          ],
+          "image_sha256": "b0b22973672041049a5160e061530f0af64c7998ee5a02f47e1b729ff4149f21",
+          "label_sha256": "dca89a4a30a21a1294a8f64f400b3a64986719b90fd4eab536840ec477e00bce",
+          "video_id": "60471f89"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "small",
+        "traffic light": "small"
+      },
+      "color": "red",
+      "phase_offset": 0.98600583536285
+    },
+    {
+      "id": "tune_029",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_001/263fb090-a807fe1d.jpg",
+          "label": "data/labels/100k/train/shard_001/263fb090-a807fe1d.json",
+          "box": null,
+          "image_sha256": "b473fd406679f1c1c471694a944c98005831e2a131ecf3d03f3630d1a66a2276",
+          "label_sha256": "8a9f1c4e677b61fcbcec57f280eb31a53ea9173ce28e71ad1cd8f6114a899c65",
+          "video_id": "263fb090"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/6ea1d0c9-66031b1a.jpg",
+          "label": "data/labels/100k/train/shard_005/6ea1d0c9-66031b1a.json",
+          "box": [
+            212.118187,
+            252.046317,
+            237.073268,
+            320.672789
+          ],
+          "image_sha256": "17c60a0634e7e8be2a77aea6f06a9bdcd78d049085b1c6e88c1a7fbdcc1a158a",
+          "label_sha256": "4c714b2926ceb8587ce4c8fde75825f9c19dd9437e7e18502e6778f7d54954bd",
+          "video_id": "6ea1d0c9"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/615dbd36-2291ac99.jpg",
+          "label": "data/labels/100k/train/shard_004/615dbd36-2291ac99.json",
+          "box": [
+            597.012619,
+            291.600002,
+            632.823147,
+            321.015793
+          ],
+          "image_sha256": "034fbb6b35e2bddb68060381c4856000f1365683b236ade8197041b5aa64d15a",
+          "label_sha256": "2e2893027ad70d08c5611edda34c08f513c4e973c892be98079c8cfa12478bb4",
+          "video_id": "615dbd36"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "medium",
+        "traffic light": "medium"
+      },
+      "color": "red",
+      "phase_offset": 0.933004780479712
+    },
+    {
+      "id": "tune_030",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_004/5872965e-6fc20221.jpg",
+          "label": "data/labels/100k/train/shard_004/5872965e-6fc20221.json",
+          "box": null,
+          "image_sha256": "80f1425347defca9f0cc484def4a50782f0beb916a092bd9734766bb0471386f",
+          "label_sha256": "2d79bf6a4a28854828f7ffb3372dc4b1dfe5465129ecdafe350b805100e92400",
+          "video_id": "5872965e"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/701992bd-6a64bd14.jpg",
+          "label": "data/labels/100k/train/shard_005/701992bd-6a64bd14.json",
+          "box": [
+            17.107014,
+            378.337235,
+            40.731998,
+            430.649699
+          ],
+          "image_sha256": "39e474f471fec4a8270a3cb8dadf692fdebc456991290ee2e8a838820d4932ab",
+          "label_sha256": "51ed4916c28b52307d8a197d7abe086b558ac811cf87bd0272687515e120b6f5",
+          "video_id": "701992bd"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_004/62c33bc3-b92d9e47.jpg",
+          "label": "data/labels/100k/train/shard_004/62c33bc3-b92d9e47.json",
+          "box": [
+            628.161582,
+            490.491562,
+            680.265081,
+            522.831664
+          ],
+          "image_sha256": "fcd8e59e9c645c7ec0687de6282a8440f9720e1ac53251637f60e27bd7c6472a",
+          "label_sha256": "2e17b3a2d5923679920f872231b558d17853b49f3115790bdc2836b03e8ed910",
+          "video_id": "62c33bc3"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "large",
+        "traffic light": "large"
+      },
+      "color": "red",
+      "phase_offset": 0.9576886965682407
+    },
+    {
+      "id": "tune_031",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_001/1fd74d4b-eba2be45.jpg",
+          "label": "data/labels/100k/train/shard_001/1fd74d4b-eba2be45.json",
+          "box": null,
+          "image_sha256": "103fdec1f1a7d1d047b0388bf0787056d9d76cabd70691974ea160e1d45d1cba",
+          "label_sha256": "f397cf3c49fe271c6761c89110ea4b34bd38f1c45615fd363aef87049fbae9f3",
+          "video_id": "1fd74d4b"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/74723732-9d9d21e8.jpg",
+          "label": "data/labels/100k/train/shard_005/74723732-9d9d21e8.json",
+          "box": [
+            1194.74918,
+            227.812343,
+            1253.811639,
+            383.062236
+          ],
+          "image_sha256": "3d68ed445d3db882c819d82df527401f6a6eed472ac7728753b800d36966639c",
+          "label_sha256": "b6c4745a2c0f84eee61656c59ba228856ec64cdca11a6e149927b26a718940e2",
+          "video_id": "74723732"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_005/64505e49-1450b789.jpg",
+          "label": "data/labels/100k/train/shard_005/64505e49-1450b789.json",
+          "box": [
+            564.634385,
+            410.490719,
+            602.809611,
+            441.813974
+          ],
+          "image_sha256": "538f7af697682906eb3c21b9a19568982c1fcc17724243e0c5c296fa03e85b7b",
+          "label_sha256": "293f2102fb10de8d763f4aae513cc3e5feda68c01523dee79ab22edc74866506",
+          "video_id": "64505e49"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "medium",
+        "traffic light": "small"
+      },
+      "color": "yellow",
+      "phase_offset": 0.26299028527480406
+    },
+    {
+      "id": "tune_032",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/74db1c90-e81d2f71.jpg",
+          "label": "data/labels/100k/train/shard_005/74db1c90-e81d2f71.json",
+          "box": null,
+          "image_sha256": "0a3105283909b14bea21ec9bd3d60bbbe41a012ff2f005147275695526554099",
+          "label_sha256": "b7e5c824446cbe805db3487b952b6f9e533a3968e2e464e2c733e7019d43b9ba",
+          "video_id": "74db1c90"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/75cbf7f6-ad9b9949.jpg",
+          "label": "data/labels/100k/train/shard_005/75cbf7f6-ad9b9949.json",
+          "box": [
+            1151.297962,
+            338.542578,
+            1213.22597,
+            514.902774
+          ],
+          "image_sha256": "e81a3bfda3389fd5a960d1e1157cbe7adb3fa73d10c90c60d28b40ebf88780db",
+          "label_sha256": "8103a6b9c8617b2537f5ba0ce519e28965ef5b28364fac3b947f10fea2643e0c",
+          "video_id": "75cbf7f6"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_005/66e1c788-dc37e2a1.jpg",
+          "label": "data/labels/100k/train/shard_005/66e1c788-dc37e2a1.json",
+          "box": [
+            505.836962,
+            371.938943,
+            582.979854,
+            416.020595
+          ],
+          "image_sha256": "d1ea3d69cfe6ba87eff5e6fa5d965d60f553581c3457451f5cc17cf719a40cf1",
+          "label_sha256": "73cef6b8294527e85126ede69bfb8701d499e7039f7590c1f94284fa00d0d19f",
+          "video_id": "66e1c788"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "large",
+        "traffic light": "medium"
+      },
+      "color": "yellow",
+      "phase_offset": 0.5896364911465171
+    },
+    {
+      "id": "tune_033",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/6da40aeb-12255bae.jpg",
+          "label": "data/labels/100k/train/shard_005/6da40aeb-12255bae.json",
+          "box": null,
+          "image_sha256": "d50a4230bf87a3aaf606d349d0d4e56f202105d03ef21db896fb1907584f319d",
+          "label_sha256": "5076b5911279ca7922f1ba526e6f92676f6851aaff7db1f0fc20f38727f3a32b",
+          "video_id": "6da40aeb"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_005/7672e8f1-9fa7d7da.jpg",
+          "label": "data/labels/100k/train/shard_005/7672e8f1-9fa7d7da.json",
+          "box": [
+            534.690413,
+            337.741223,
+            569.955735,
+            432.516777
+          ],
+          "image_sha256": "248bb52a5d68fc19a018e832e878512d0d4a5d4a8f2c3e02571c5b602e9c268d",
+          "label_sha256": "cc3c88e8f70b4a934058f6d86e50a922e24381dfbc51c54d458ff74159e8bfdc",
+          "video_id": "7672e8f1"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_005/694e9ad7-665a59c4.jpg",
+          "label": "data/labels/100k/train/shard_005/694e9ad7-665a59c4.json",
+          "box": [
+            708.724296,
+            329.407067,
+            865.941306,
+            457.925734
+          ],
+          "image_sha256": "c2716b3ce6dca1ca22b2403e0cd9338ab4be14aaf2237312e6efd6813f79dcaa",
+          "label_sha256": "f06ec3286382783ca34f874e381129c408c9b9976917ad9fc68226ac71ecef49",
+          "video_id": "694e9ad7"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "small",
+        "traffic light": "large"
+      },
+      "color": "yellow",
+      "phase_offset": 0.38702535780053915
+    },
+    {
+      "id": "tune_034",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/71f2e760-1491d7f4.jpg",
+          "label": "data/labels/100k/train/shard_005/71f2e760-1491d7f4.json",
+          "box": null,
+          "image_sha256": "661a970ae43e8b0d854fa913064bb1b6d7a27291e3b71da4bf01437dad89d4f6",
+          "label_sha256": "230fec19c95642c50b9e7579756ed3f6fbc6480a442f1c8b7246fed807f37c01",
+          "video_id": "71f2e760"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/7797fea2-5a7f0ca8.jpg",
+          "label": "data/labels/100k/train/shard_006/7797fea2-5a7f0ca8.json",
+          "box": [
+            801.649617,
+            377.072227,
+            828.371271,
+            439.422753
+          ],
+          "image_sha256": "fce8bddf1848a719698748bf3bceddd1075263e14c0a12d556c94e95c7d95dff",
+          "label_sha256": "5438c63b894149082b7b504ba39492a94f7fa0889b6edf0b7f1486223e5231f5",
+          "video_id": "7797fea2"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_005/6c0cc8ca-7d32f463.jpg",
+          "label": "data/labels/100k/train/shard_005/6c0cc8ca-7d32f463.json",
+          "box": [
+            680.294058,
+            368.212242,
+            725.856527,
+            401.962219
+          ],
+          "image_sha256": "ea72f162ce0155cb37191e0a7c371ce8a5e2da35799be2e90703762b6dd2180a",
+          "label_sha256": "4ec2c0caba4da27f062f9de9cbd3cfda8842f3b75b80dacb9dd0170d519c27db",
+          "video_id": "6c0cc8ca"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "large",
+        "traffic light": "small"
+      },
+      "color": "green",
+      "phase_offset": 0.6071650426245043
+    },
+    {
+      "id": "tune_035",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_000/0fa9214d-ad5d267a.jpg",
+          "label": "data/labels/100k/train/shard_000/0fa9214d-ad5d267a.json",
+          "box": null,
+          "image_sha256": "5b2bc85a4a687583add756b95418e27ab743450bdc157b1adef275ad58787089",
+          "label_sha256": "ef5767c697eb04e6a828ec0f0126be9825876fa877558d4e1b4e1a37dda74170",
+          "video_id": "0fa9214d"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/7845b80e-86451b15.jpg",
+          "label": "data/labels/100k/train/shard_006/7845b80e-86451b15.json",
+          "box": [
+            915.740406,
+            330.320209,
+            949.670578,
+            422.131262
+          ],
+          "image_sha256": "a573c596c11c3d8b3794021a64a5c97da12791c5f47b082d708f483679c78018",
+          "label_sha256": "fdc805d0ab7a0b4b9adc57907f359741cb55c8d7a87c44a5be1e02435119e991",
+          "video_id": "7845b80e"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_005/6c4103aa-881b551e.jpg",
+          "label": "data/labels/100k/train/shard_005/6c4103aa-881b551e.json",
+          "box": [
+            782.71968,
+            294.448557,
+            874.56846,
+            355.148621
+          ],
+          "image_sha256": "0a96c7ea2275a669a91dc11f251539e139fe54a8f22551ac16844741bbaa0ce6",
+          "label_sha256": "5f978e91f90b1e2a8172fddb91524af0cc725b2fa60a8c7d4f00d938710948c9",
+          "video_id": "6c4103aa"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "small",
+        "traffic light": "medium"
+      },
+      "color": "green",
+      "phase_offset": 0.9777885285919788
+    },
+    {
+      "id": "tune_036",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_004/5ca3b52b-1cd215d6.jpg",
+          "label": "data/labels/100k/train/shard_004/5ca3b52b-1cd215d6.json",
+          "box": null,
+          "image_sha256": "84bc0f0a9f6fb889a6cd2d618b2e5a837a339a1199b6a6cd9a6226cf124e1ae4",
+          "label_sha256": "7ceeabcc61c4faa676fcbde924ffa412ee2c66e906a7dccf4a4afad82666815a",
+          "video_id": "5ca3b52b"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/785bc33b-3bfaf796.jpg",
+          "label": "data/labels/100k/train/shard_006/785bc33b-3bfaf796.json",
+          "box": [
+            820.39318,
+            348.453143,
+            844.234711,
+            421.8117
+          ],
+          "image_sha256": "e51d17c0a91ea7709200eca9e15ae7cd73d71f68821f8b2c26e0c8db3e18d99c",
+          "label_sha256": "488baafded8ca0328f4a40acff1bf3f59010d1b92ce1e44d6a7805777dfe264c",
+          "video_id": "785bc33b"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_005/6e6ef4b9-750550da.jpg",
+          "label": "data/labels/100k/train/shard_005/6e6ef4b9-750550da.json",
+          "box": [
+            525.065146,
+            330.03339,
+            615.565756,
+            395.852016
+          ],
+          "image_sha256": "dbc0885b3851dcbe7b4ec2dea2884e7ab1173049f1e783b91eac46e0624c3304",
+          "label_sha256": "6d5c1d25eb210266cd37ae9e97359633d0b19645654c662bc9522efb235cd177",
+          "video_id": "6e6ef4b9"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "medium",
+        "traffic light": "large"
+      },
+      "color": "green",
+      "phase_offset": 0.22087739506761017
+    },
+    {
+      "id": "tune_037",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_006/7bbb1765-d1a487a3.jpg",
+          "label": "data/labels/100k/train/shard_006/7bbb1765-d1a487a3.json",
+          "box": null,
+          "image_sha256": "8bb2e0e9893385710a659469189cabf0c3a83b4f873008ca436209bfa1682e62",
+          "label_sha256": "4ed8df88cbd5c2eea421c25f9a457d68990d75a986d3bf17c16df9054335b1f1",
+          "video_id": "7bbb1765"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/7b635e82-f06f63e1.jpg",
+          "label": "data/labels/100k/train/shard_006/7b635e82-f06f63e1.json",
+          "box": [
+            450.238937,
+            151.540199,
+            480.85312,
+            214.299272
+          ],
+          "image_sha256": "f7f7dadee72bf9780a592020e0964300f73bf87331ea047726ce899833d02ee2",
+          "label_sha256": "0cca86eb609f2af087e5d5bc88f9ddd9089ca45f95d65c7d93d39a80db5e67d3",
+          "video_id": "7b635e82"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_005/752bc1e1-c4161322.jpg",
+          "label": "data/labels/100k/train/shard_005/752bc1e1-c4161322.json",
+          "box": [
+            195.59746,
+            339.301717,
+            285.412621,
+            385.207243
+          ],
+          "image_sha256": "fa0e2da167100b516b67af27ab0a410e6153536d0e12d54251d49ff68ace98ca",
+          "label_sha256": "92581aafce46c323504e9afa5e45d99dfa0a307cd88f17ba6adda67bedad9a98",
+          "video_id": "752bc1e1"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "small",
+        "traffic light": "medium"
+      },
+      "color": "red",
+      "phase_offset": 0.015240435955275466
+    },
+    {
+      "id": "tune_038",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_000/0b127ac1-9526fdd9.jpg",
+          "label": "data/labels/100k/train/shard_000/0b127ac1-9526fdd9.json",
+          "box": null,
+          "image_sha256": "00de08fdf83c25934830fa30e8ef4e084a5854bc0714256de2d4abf2ba090406",
+          "label_sha256": "2c0b961db912c6a09b1289790865d28a8d535410bdcef6fc4e168b57f4506606",
+          "video_id": "0b127ac1"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/7c93379a-d315cc38.jpg",
+          "label": "data/labels/100k/train/shard_006/7c93379a-d315cc38.json",
+          "box": [
+            1180.286772,
+            396.922187,
+            1224.301906,
+            527.133624
+          ],
+          "image_sha256": "b272b9d34bafaa5076e166976886a1488337a0bb8cb72ffc67c14e505b9bda67",
+          "label_sha256": "327a6d8547fce57eaa0ed6e6f0e1ae45fe7caaa7658b8cd326fd8e928e5ddc27",
+          "video_id": "7c93379a"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_005/76077d85-0444cefe.jpg",
+          "label": "data/labels/100k/train/shard_005/76077d85-0444cefe.json",
+          "box": [
+            1003.905485,
+            297.631534,
+            1112.294062,
+            337.840199
+          ],
+          "image_sha256": "e76e703faf1bc0612b36d03f4462e88f1818a1238bd85c61744c46afeed723a4",
+          "label_sha256": "0fc43b0e01d65def054f0498d809f8572061e8c3b336794ea300d218883da834",
+          "video_id": "76077d85"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "medium",
+        "traffic light": "large"
+      },
+      "color": "red",
+      "phase_offset": 0.7767366548500639
+    },
+    {
+      "id": "tune_039",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/632fb328-1c6ae6a7.jpg",
+          "label": "data/labels/100k/train/shard_005/632fb328-1c6ae6a7.json",
+          "box": null,
+          "image_sha256": "c48bc3ed3589f0db120d68e44d32e28f73648362f3620e02998e3c2ecc85809a",
+          "label_sha256": "5219d3e67f44071b27968eae579f9a21041abb939397d22cad41fa15901e1606",
+          "video_id": "632fb328"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/7e8826ba-66955b36.jpg",
+          "label": "data/labels/100k/train/shard_006/7e8826ba-66955b36.json",
+          "box": [
+            265.443357,
+            363.124854,
+            287.450924,
+            408.973952
+          ],
+          "image_sha256": "98ad59068153b7d51d15086d134ed402d9a3cb68890b879dc9e1fd424cb08265",
+          "label_sha256": "a904f39a5dbb48d6f7db3816b6e3a44689f8c631bbb07ed7e40184be27be0829",
+          "video_id": "7e8826ba"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_006/7770624c-9426f2fa.jpg",
+          "label": "data/labels/100k/train/shard_006/7770624c-9426f2fa.json",
+          "box": [
+            546.894796,
+            463.470181,
+            575.217974,
+            488.699666
+          ],
+          "image_sha256": "51e10ec85de7471d6b3c4e5ff4a7231647c28958816c46d4792e6e287a45cf16",
+          "label_sha256": "f5a2b381a1bdb7c1aacfa6778b8527b2391360e92a0c99c52e843316ba7041d4",
+          "video_id": "7770624c"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "large",
+        "traffic light": "small"
+      },
+      "color": "red",
+      "phase_offset": 0.052973050249480846
+    },
+    {
+      "id": "tune_040",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_003/4b0b1443-ca98f96c.jpg",
+          "label": "data/labels/100k/train/shard_003/4b0b1443-ca98f96c.json",
+          "box": null,
+          "image_sha256": "53868a725c82c5f813e08a46b435cd861d89a87c8be427bb80647f6fa06cfa77",
+          "label_sha256": "2bcb196f783aab5f6bc9957f279a56d59e7c57ba1353193ed7142ca8e0cb186a",
+          "video_id": "4b0b1443"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/80221153-57911f35.jpg",
+          "label": "data/labels/100k/train/shard_006/80221153-57911f35.json",
+          "box": [
+            1121.208012,
+            262.095718,
+            1244.018577,
+            542.163713
+          ],
+          "image_sha256": "e03574596940a9e2644460be86304046258026b99453d543de76d159b6381e65",
+          "label_sha256": "569f9ad810c17bdeb12aeccb03d8cb0e55d792811c87c2ea69b9de7c7fd356b5",
+          "video_id": "80221153"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_006/77acd586-725815a3.jpg",
+          "label": "data/labels/100k/train/shard_006/77acd586-725815a3.json",
+          "box": [
+            359.353164,
+            294.469954,
+            410.51108,
+            326.911559
+          ],
+          "image_sha256": "198c39bef6321b6b491d7c2bed177c5cf851e9e7ea6b94317ff9320dde5c45e2",
+          "label_sha256": "b189967ebcacaac322a273f6a94f13b7c503add83b2b6f532cbae3a0d84dafda",
+          "video_id": "77acd586"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "medium",
+        "traffic light": "medium"
+      },
+      "color": "yellow",
+      "phase_offset": 0.24206587843620664
+    },
+    {
+      "id": "tune_041",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_004/5995c288-e3bef5e2.jpg",
+          "label": "data/labels/100k/train/shard_004/5995c288-e3bef5e2.json",
+          "box": null,
+          "image_sha256": "a3546c815966ce7da5fead0448ccfe4ed53bc0d35c007f512dc3f37422db6162",
+          "label_sha256": "fbba45f5b2a1f8fd8d44a15d5590995f908874d99987c182017c2b2142323405",
+          "video_id": "5995c288"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/8490643a-2f174143.jpg",
+          "label": "data/labels/100k/train/shard_006/8490643a-2f174143.json",
+          "box": [
+            1219.798625,
+            317.617642,
+            1258.09295,
+            388.574774
+          ],
+          "image_sha256": "ce8a02c0398417ec091a05534fd6a4277ec2442ee06de8dc1b2e07e3ff5e432d",
+          "label_sha256": "67492ad5574f6f10bab7a84f050b0cc4f94cfda520c66aefd21e9e63e62d5f18",
+          "video_id": "8490643a"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_006/78631209-e117a06f.jpg",
+          "label": "data/labels/100k/train/shard_006/78631209-e117a06f.json",
+          "box": [
+            394.47732,
+            363.480346,
+            464.954655,
+            403.613276
+          ],
+          "image_sha256": "8e5a97063eeac20015dd495e747d38e8a8d2744aaa2d0f6202196dc44c199054",
+          "label_sha256": "ca9e9a17837220fe8a8dbbea854604faf3212b68c16edba5701998860dd3ab7a",
+          "video_id": "78631209"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "large",
+        "traffic light": "large"
+      },
+      "color": "yellow",
+      "phase_offset": 0.4815293673123089
+    },
+    {
+      "id": "tune_042",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_004/6305400d-2ed83734.jpg",
+          "label": "data/labels/100k/train/shard_004/6305400d-2ed83734.json",
+          "box": null,
+          "image_sha256": "4f46c9f62ad813352c4edc52d41ad6e63b86dbabe5b894f04335688711363ad0",
+          "label_sha256": "db8e2870b532dee7580bcc625490f34d5c11b9b8dcba6294c074bbd4f015ae4f",
+          "video_id": "6305400d"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/84d21407-9f47c405.jpg",
+          "label": "data/labels/100k/train/shard_006/84d21407-9f47c405.json",
+          "box": [
+            1021.174135,
+            302.604045,
+            1059.365197,
+            384.656383
+          ],
+          "image_sha256": "97299c40b95acf4749b5fc377d33c831066e8a9e78233e0cf5521a033d8433b0",
+          "label_sha256": "f28b293c0a1088e0c1c684dee5345f5d01902d128a79f6fb12349b02c69355d7",
+          "video_id": "84d21407"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_006/7df64ab3-2bbd4bb6.jpg",
+          "label": "data/labels/100k/train/shard_006/7df64ab3-2bbd4bb6.json",
+          "box": [
+            597.114665,
+            204.198568,
+            673.001655,
+            262.324773
+          ],
+          "image_sha256": "4f8b5faa0d825fe5bb1e4c3b870939bf79b1ad6b8a7c50ba84a18999b00c5529",
+          "label_sha256": "3075ac75f16dd6cdd80f424354157c37f0025122081796587b5a685bf34e7189",
+          "video_id": "7df64ab3"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "small",
+        "traffic light": "small"
+      },
+      "color": "yellow",
+      "phase_offset": 0.28001833419386724
+    },
+    {
+      "id": "tune_043",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_000/0d36d7ef-77501746.jpg",
+          "label": "data/labels/100k/train/shard_000/0d36d7ef-77501746.json",
+          "box": null,
+          "image_sha256": "9eeca3079171638611eafdf69ef8f7e11cc1b6fc507bc49641fb090f114c28a0",
+          "label_sha256": "249315b9fe5f5f54733e6bcdd6386c7cc283813dad7856933b1527dd5d81ac08",
+          "video_id": "0d36d7ef"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/87361764-248f21a7.jpg",
+          "label": "data/labels/100k/train/shard_006/87361764-248f21a7.json",
+          "box": [
+            649.919079,
+            282.149802,
+            671.856564,
+            326.024772
+          ],
+          "image_sha256": "73336fee3dd94aec4363a5c928571612ff0358ab377fb4dd62d9bc57ee9b67da",
+          "label_sha256": "3139a75e07a99b66308a6b9a4d67a51e7fd927286238281f0bdcdab65018f75d",
+          "video_id": "87361764"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_006/7e247ce3-e6a383dd.jpg",
+          "label": "data/labels/100k/train/shard_006/7e247ce3-e6a383dd.json",
+          "box": [
+            596.679095,
+            220.175806,
+            708.706192,
+            304.745281
+          ],
+          "image_sha256": "a067bade473d274026766baa6250a93e9f676a6215a62bd316b3108cbf5a78df",
+          "label_sha256": "7e922dc545c57e4f7f1138ea58737f95882dcbe0f6fbe5a2a3c926ef50fae99a",
+          "video_id": "7e247ce3"
+        }
+      },
+      "groups": {
+        "person": "small",
+        "car": "large",
+        "traffic light": "medium"
+      },
+      "color": "green",
+      "phase_offset": 0.4867312025781251
+    },
+    {
+      "id": "tune_044",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/65754f93-a7f4eab7.jpg",
+          "label": "data/labels/100k/train/shard_005/65754f93-a7f4eab7.json",
+          "box": null,
+          "image_sha256": "f23f84194a8e7188ff19aeec61a654e5c16069474cca06f4081f44ac64ef82bf",
+          "label_sha256": "5ec667c42f23f54e2fdedbfaf3eef4f621db0a198626eb9d72077c4fc18cd2c7",
+          "video_id": "65754f93"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/873cf954-12c335ef.jpg",
+          "label": "data/labels/100k/train/shard_006/873cf954-12c335ef.json",
+          "box": [
+            25.57896,
+            166.936369,
+            55.196702,
+            227.518115
+          ],
+          "image_sha256": "edb1b054e72e4c87689f25b66327491634382adc2c05b9f532efed0af20d1299",
+          "label_sha256": "30d200ab2369cfd636acfcfb201d4933161fe1238ce68af4107da4e771200c1d",
+          "video_id": "873cf954"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_006/8184a8d7-fcfbf2ab.jpg",
+          "label": "data/labels/100k/train/shard_006/8184a8d7-fcfbf2ab.json",
+          "box": [
+            820.424526,
+            452.296994,
+            862.046714,
+            487.798271
+          ],
+          "image_sha256": "3019628264107e042bac17d0dc83166461f13cbb559e386a44b79a9bcfa567c5",
+          "label_sha256": "6bc60a07efa64c16f6348a07be206ef64e405e93ae7696685d52e04e148eb87d",
+          "video_id": "8184a8d7"
+        }
+      },
+      "groups": {
+        "person": "medium",
+        "car": "small",
+        "traffic light": "large"
+      },
+      "color": "green",
+      "phase_offset": 0.924595741676233
+    },
+    {
+      "id": "tune_045",
+      "sources": {
+        "background": {
+          "image": "data/images_100k/100k/train/shard_005/69adb03a-2086a651.jpg",
+          "label": "data/labels/100k/train/shard_005/69adb03a-2086a651.json",
+          "box": null,
+          "image_sha256": "a900aff57c7c6172b753c8dce5113419cd3953ad194f3e87131880c84bad8968",
+          "label_sha256": "a9269a52b49e3974b1e4beba1d9cd5a068aba56a6ca913668667574c5bcad6d2",
+          "video_id": "69adb03a"
+        },
+        "person": {
+          "image": "data/images_100k/100k/train/shard_006/88c1e06b-95ad8f50.jpg",
+          "label": "data/labels/100k/train/shard_006/88c1e06b-95ad8f50.json",
+          "box": [
+            533.53899,
+            207.658119,
+            593.523871,
+            362.517048
+          ],
+          "image_sha256": "d6cea090e5e4d3b57e207e77a6e357bad384660d445f2c5c68d9133301ce4a3b",
+          "label_sha256": "bdba1c52187d8e59125813e26785c4277b87dbd4f2fee92ef2517493c54f0e94",
+          "video_id": "88c1e06b"
+        },
+        "car": {
+          "image": "data/images_100k/100k/train/shard_006/837c8cb0-f6e8ef1f.jpg",
+          "label": "data/labels/100k/train/shard_006/837c8cb0-f6e8ef1f.json",
+          "box": [
+            687.14976,
+            268.842758,
+            754.649737,
+            322.842739
+          ],
+          "image_sha256": "7e06b07d8b14db2103f970b14b2c5e0c37fb22d4888266cb6e042af53783e6fa",
+          "label_sha256": "e41793c1930a0b8dd3dfb0ca6a1609fdf8c3723ff5e33b54b2405546ec6d2afa",
+          "video_id": "837c8cb0"
+        }
+      },
+      "groups": {
+        "person": "large",
+        "car": "medium",
+        "traffic light": "small"
+      },
+      "color": "green",
+      "phase_offset": 0.0010440940037876878
+    }
+  ],
+  "download_errors": [],
+  "selection_config": {
+    "version": "2026-12-04.tuning-draft",
+    "scope": "tuning only; not frozen independent experiment",
+    "seed": 20261204,
+    "scene_count": 45,
+    "width": 640,
+    "height": 640,
+    "size_groups": [
+      "small",
+      "medium",
+      "large"
+    ],
+    "target_areas_px2": [
+      700,
+      3600,
+      11000
+    ],
+    "depth_m": [
+      45,
+      25,
+      12
+    ],
+    "detector": {
+      "imgsz": 960,
+      "conf": 0.1,
+      "raw_conf": 0.05,
+      "nms_iou": 0.7,
+      "tile_nms_iou": 0.55,
+      "device": "cpu",
+      "top_k_per_class": 3,
+      "iou_match": 0.5
+    },
+    "phases": 10,
+    "integration_steps": 128,
+    "clean_min": {
+      "person": 0.7,
+      "car": 0.7,
+      "traffic light": 0.8
+    },
+    "candidate_grid": {
+      "speeds_kmh": [
+        0,
+        30,
+        60
+      ],
+      "exposure_ms": [
+        2,
+        6,
+        8,
+        10
+      ],
+      "pwm_hz": 100,
+      "duty": 0.2,
+      "max_regimes": 12
+    },
+    "audit_modes": [
+      {
+        "speed_kmh": 0,
+        "exposure_ms": 2
+      },
+      {
+        "speed_kmh": 30,
+        "exposure_ms": 8
+      },
+      {
+        "speed_kmh": 60,
+        "exposure_ms": 10
+      }
+    ],
+    "audit_scenes": 9,
+    "planning_sizes": [
+      400,
+      1200,
+      2400,
+      4000,
+      8000,
+      16000
+    ],
+    "planning_repetitions": 40,
+    "planning_required_success_fraction": 0.8,
+    "planning_max_independent_scenes_candidate": 4000,
+    "fp_bound": "top3 per class per phase after threshold and NMS before matching; 10 phases; any size group and class <=30 FP; no GT-dependent filtering",
+    "calibration_scenes_candidate": 150,
+    "min_calibration_support": 30
+  },
+  "selection_order": "cached labels first, then seeded remote order; no detector-based selection",
+  "search_checkpoint": "source_search_checkpoint.json"
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "exploratory phase-counter audit after failed tuning control; not independent",
+  "imgsz": 960,
+  "source": "merged",
+  "class_confidence": {"person": 0.2, "car": 0.5, "traffic light": 0.5},
+  "top_k_per_class": 3,
+  "audit_scenes": 9,
+  "scene_selection": "first nine existing tuning scenes, no exclusions",
+  "modes": [
+    {"speed_kmh": 0, "exposure_ms": 2},
+    {"speed_kmh": 30, "exposure_ms": 8},
+    {"speed_kmh": 60, "exposure_ms": 10},
+    {"speed_kmh": 0, "exposure_ms": 10}
+  ],
+  "mode_selection": "three originally planned modes plus a stationary 10 ms control, specified before affected audit"
+}

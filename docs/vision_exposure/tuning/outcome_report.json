@@ -1,0 +1,586 @@
+{
+  "scope": "TUNING ONLY; arithmetic audit and synthetic sensitivity model, NOT independent evidence",
+  "mask_hashes_matched": 90,
+  "unique_source_images": 135,
+  "clean_scenes": 45,
+  "clean_status": "CLEAN_CONTROL_NOT_PASSED",
+  "selected_counts": [
+    {
+      "class": "person",
+      "size": "small",
+      "tp": 12,
+      "fp": 7,
+      "fn": 3,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.631578947368421,
+      "recall": 0.8,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "person",
+      "size": "medium",
+      "tp": 10,
+      "fp": 2,
+      "fn": 5,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.8333333333333334,
+      "recall": 0.6666666666666666,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "person",
+      "size": "large",
+      "tp": 8,
+      "fp": 1,
+      "fn": 7,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.8888888888888888,
+      "recall": 0.5333333333333333,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "person",
+      "size": "all",
+      "tp": 30,
+      "fp": 10,
+      "fn": 15,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.75,
+      "recall": 0.6666666666666666,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "car",
+      "size": "small",
+      "tp": 11,
+      "fp": 0,
+      "fn": 4,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 1.0,
+      "recall": 0.7333333333333333,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "car",
+      "size": "medium",
+      "tp": 12,
+      "fp": 1,
+      "fn": 3,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.9230769230769231,
+      "recall": 0.8,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "car",
+      "size": "large",
+      "tp": 10,
+      "fp": 0,
+      "fn": 5,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "car",
+      "size": "all",
+      "tp": 33,
+      "fp": 1,
+      "fn": 12,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.9705882352941176,
+      "recall": 0.7333333333333333,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "traffic light",
+      "size": "small",
+      "tp": 15,
+      "fp": 4,
+      "fn": 0,
+      "correct_color": 15,
+      "color_errors": 0,
+      "precision": 0.7894736842105263,
+      "recall": 1.0,
+      "color_error_denominator": 15,
+      "color_error_rate": 0.0
+    },
+    {
+      "class": "traffic light",
+      "size": "medium",
+      "tp": 15,
+      "fp": 4,
+      "fn": 0,
+      "correct_color": 15,
+      "color_errors": 0,
+      "precision": 0.7894736842105263,
+      "recall": 1.0,
+      "color_error_denominator": 15,
+      "color_error_rate": 0.0
+    },
+    {
+      "class": "traffic light",
+      "size": "large",
+      "tp": 15,
+      "fp": 1,
+      "fn": 0,
+      "correct_color": 15,
+      "color_errors": 0,
+      "precision": 0.9375,
+      "recall": 1.0,
+      "color_error_denominator": 15,
+      "color_error_rate": 0.0
+    },
+    {
+      "class": "traffic light",
+      "size": "all",
+      "tp": 45,
+      "fp": 9,
+      "fn": 0,
+      "correct_color": 45,
+      "color_errors": 0,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "color_error_denominator": 45,
+      "color_error_rate": 0.0
+    }
+  ],
+  "uncapped_selected_counts": [
+    {
+      "class": "person",
+      "size": "small",
+      "tp": 12,
+      "fp": 7,
+      "fn": 3,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.631578947368421,
+      "recall": 0.8,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "person",
+      "size": "medium",
+      "tp": 10,
+      "fp": 2,
+      "fn": 5,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.8333333333333334,
+      "recall": 0.6666666666666666,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "person",
+      "size": "large",
+      "tp": 8,
+      "fp": 1,
+      "fn": 7,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.8888888888888888,
+      "recall": 0.5333333333333333,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "person",
+      "size": "all",
+      "tp": 30,
+      "fp": 10,
+      "fn": 15,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.75,
+      "recall": 0.6666666666666666,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "car",
+      "size": "small",
+      "tp": 11,
+      "fp": 0,
+      "fn": 4,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 1.0,
+      "recall": 0.7333333333333333,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "car",
+      "size": "medium",
+      "tp": 12,
+      "fp": 1,
+      "fn": 3,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.9230769230769231,
+      "recall": 0.8,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "car",
+      "size": "large",
+      "tp": 10,
+      "fp": 0,
+      "fn": 5,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "car",
+      "size": "all",
+      "tp": 33,
+      "fp": 1,
+      "fn": 12,
+      "correct_color": 0,
+      "color_errors": 0,
+      "precision": 0.9705882352941176,
+      "recall": 0.7333333333333333,
+      "color_error_denominator": 0,
+      "color_error_rate": null
+    },
+    {
+      "class": "traffic light",
+      "size": "small",
+      "tp": 15,
+      "fp": 4,
+      "fn": 0,
+      "correct_color": 15,
+      "color_errors": 0,
+      "precision": 0.7894736842105263,
+      "recall": 1.0,
+      "color_error_denominator": 15,
+      "color_error_rate": 0.0
+    },
+    {
+      "class": "traffic light",
+      "size": "medium",
+      "tp": 15,
+      "fp": 4,
+      "fn": 0,
+      "correct_color": 15,
+      "color_errors": 0,
+      "precision": 0.7894736842105263,
+      "recall": 1.0,
+      "color_error_denominator": 15,
+      "color_error_rate": 0.0
+    },
+    {
+      "class": "traffic light",
+      "size": "large",
+      "tp": 15,
+      "fp": 1,
+      "fn": 0,
+      "correct_color": 15,
+      "color_errors": 0,
+      "precision": 0.9375,
+      "recall": 1.0,
+      "color_error_denominator": 15,
+      "color_error_rate": 0.0
+    },
+    {
+      "class": "traffic light",
+      "size": "all",
+      "tp": 45,
+      "fp": 9,
+      "fn": 0,
+      "correct_color": 45,
+      "color_errors": 0,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "color_error_denominator": 45,
+      "color_error_rate": 0.0
+    }
+  ],
+  "raw_fp_clean_frame_audit": {
+    "person": {
+      "small": {
+        "observed_max_fp_per_clean_frame": 2,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      },
+      "medium": {
+        "observed_max_fp_per_clean_frame": 1,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      },
+      "large": {
+        "observed_max_fp_per_clean_frame": 1,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      },
+      "all": {
+        "observed_max_fp_per_clean_frame": 2,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      }
+    },
+    "car": {
+      "small": {
+        "observed_max_fp_per_clean_frame": 0,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      },
+      "medium": {
+        "observed_max_fp_per_clean_frame": 1,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      },
+      "large": {
+        "observed_max_fp_per_clean_frame": 0,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      },
+      "all": {
+        "observed_max_fp_per_clean_frame": 1,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      }
+    },
+    "traffic light": {
+      "small": {
+        "observed_max_fp_per_clean_frame": 1,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      },
+      "medium": {
+        "observed_max_fp_per_clean_frame": 1,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      },
+      "large": {
+        "observed_max_fp_per_clean_frame": 1,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      },
+      "all": {
+        "observed_max_fp_per_clean_frame": 2,
+        "frames_over_3_fp": 0,
+        "denominator": 45
+      }
+    }
+  },
+  "raw_predictions_removed": 0,
+  "ten_phase_cap_audit_completed": false,
+  "model": {
+    "scope": "Observed clean scene counts as templates; 10 fully dependent phases; common latent across paired variants and modes; additional errors hypothetical; no trained criterion and no independent data",
+    "person_size_weights": {
+      "small": 0.25,
+      "medium": 0.35,
+      "large": 0.4
+    },
+    "actual_metrics": {
+      "no_added_errors": {
+        "traffic_light_miss": 0.0,
+        "traffic_light_color_error_given_detected": 0.0,
+        "person_small_recall_drop": 0.0,
+        "person_small_precision_drop": 0.0,
+        "person_medium_recall_drop": 0.0,
+        "person_medium_precision_drop": 0.0,
+        "person_large_recall_drop": 0.0,
+        "person_large_precision_drop": 0.0,
+        "car_small_recall_drop": 0.0,
+        "car_small_precision_drop": 0.0,
+        "car_medium_recall_drop": 0.0,
+        "car_medium_precision_drop": 0.0,
+        "car_large_recall_drop": 0.0,
+        "car_large_precision_drop": 0.0,
+        "clean_person_precision_abs": 0.7519379844961241,
+        "clean_person_recall_abs": 0.6466666666666666,
+        "clean_car_precision_abs": 0.9636363636363636,
+        "clean_car_recall_abs": 0.7066666666666667,
+        "clean_traffic_light_precision_abs": 0.8264462809917354,
+        "clean_traffic_light_recall_abs": 1.0,
+        "clean_traffic_light_color_abs": 1.0
+      },
+      "small_degradation": {
+        "traffic_light_miss": 0.020000000000000018,
+        "traffic_light_color_error_given_detected": 0.010000000000000004,
+        "person_small_recall_drop": 0.015999999999999903,
+        "person_small_precision_drop": 0.009342039176293504,
+        "person_medium_recall_drop": 0.01333333333333342,
+        "person_medium_precision_drop": 0.013019454513365503,
+        "person_large_recall_drop": 0.010666666666666602,
+        "person_large_precision_drop": 0.016808799901124716,
+        "car_small_recall_drop": 0.014399999999999968,
+        "car_small_precision_drop": 0.013974287311347089,
+        "car_medium_recall_drop": 0.015800000000000147,
+        "car_medium_precision_drop": 0.012188536604181177,
+        "car_large_recall_drop": 0.012199999999999989,
+        "car_large_precision_drop": 0.01645278051990784,
+        "clean_person_precision_abs": 0.7519379844961241,
+        "clean_person_recall_abs": 0.6466666666666666,
+        "clean_car_precision_abs": 0.9636363636363636,
+        "clean_car_recall_abs": 0.7066666666666667,
+        "clean_traffic_light_precision_abs": 0.8264462809917354,
+        "clean_traffic_light_recall_abs": 1.0,
+        "clean_traffic_light_color_abs": 1.0
+      },
+      "large_degradation": {
+        "traffic_light_miss": 0.08000000000000014,
+        "traffic_light_color_error_given_detected": 0.039999999999999994,
+        "person_small_recall_drop": 0.06400000000000006,
+        "person_small_precision_drop": 0.037881873727087956,
+        "person_medium_recall_drop": 0.053333333333333566,
+        "person_medium_precision_drop": 0.052724173951289255,
+        "person_large_recall_drop": 0.0426666666666668,
+        "person_large_precision_drop": 0.06746031746031744,
+        "car_small_recall_drop": 0.057599999999999985,
+        "car_small_precision_drop": 0.056947608200455524,
+        "car_medium_recall_drop": 0.06320000000000037,
+        "car_medium_precision_drop": 0.04975594394583527,
+        "car_large_recall_drop": 0.04880000000000018,
+        "car_large_precision_drop": 0.06653359946773119,
+        "clean_person_precision_abs": 0.7519379844961241,
+        "clean_person_recall_abs": 0.6466666666666666,
+        "clean_car_precision_abs": 0.9636363636363636,
+        "clean_car_recall_abs": 0.7066666666666667,
+        "clean_traffic_light_precision_abs": 0.8264462809917354,
+        "clean_traffic_light_recall_abs": 1.0,
+        "clean_traffic_light_color_abs": 1.0
+      },
+      "severe_degradation": {
+        "traffic_light_miss": 0.19999999999999996,
+        "traffic_light_color_error_given_detected": 0.09999999999999995,
+        "person_small_recall_drop": 0.1600000000000006,
+        "person_small_precision_drop": 0.09738219895288003,
+        "person_medium_recall_drop": 0.13333333333333341,
+        "person_medium_precision_drop": 0.1351656095842142,
+        "person_large_recall_drop": 0.1066666666666668,
+        "person_large_precision_drop": 0.16978776529338335,
+        "car_small_recall_drop": 0.14400000000000013,
+        "car_small_precision_drop": 0.14792899408284033,
+        "car_medium_recall_drop": 0.15800000000000025,
+        "car_medium_precision_drop": 0.12972085385878485,
+        "car_large_recall_drop": 0.12200000000000011,
+        "car_large_precision_drop": 0.17006802721088432,
+        "clean_person_precision_abs": 0.7519379844961241,
+        "clean_person_recall_abs": 0.6466666666666666,
+        "clean_car_precision_abs": 0.9636363636363636,
+        "clean_car_recall_abs": 0.7066666666666667,
+        "clean_traffic_light_precision_abs": 0.8264462809917354,
+        "clean_traffic_light_recall_abs": 1.0,
+        "clean_traffic_light_color_abs": 1.0
+      }
+    },
+    "true_statuses": {
+      "no_added_errors": "F",
+      "small_degradation": "F",
+      "large_degradation": "F",
+      "severe_degradation": "F"
+    },
+    "clean_person_recall_weighted": 0.6466666666666666,
+    "clean_person_recall_unweighted": 0.6666666666666666,
+    "added_error_probabilities": {
+      "no_added_errors": 0.0,
+      "small_degradation": 0.02,
+      "large_degradation": 0.08,
+      "severe_degradation": 0.2
+    },
+    "simulated_results": [
+      {
+        "n": 400,
+        "repetitions": 20,
+        "status_counts": {
+          "no_added_errors": {
+            "Q": 20
+          },
+          "small_degradation": {
+            "Q": 20
+          },
+          "large_degradation": {
+            "Q": 20
+          },
+          "severe_degradation": {
+            "F": 20
+          }
+        },
+        "all_four_modes_coverage_count": 20
+      },
+      {
+        "n": 4000,
+        "repetitions": 20,
+        "status_counts": {
+          "no_added_errors": {
+            "Q": 20
+          },
+          "small_degradation": {
+            "Q": 20
+          },
+          "large_degradation": {
+            "F": 20
+          },
+          "severe_degradation": {
+            "F": 20
+          }
+        },
+        "all_four_modes_coverage_count": 20
+      }
+    ],
+    "oracle_reject_all_comparison": {
+      "n_regimes_all_including_Q": 4,
+      "truth": {
+        "S": 0,
+        "F": 4,
+        "Q": 0
+      },
+      "proposed_decisions": {
+        "A": 0,
+        "R": 4,
+        "U": 0
+      },
+      "correct_allow": 0,
+      "false_allow_confirmed": 0,
+      "false_reject_confirmed": 0,
+      "uncertain_decisions": 0,
+      "uncertain_decision_on_S": 0,
+      "allowed_with_uncertain_truth_Q": 0,
+      "false_allow_conservative_upper": null,
+      "false_allow_confirmed_F_over_A": null,
+      "false_allow_among_confirmed_F": 0.0,
+      "admissible_coverage_with_U_in_denominator": null,
+      "improvement_analytic_minus_proposed_with_U_penalty": 1.0,
+      "improvement_reject_all_minus_proposed_with_U_penalty": 0.0,
+      "mean_loss_analytic": 1.0,
+      "mean_loss_proposed": 0.0,
+      "loss_rule": "U is a loss on known S/F; Q is charged equally to both rules on the full N",
+      "conditional_determined_coverage": 1.0,
+      "true_delta_identification_bounds": [
+        1.0,
+        1.0
+      ],
+      "true_admissible_coverage_lower": null
+    },
+    "candidate_volume": null,
+    "reason": "Shared absolute clean minimum fails even for exact model means; no admissible mode exists in this empirical sensitivity model. Larger n alone cannot fix it."
+  },
+  "main_experiment_ready": false
+}

@@ -1,0 +1,800 @@
+{
+  "scope": "TUNING_ONLY; failed clean control; audit of scene counters, not a hypothesis test",
+  "clean_status": "CLEAN_CONTROL_NOT_PASSED",
+  "main_experiment_ready": false,
+  "identity": {
+    "source_manifest_sha256": "2e1f4787d24b0f85ea24c657e204e4a5f89ab88ea5cdb05ef9765de2e7de44a1",
+    "mask_manifest_sha256": "04233a16c21b746a1e29ab91f9c0cde6d5ca1a2023de5d1cc311bf3416da8117",
+    "weights_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+    "design_sha256": "a045eb96e34275f0c4f220a6a5b9de61feb36feba3235584cb50db6098d54889",
+    "audit_config_sha256": "7de2f08670485055bef4e123d60592c41a46ef50ff5d5e73c9e19193e7053e2b",
+    "criterion_config_sha256": "714332cae1a905d0421fbfa0da47cf1ac2e91c5153fdad8b23921e2f74b040cb",
+    "clean_predictions_sha256": "e5034eebbf9441f2d1f27ae10ff7bc6af3414526cf199694922693f39142856f"
+  },
+  "modes": [
+    {
+      "mode": "v0_t2",
+      "scenes_planned": 9,
+      "scenes_complete": 9,
+      "observed_phases": 90,
+      "p0": 0.6000000000000001,
+      "max_blur_pixels_observed": 0.0,
+      "raw_over_30_scenes": 0,
+      "raw_over_30_fraction_among_complete": 0.0,
+      "raw_exceedance_counts_by_group": {},
+      "raw_exceedances": [],
+      "limited_over_30_scenes": 0,
+      "raw_predictions_removed": 0,
+      "uncapped_bound_status_if_exceeded_or_incomplete": null,
+      "uncapped_status_diagnostic_NO_GUARANTEED_BOUND": {
+        "status": "F",
+        "intervals": {
+          "traffic_light_miss": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "traffic_light_color_error_given_detected": {
+            "lower": 0.04718933683651677,
+            "upper": 0.9937010317872103
+          },
+          "person_small_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_small_precision_drop": {
+            "lower": -0.9999999442013358,
+            "upper": 0.9999999442013358
+          },
+          "person_medium_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "person_medium_precision_drop": {
+            "lower": -0.9990990838324374,
+            "upper": 0.9990990838324374
+          },
+          "person_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_large_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_small_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "car_small_precision_drop": {
+            "lower": -0.9990439161673461,
+            "upper": 0.9990439161673461
+          },
+          "car_medium_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_medium_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_large_precision_drop": {
+            "lower": -0.9999999407812309,
+            "upper": 0.9999999407812309
+          },
+          "clean_person_precision_abs": {
+            "lower": 0.00014387567781441564,
+            "upper": 1.0
+          },
+          "clean_person_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_car_precision_abs": {
+            "lower": 0.00015153078228939535,
+            "upper": 1.0
+          },
+          "clean_car_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_traffic_light_precision_abs": {
+            "lower": 0.09987458090123043,
+            "upper": 0.9999630586541843
+          },
+          "clean_traffic_light_recall_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          },
+          "clean_traffic_light_color_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          }
+        }
+      },
+      "limited_status_diagnostic": {
+        "status": "F",
+        "intervals": {
+          "traffic_light_miss": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "traffic_light_color_error_given_detected": {
+            "lower": 0.04718933683651677,
+            "upper": 0.9937010317872103
+          },
+          "person_small_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_small_precision_drop": {
+            "lower": -0.9999999442013358,
+            "upper": 0.9999999442013358
+          },
+          "person_medium_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "person_medium_precision_drop": {
+            "lower": -0.9990990838324374,
+            "upper": 0.9990990838324374
+          },
+          "person_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_large_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_small_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "car_small_precision_drop": {
+            "lower": -0.9990439161673461,
+            "upper": 0.9990439161673461
+          },
+          "car_medium_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_medium_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_large_precision_drop": {
+            "lower": -0.9999999407812309,
+            "upper": 0.9999999407812309
+          },
+          "clean_person_precision_abs": {
+            "lower": 0.00014387567781441564,
+            "upper": 1.0
+          },
+          "clean_person_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_car_precision_abs": {
+            "lower": 0.00015153078228939535,
+            "upper": 1.0
+          },
+          "clean_car_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_traffic_light_precision_abs": {
+            "lower": 0.09987458090123043,
+            "upper": 0.9999630586541843
+          },
+          "clean_traffic_light_recall_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          },
+          "clean_traffic_light_color_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          }
+        }
+      },
+      "incomplete_scenes": [],
+      "elapsed_seconds": 132.91138834299636,
+      "scope": "Tuning diagnostic on a failed clean control. No admission or independent inference."
+    },
+    {
+      "mode": "v30_t8",
+      "scenes_planned": 9,
+      "scenes_complete": 9,
+      "observed_phases": 90,
+      "p0": 0.0,
+      "max_blur_pixels_observed": 1.8361540144742952,
+      "raw_over_30_scenes": 0,
+      "raw_over_30_fraction_among_complete": 0.0,
+      "raw_exceedance_counts_by_group": {},
+      "raw_exceedances": [],
+      "limited_over_30_scenes": 0,
+      "raw_predictions_removed": 0,
+      "uncapped_bound_status_if_exceeded_or_incomplete": null,
+      "uncapped_status_diagnostic_NO_GUARANTEED_BOUND": {
+        "status": "Q",
+        "intervals": {
+          "traffic_light_miss": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "traffic_light_color_error_given_detected": {
+            "lower": 5.370177708938529e-07,
+            "upper": 0.8316330353610415
+          },
+          "person_small_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_small_precision_drop": {
+            "lower": -0.9999999442013358,
+            "upper": 0.9999999442013358
+          },
+          "person_medium_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "person_medium_precision_drop": {
+            "lower": -0.9990990833457312,
+            "upper": 0.9991330745651855
+          },
+          "person_large_recall_drop": {
+            "lower": -0.999621834390151,
+            "upper": 0.9999997066205878
+          },
+          "person_large_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999999407812309
+          },
+          "car_small_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "car_small_precision_drop": {
+            "lower": -0.9990439161673461,
+            "upper": 0.9990439161673461
+          },
+          "car_medium_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_medium_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_large_precision_drop": {
+            "lower": -0.9999999407812309,
+            "upper": 0.9999999407812309
+          },
+          "clean_person_precision_abs": {
+            "lower": 0.00014387567781441564,
+            "upper": 1.0
+          },
+          "clean_person_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_car_precision_abs": {
+            "lower": 0.00015153078228939535,
+            "upper": 1.0
+          },
+          "clean_car_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_traffic_light_precision_abs": {
+            "lower": 0.09987458090123043,
+            "upper": 0.9999630586541843
+          },
+          "clean_traffic_light_recall_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          },
+          "clean_traffic_light_color_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          }
+        }
+      },
+      "limited_status_diagnostic": {
+        "status": "Q",
+        "intervals": {
+          "traffic_light_miss": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "traffic_light_color_error_given_detected": {
+            "lower": 5.370177708938529e-07,
+            "upper": 0.8316330353610415
+          },
+          "person_small_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_small_precision_drop": {
+            "lower": -0.9999999442013358,
+            "upper": 0.9999999442013358
+          },
+          "person_medium_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "person_medium_precision_drop": {
+            "lower": -0.9990990833457312,
+            "upper": 0.9991330745651855
+          },
+          "person_large_recall_drop": {
+            "lower": -0.999621834390151,
+            "upper": 0.9999997066205878
+          },
+          "person_large_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999999407812309
+          },
+          "car_small_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "car_small_precision_drop": {
+            "lower": -0.9990439161673461,
+            "upper": 0.9990439161673461
+          },
+          "car_medium_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_medium_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_large_precision_drop": {
+            "lower": -0.9999999407812309,
+            "upper": 0.9999999407812309
+          },
+          "clean_person_precision_abs": {
+            "lower": 0.00014387567781441564,
+            "upper": 1.0
+          },
+          "clean_person_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_car_precision_abs": {
+            "lower": 0.00015153078228939535,
+            "upper": 1.0
+          },
+          "clean_car_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_traffic_light_precision_abs": {
+            "lower": 0.09987458090123043,
+            "upper": 0.9999630586541843
+          },
+          "clean_traffic_light_recall_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          },
+          "clean_traffic_light_color_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          }
+        }
+      },
+      "incomplete_scenes": [],
+      "elapsed_seconds": 131.58824420500605,
+      "scope": "Tuning diagnostic on a failed clean control. No admission or independent inference."
+    },
+    {
+      "mode": "v60_t10",
+      "scenes_planned": 9,
+      "scenes_complete": 9,
+      "observed_phases": 90,
+      "p0": 0.0,
+      "max_blur_pixels_observed": 4.629177022406978,
+      "raw_over_30_scenes": 0,
+      "raw_over_30_fraction_among_complete": 0.0,
+      "raw_exceedance_counts_by_group": {},
+      "raw_exceedances": [],
+      "limited_over_30_scenes": 0,
+      "raw_predictions_removed": 0,
+      "uncapped_bound_status_if_exceeded_or_incomplete": null,
+      "uncapped_status_diagnostic_NO_GUARANTEED_BOUND": {
+        "status": "F",
+        "intervals": {
+          "traffic_light_miss": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "traffic_light_color_error_given_detected": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "person_small_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_small_precision_drop": {
+            "lower": -0.9999999442013358,
+            "upper": 0.9999999442013358
+          },
+          "person_medium_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "person_medium_precision_drop": {
+            "lower": -0.9990990838324374,
+            "upper": 0.9990990838324374
+          },
+          "person_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_large_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_small_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "car_small_precision_drop": {
+            "lower": -0.9990439161673461,
+            "upper": 0.9990439161673461
+          },
+          "car_medium_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_medium_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_large_precision_drop": {
+            "lower": -0.9999999407812309,
+            "upper": 0.9999999407812309
+          },
+          "clean_person_precision_abs": {
+            "lower": 0.00014387567781441564,
+            "upper": 1.0
+          },
+          "clean_person_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_car_precision_abs": {
+            "lower": 0.00015153078228939535,
+            "upper": 1.0
+          },
+          "clean_car_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_traffic_light_precision_abs": {
+            "lower": 0.09987458090123043,
+            "upper": 0.9999630586541843
+          },
+          "clean_traffic_light_recall_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          },
+          "clean_traffic_light_color_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          }
+        }
+      },
+      "limited_status_diagnostic": {
+        "status": "F",
+        "intervals": {
+          "traffic_light_miss": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "traffic_light_color_error_given_detected": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "person_small_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_small_precision_drop": {
+            "lower": -0.9999999442013358,
+            "upper": 0.9999999442013358
+          },
+          "person_medium_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "person_medium_precision_drop": {
+            "lower": -0.9990990838324374,
+            "upper": 0.9990990838324374
+          },
+          "person_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_large_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_small_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "car_small_precision_drop": {
+            "lower": -0.9990439161673461,
+            "upper": 0.9990439161673461
+          },
+          "car_medium_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_medium_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_large_precision_drop": {
+            "lower": -0.9999999407812309,
+            "upper": 0.9999999407812309
+          },
+          "clean_person_precision_abs": {
+            "lower": 0.00014387567781441564,
+            "upper": 1.0
+          },
+          "clean_person_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_car_precision_abs": {
+            "lower": 0.00015153078228939535,
+            "upper": 1.0
+          },
+          "clean_car_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_traffic_light_precision_abs": {
+            "lower": 0.09987458090123043,
+            "upper": 0.9999630586541843
+          },
+          "clean_traffic_light_recall_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          },
+          "clean_traffic_light_color_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          }
+        }
+      },
+      "incomplete_scenes": [],
+      "elapsed_seconds": 131.4465733410034,
+      "scope": "Tuning diagnostic on a failed clean control. No admission or independent inference."
+    },
+    {
+      "mode": "v0_t10",
+      "scenes_planned": 9,
+      "scenes_complete": 9,
+      "observed_phases": 90,
+      "p0": 0.0,
+      "max_blur_pixels_observed": 0.0,
+      "raw_over_30_scenes": 0,
+      "raw_over_30_fraction_among_complete": 0.0,
+      "raw_exceedance_counts_by_group": {},
+      "raw_exceedances": [],
+      "limited_over_30_scenes": 0,
+      "raw_predictions_removed": 0,
+      "uncapped_bound_status_if_exceeded_or_incomplete": null,
+      "uncapped_status_diagnostic_NO_GUARANTEED_BOUND": {
+        "status": "Q",
+        "intervals": {
+          "traffic_light_miss": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "traffic_light_color_error_given_detected": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "person_small_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_small_precision_drop": {
+            "lower": -0.9999999442013358,
+            "upper": 0.9999999442013358
+          },
+          "person_medium_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "person_medium_precision_drop": {
+            "lower": -0.9990990838324374,
+            "upper": 0.9990990838324374
+          },
+          "person_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_large_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_small_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "car_small_precision_drop": {
+            "lower": -0.9990439161673461,
+            "upper": 0.9990439161673461
+          },
+          "car_medium_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_medium_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_large_precision_drop": {
+            "lower": -0.9999999407812309,
+            "upper": 0.9999999407812309
+          },
+          "clean_person_precision_abs": {
+            "lower": 0.00014387567781441564,
+            "upper": 1.0
+          },
+          "clean_person_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_car_precision_abs": {
+            "lower": 0.00015153078228939535,
+            "upper": 1.0
+          },
+          "clean_car_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_traffic_light_precision_abs": {
+            "lower": 0.09987458090123043,
+            "upper": 0.9999630586541843
+          },
+          "clean_traffic_light_recall_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          },
+          "clean_traffic_light_color_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          }
+        }
+      },
+      "limited_status_diagnostic": {
+        "status": "Q",
+        "intervals": {
+          "traffic_light_miss": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "traffic_light_color_error_given_detected": {
+            "lower": 0.0,
+            "upper": 0.7150112476160363
+          },
+          "person_small_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_small_precision_drop": {
+            "lower": -0.9999999442013358,
+            "upper": 0.9999999442013358
+          },
+          "person_medium_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "person_medium_precision_drop": {
+            "lower": -0.9990990838324374,
+            "upper": 0.9990990838324374
+          },
+          "person_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "person_large_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_small_recall_drop": {
+            "lower": -0.9971372226123919,
+            "upper": 0.9971372226123919
+          },
+          "car_small_precision_drop": {
+            "lower": -0.9990439161673461,
+            "upper": 0.9990439161673461
+          },
+          "car_medium_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_medium_precision_drop": {
+            "lower": -0.9999283486206327,
+            "upper": 0.9999283486206327
+          },
+          "car_large_recall_drop": {
+            "lower": -0.9998107705053694,
+            "upper": 0.9998107705053694
+          },
+          "car_large_precision_drop": {
+            "lower": -0.9999999407812309,
+            "upper": 0.9999999407812309
+          },
+          "clean_person_precision_abs": {
+            "lower": 0.00014387567781441564,
+            "upper": 1.0
+          },
+          "clean_person_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_car_precision_abs": {
+            "lower": 0.00015153078228939535,
+            "upper": 1.0
+          },
+          "clean_car_recall_abs": {
+            "lower": 0.0003907503188261595,
+            "upper": 0.9999994006699571
+          },
+          "clean_traffic_light_precision_abs": {
+            "lower": 0.09987458090123043,
+            "upper": 0.9999630586541843
+          },
+          "clean_traffic_light_recall_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          },
+          "clean_traffic_light_color_abs": {
+            "lower": 0.2849887523839637,
+            "upper": 1.0
+          }
+        }
+      },
+      "incomplete_scenes": [],
+      "elapsed_seconds": 131.2626361290022,
+      "scope": "Tuning diagnostic on a failed clean control. No admission or independent inference."
+    }
+  ]
+}
